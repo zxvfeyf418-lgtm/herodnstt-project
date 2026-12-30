@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="none">
+        <item android:icon="@drawable/customize" android:id="@id/custom_server" android:title="خادم مخصص" />
+        <item android:icon="@drawable/dnsserver" android:id="@id/nav_dns" android:title="اختيار DNS" />
+        <item android:icon="@drawable/ic_logs" android:id="@id/logs" android:title="السجلات" />
+        <item android:icon="@drawable/customize" android:id="@id/nav_profiles" android:title="الملفات" />
+        <item android:icon="@drawable/info" android:id="@id/nav_about" android:title="حول" />
+    </group>
+</menu>

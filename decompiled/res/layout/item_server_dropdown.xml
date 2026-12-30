@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="?colorSurface" android:layout_width="match_parent" android:layout_height="64.0dp" android:paddingStart="16.0dp" android:paddingEnd="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.imageview.ShapeableImageView android:id="@id/imgFlag" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/ic_launcher" android:scaleType="centerCrop" android:contentDescription="@string/content_desc_flag" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="12.0dp">
+        <com.google.android.material.textview.MaterialTextView android:ellipsize="end" android:id="@id/txtTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/app_name" android:maxLines="1" style="@style/TextAppearance.Material3.TitleSmall" />
+        <com.google.android.material.textview.MaterialTextView android:textColor="?colorOnSurfaceVariant" android:ellipsize="end" android:id="@id/txtSubtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/server_subtitle_placeholder" android:maxLines="1" style="@style/TextAppearance.Material3.BodySmall" />
+    </LinearLayout>
+</LinearLayout>

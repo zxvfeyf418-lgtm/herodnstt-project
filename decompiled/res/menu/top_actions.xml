@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_appearance" android:id="@id/action_dark" android:title="تبديل المظهر" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_export" android:id="@id/action_export_config" android:title="تصدير" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_import" android:id="@id/action_import_config" android:title="استيراد" app:showAsAction="never" />
+    <item android:icon="@drawable/exit" android:id="@id/action_exit" android:title="@string/exit" app:showAsAction="never" />
+</menu>

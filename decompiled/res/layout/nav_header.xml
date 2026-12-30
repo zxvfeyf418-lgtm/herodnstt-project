@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="?colorSurfaceContainer" android:layoutDirection="rtl" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="?colorPrimary" android:id="@id/navTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/app_name" android:fontFamily="sans-serif-medium" />
+    <TextView android:textSize="15.0sp" android:textColor="?colorOnSurfaceVariant" android:id="@id/panel_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="غير متصل" android:fontFamily="sans-serif" />
+    <EditText android:id="@id/dnsresolverEdit" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="0.0dp" />
+    <EditText android:id="@id/customdnsEdit" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="0.0dp" android:text="8.8.8.8" />
+    <EditText android:id="@id/segmentsEdit" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="0.0dp" android:text="4" />
+    <EditText android:id="@id/udpgwportEdit" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="0.0dp" android:text="7300" />
+    <EditText android:id="@id/mainIspDns" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="0.0dp" />
+    <com.google.android.material.button.MaterialButton android:id="@id/refreshdns" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="0.0dp" />
+    <Spinner android:id="@id/dnsSpinner" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="0.0dp" />
+    <Spinner android:id="@id/segmentSpinner" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="0.0dp" />
+    <Spinner android:id="@id/udpgwSpinner" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="0.0dp" />
+</LinearLayout>

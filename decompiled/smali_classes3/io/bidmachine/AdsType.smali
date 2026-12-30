@@ -1,0 +1,1004 @@
+.class public final enum Lio/bidmachine/AdsType;
+.super Ljava/lang/Enum;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Enum<",
+        "Lio/bidmachine/AdsType;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field private static final synthetic $VALUES:[Lio/bidmachine/AdsType;
+
+.field public static final enum Banner:Lio/bidmachine/AdsType;
+
+.field public static final enum Interstitial:Lio/bidmachine/AdsType;
+
+.field public static final enum Native:Lio/bidmachine/AdsType;
+
+.field public static final enum Rewarded:Lio/bidmachine/AdsType;
+
+
+# instance fields
+.field private final binder:Lio/bidmachine/ApiRequest$ApiAuctionDataBinder;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field private final name:Ljava/lang/String;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field private final placementBuilders:[Lio/bidmachine/displays/PlacementBuilder;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field private final placementCreateExecutor:Ljava/util/concurrent/Executor;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+
+# direct methods
+.method private static synthetic $values()[Lio/bidmachine/AdsType;
+    .locals 3
+
+    .line 1
+    const/4 v0, 0x4
+
+    .line 2
+    new-array v0, v0, [Lio/bidmachine/AdsType;
+
+    .line 3
+    .line 4
+    sget-object v1, Lio/bidmachine/AdsType;->Banner:Lio/bidmachine/AdsType;
+
+    .line 5
+    .line 6
+    const/4 v2, 0x0
+
+    .line 7
+    aput-object v1, v0, v2
+
+    .line 8
+    .line 9
+    sget-object v1, Lio/bidmachine/AdsType;->Interstitial:Lio/bidmachine/AdsType;
+
+    .line 10
+    .line 11
+    const/4 v2, 0x1
+
+    .line 12
+    aput-object v1, v0, v2
+
+    .line 13
+    .line 14
+    sget-object v1, Lio/bidmachine/AdsType;->Rewarded:Lio/bidmachine/AdsType;
+
+    .line 15
+    .line 16
+    const/4 v2, 0x2
+
+    .line 17
+    aput-object v1, v0, v2
+
+    .line 18
+    .line 19
+    sget-object v1, Lio/bidmachine/AdsType;->Native:Lio/bidmachine/AdsType;
+
+    .line 20
+    .line 21
+    const/4 v2, 0x3
+
+    .line 22
+    aput-object v1, v0, v2
+
+    .line 23
+    .line 24
+    return-object v0
+.end method
+
+.method static constructor <clinit>()V
+    .locals 15
+
+    .line 1
+    new-instance v0, Lio/bidmachine/AdsType;
+
+    .line 2
+    .line 3
+    new-instance v4, Lio/bidmachine/ApiRequest$ApiAuctionDataBinder;
+
+    .line 4
+    .line 5
+    invoke-direct {v4}, Lio/bidmachine/ApiRequest$ApiAuctionDataBinder;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    new-instance v1, Lio/bidmachine/AdsType$1;
+
+    .line 9
+    .line 10
+    const/4 v6, 0x0
+
+    .line 11
+    invoke-direct {v1, v6}, Lio/bidmachine/AdsType$1;-><init>(Z)V
+
+    .line 12
+    .line 13
+    .line 14
+    const/4 v7, 0x1
+
+    .line 15
+    new-array v5, v7, [Lio/bidmachine/displays/PlacementBuilder;
+
+    .line 16
+    .line 17
+    aput-object v1, v5, v6
+
+    .line 18
+    .line 19
+    const-string v1, "Banner"
+
+    .line 20
+    .line 21
+    const/4 v2, 0x0
+
+    .line 22
+    const-string v3, "banner"
+
+    .line 23
+    .line 24
+    invoke-direct/range {v0 .. v5}, Lio/bidmachine/AdsType;-><init>(Ljava/lang/String;ILjava/lang/String;Lio/bidmachine/ApiRequest$ApiAuctionDataBinder;[Lio/bidmachine/displays/PlacementBuilder;)V
+
+    .line 25
+    .line 26
+    .line 27
+    sput-object v0, Lio/bidmachine/AdsType;->Banner:Lio/bidmachine/AdsType;
+
+    .line 28
+    .line 29
+    new-instance v8, Lio/bidmachine/AdsType;
+
+    .line 30
+    .line 31
+    new-instance v12, Lio/bidmachine/ApiRequest$ApiAuctionDataBinder;
+
+    .line 32
+    .line 33
+    invoke-direct {v12}, Lio/bidmachine/ApiRequest$ApiAuctionDataBinder;-><init>()V
+
+    .line 34
+    .line 35
+    .line 36
+    new-instance v0, Lio/bidmachine/displays/DisplayPlacementBuilder;
+
+    .line 37
+    .line 38
+    invoke-direct {v0, v7}, Lio/bidmachine/displays/DisplayPlacementBuilder;-><init>(Z)V
+
+    .line 39
+    .line 40
+    .line 41
+    new-instance v1, Lio/bidmachine/displays/VideoPlacementBuilder;
+
+    .line 42
+    .line 43
+    invoke-direct {v1, v7}, Lio/bidmachine/displays/VideoPlacementBuilder;-><init>(Z)V
+
+    .line 44
+    .line 45
+    .line 46
+    const/4 v2, 0x2
+
+    .line 47
+    new-array v13, v2, [Lio/bidmachine/displays/PlacementBuilder;
+
+    .line 48
+    .line 49
+    aput-object v0, v13, v6
+
+    .line 50
+    .line 51
+    aput-object v1, v13, v7
+
+    .line 52
+    .line 53
+    const-string v9, "Interstitial"
+
+    .line 54
+    .line 55
+    const/4 v10, 0x1
+
+    .line 56
+    const-string v11, "interstitial"
+
+    .line 57
+    .line 58
+    invoke-direct/range {v8 .. v13}, Lio/bidmachine/AdsType;-><init>(Ljava/lang/String;ILjava/lang/String;Lio/bidmachine/ApiRequest$ApiAuctionDataBinder;[Lio/bidmachine/displays/PlacementBuilder;)V
+
+    .line 59
+    .line 60
+    .line 61
+    sput-object v8, Lio/bidmachine/AdsType;->Interstitial:Lio/bidmachine/AdsType;
+
+    .line 62
+    .line 63
+    new-instance v9, Lio/bidmachine/AdsType;
+
+    .line 64
+    .line 65
+    new-instance v13, Lio/bidmachine/ApiRequest$ApiAuctionDataBinder;
+
+    .line 66
+    .line 67
+    invoke-direct {v13}, Lio/bidmachine/ApiRequest$ApiAuctionDataBinder;-><init>()V
+
+    .line 68
+    .line 69
+    .line 70
+    new-instance v0, Lio/bidmachine/displays/DisplayPlacementBuilder;
+
+    .line 71
+    .line 72
+    invoke-direct {v0, v7}, Lio/bidmachine/displays/DisplayPlacementBuilder;-><init>(Z)V
+
+    .line 73
+    .line 74
+    .line 75
+    new-instance v1, Lio/bidmachine/displays/VideoPlacementBuilder;
+
+    .line 76
+    .line 77
+    invoke-direct {v1, v6}, Lio/bidmachine/displays/VideoPlacementBuilder;-><init>(Z)V
+
+    .line 78
+    .line 79
+    .line 80
+    new-array v14, v2, [Lio/bidmachine/displays/PlacementBuilder;
+
+    .line 81
+    .line 82
+    aput-object v0, v14, v6
+
+    .line 83
+    .line 84
+    aput-object v1, v14, v7
+
+    .line 85
+    .line 86
+    const-string v10, "Rewarded"
+
+    .line 87
+    .line 88
+    const/4 v11, 0x2
+
+    .line 89
+    const-string v12, "rewarded"
+
+    .line 90
+    .line 91
+    invoke-direct/range {v9 .. v14}, Lio/bidmachine/AdsType;-><init>(Ljava/lang/String;ILjava/lang/String;Lio/bidmachine/ApiRequest$ApiAuctionDataBinder;[Lio/bidmachine/displays/PlacementBuilder;)V
+
+    .line 92
+    .line 93
+    .line 94
+    sput-object v9, Lio/bidmachine/AdsType;->Rewarded:Lio/bidmachine/AdsType;
+
+    .line 95
+    .line 96
+    new-instance v0, Lio/bidmachine/AdsType;
+
+    .line 97
+    .line 98
+    new-instance v4, Lio/bidmachine/ApiRequest$ApiAuctionDataBinder;
+
+    .line 99
+    .line 100
+    invoke-direct {v4}, Lio/bidmachine/ApiRequest$ApiAuctionDataBinder;-><init>()V
+
+    .line 101
+    .line 102
+    .line 103
+    new-instance v1, Lio/bidmachine/displays/NativePlacementBuilder;
+
+    .line 104
+    .line 105
+    invoke-direct {v1}, Lio/bidmachine/displays/NativePlacementBuilder;-><init>()V
+
+    .line 106
+    .line 107
+    .line 108
+    new-array v5, v7, [Lio/bidmachine/displays/PlacementBuilder;
+
+    .line 109
+    .line 110
+    aput-object v1, v5, v6
+
+    .line 111
+    .line 112
+    const-string v1, "Native"
+
+    .line 113
+    .line 114
+    const/4 v2, 0x3
+
+    .line 115
+    const-string v3, "native"
+
+    .line 116
+    .line 117
+    invoke-direct/range {v0 .. v5}, Lio/bidmachine/AdsType;-><init>(Ljava/lang/String;ILjava/lang/String;Lio/bidmachine/ApiRequest$ApiAuctionDataBinder;[Lio/bidmachine/displays/PlacementBuilder;)V
+
+    .line 118
+    .line 119
+    .line 120
+    sput-object v0, Lio/bidmachine/AdsType;->Native:Lio/bidmachine/AdsType;
+
+    .line 121
+    .line 122
+    invoke-static {}, Lio/bidmachine/AdsType;->$values()[Lio/bidmachine/AdsType;
+
+    .line 123
+    .line 124
+    .line 125
+    move-result-object v0
+
+    .line 126
+    sput-object v0, Lio/bidmachine/AdsType;->$VALUES:[Lio/bidmachine/AdsType;
+
+    .line 127
+    .line 128
+    return-void
+.end method
+
+.method private constructor <init>(Ljava/lang/String;ILjava/lang/String;Lio/bidmachine/ApiRequest$ApiAuctionDataBinder;[Lio/bidmachine/displays/PlacementBuilder;)V
+    .locals 0
+    .param p1    # Ljava/lang/String;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p2    # I
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p3    # Ljava/lang/String;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Lio/bidmachine/ApiRequest$ApiAuctionDataBinder;",
+            "[",
+            "Lio/bidmachine/displays/PlacementBuilder;",
+            ")V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p3, p0, Lio/bidmachine/AdsType;->name:Ljava/lang/String;
+
+    .line 5
+    .line 6
+    iput-object p4, p0, Lio/bidmachine/AdsType;->binder:Lio/bidmachine/ApiRequest$ApiAuctionDataBinder;
+
+    .line 7
+    .line 8
+    iput-object p5, p0, Lio/bidmachine/AdsType;->placementBuilders:[Lio/bidmachine/displays/PlacementBuilder;
+
+    .line 9
+    .line 10
+    invoke-static {}, Ljava/lang/Runtime;->getRuntime()Ljava/lang/Runtime;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p1
+
+    .line 14
+    invoke-virtual {p1}, Ljava/lang/Runtime;->availableProcessors()I
+
+    .line 15
+    .line 16
+    .line 17
+    move-result p1
+
+    .line 18
+    mul-int/lit8 p1, p1, 0x4
+
+    .line 19
+    .line 20
+    const/16 p2, 0x8
+
+    .line 21
+    .line 22
+    invoke-static {p2, p1}, Ljava/lang/Math;->max(II)I
+
+    .line 23
+    .line 24
+    .line 25
+    move-result p1
+
+    .line 26
+    invoke-static {p1}, Ljava/util/concurrent/Executors;->newFixedThreadPool(I)Ljava/util/concurrent/ExecutorService;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object p1
+
+    .line 30
+    iput-object p1, p0, Lio/bidmachine/AdsType;->placementCreateExecutor:Ljava/util/concurrent/Executor;
+
+    .line 31
+    .line 32
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lio/bidmachine/AdsType;
+    .locals 1
+
+    .line 1
+    const-class v0, Lio/bidmachine/AdsType;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Lio/bidmachine/AdsType;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Lio/bidmachine/AdsType;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lio/bidmachine/AdsType;->$VALUES:[Lio/bidmachine/AdsType;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, [Lio/bidmachine/AdsType;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lio/bidmachine/AdsType;
+
+    .line 8
+    .line 9
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public collectPlacements(Lio/bidmachine/ContextProvider;Lio/bidmachine/AdRequest;Lio/bidmachine/unified/UnifiedAdRequestParams;Ljava/util/Collection;Ljava/util/List;Ljava/util/List;Lio/bidmachine/AdPlacementConfig;I)V
+    .locals 16
+    .param p1    # Lio/bidmachine/ContextProvider;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p2    # Lio/bidmachine/AdRequest;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p3    # Lio/bidmachine/unified/UnifiedAdRequestParams;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p4    # Ljava/util/Collection;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p5    # Ljava/util/List;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p6    # Ljava/util/List;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lio/bidmachine/ContextProvider;",
+            "Lio/bidmachine/AdRequest;",
+            "Lio/bidmachine/unified/UnifiedAdRequestParams;",
+            "Ljava/util/Collection<",
+            "Lio/bidmachine/NetworkConfig;",
+            ">;",
+            "Ljava/util/List<",
+            "Lcom/explorestack/protobuf/Message$Builder;",
+            ">;",
+            "Ljava/util/List<",
+            "Lio/bidmachine/NetworkAdUnit;",
+            ">;",
+            "Lio/bidmachine/AdPlacementConfig;",
+            "I)V"
+        }
+    .end annotation
+
+    .line 1
+    move-object/from16 v1, p0
+
+    .line 2
+    .line 3
+    new-instance v10, Ljava/util/concurrent/CountDownLatch;
+
+    .line 4
+    .line 5
+    iget-object v0, v1, Lio/bidmachine/AdsType;->placementBuilders:[Lio/bidmachine/displays/PlacementBuilder;
+
+    .line 6
+    .line 7
+    array-length v0, v0
+
+    .line 8
+    invoke-direct {v10, v0}, Ljava/util/concurrent/CountDownLatch;-><init>(I)V
+
+    .line 9
+    .line 10
+    .line 11
+    iget-object v11, v1, Lio/bidmachine/AdsType;->placementBuilders:[Lio/bidmachine/displays/PlacementBuilder;
+
+    .line 12
+    .line 13
+    array-length v12, v11
+
+    .line 14
+    const/4 v0, 0x0
+
+    .line 15
+    move v13, v0
+
+    .line 16
+    :goto_0
+    if-ge v13, v12, :cond_1
+
+    .line 17
+    .line 18
+    aget-object v2, v11, v13
+
+    .line 19
+    .line 20
+    move-object/from16 v14, p2
+
+    .line 21
+    .line 22
+    invoke-virtual {v14, v2}, Lio/bidmachine/AdRequest;->isPlacementBuilderMatch(Lio/bidmachine/displays/PlacementBuilder;)Z
+
+    .line 23
+    .line 24
+    .line 25
+    move-result v0
+
+    .line 26
+    if-eqz v0, :cond_0
+
+    .line 27
+    .line 28
+    iget-object v15, v1, Lio/bidmachine/AdsType;->placementCreateExecutor:Ljava/util/concurrent/Executor;
+
+    .line 29
+    .line 30
+    new-instance v0, Lio/bidmachine/AdsType$2;
+
+    .line 31
+    .line 32
+    move-object/from16 v3, p1
+
+    .line 33
+    .line 34
+    move-object/from16 v4, p3
+
+    .line 35
+    .line 36
+    move-object/from16 v5, p4
+
+    .line 37
+    .line 38
+    move-object/from16 v9, p5
+
+    .line 39
+    .line 40
+    move-object/from16 v6, p6
+
+    .line 41
+    .line 42
+    move-object/from16 v7, p7
+
+    .line 43
+    .line 44
+    move/from16 v8, p8
+
+    .line 45
+    .line 46
+    invoke-direct/range {v0 .. v10}, Lio/bidmachine/AdsType$2;-><init>(Lio/bidmachine/AdsType;Lio/bidmachine/displays/PlacementBuilder;Lio/bidmachine/ContextProvider;Lio/bidmachine/unified/UnifiedAdRequestParams;Ljava/util/Collection;Ljava/util/List;Lio/bidmachine/AdPlacementConfig;ILjava/util/List;Ljava/util/concurrent/CountDownLatch;)V
+
+    .line 47
+    .line 48
+    .line 49
+    invoke-interface {v15, v0}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+
+    .line 50
+    .line 51
+    .line 52
+    goto :goto_1
+
+    .line 53
+    :cond_0
+    invoke-virtual {v10}, Ljava/util/concurrent/CountDownLatch;->countDown()V
+
+    .line 54
+    .line 55
+    .line 56
+    :goto_1
+    add-int/lit8 v13, v13, 0x1
+
+    .line 57
+    .line 58
+    move-object/from16 v1, p0
+
+    .line 59
+    .line 60
+    goto :goto_0
+
+    .line 61
+    :cond_1
+    :try_start_0
+    invoke-virtual {v10}, Ljava/util/concurrent/CountDownLatch;->await()V
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 62
+    .line 63
+    .line 64
+    return-void
+
+    .line 65
+    :catch_0
+    move-exception v0
+
+    .line 66
+    invoke-static {v0}, Lio/bidmachine/core/Logger;->w(Ljava/lang/Throwable;)V
+
+    .line 67
+    .line 68
+    .line 69
+    return-void
+.end method
+
+.method public createAdObjectParams(Lcom/explorestack/protobuf/adcom/Ad;)Lio/bidmachine/models/AdObjectParams;
+    .locals 4
+    .param p1    # Lcom/explorestack/protobuf/adcom/Ad;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+
+    .line 1
+    iget-object v0, p0, Lio/bidmachine/AdsType;->placementBuilders:[Lio/bidmachine/displays/PlacementBuilder;
+
+    .line 2
+    .line 3
+    array-length v1, v0
+
+    .line 4
+    const/4 v2, 0x0
+
+    .line 5
+    :goto_0
+    if-ge v2, v1, :cond_1
+
+    .line 6
+    .line 7
+    aget-object v3, v0, v2
+
+    .line 8
+    .line 9
+    invoke-virtual {v3, p1}, Lio/bidmachine/displays/PlacementBuilder;->createAdObjectParams(Lcom/explorestack/protobuf/adcom/Ad;)Lio/bidmachine/models/AdObjectParams;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v3
+
+    .line 13
+    if-eqz v3, :cond_0
+
+    .line 14
+    .line 15
+    return-object v3
+
+    .line 16
+    :cond_0
+    add-int/lit8 v2, v2, 0x1
+
+    .line 17
+    .line 18
+    goto :goto_0
+
+    .line 19
+    :cond_1
+    const/4 p1, 0x0
+
+    .line 20
+    return-object p1
+.end method
+
+.method public findNetworkAdapter(Lcom/explorestack/protobuf/adcom/Ad;)Lio/bidmachine/NetworkAdapter;
+    .locals 2
+    .param p1    # Lcom/explorestack/protobuf/adcom/Ad;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+
+    .line 1
+    invoke-virtual {p0, p1}, Lio/bidmachine/AdsType;->obtainHeaderBiddingAd(Lcom/explorestack/protobuf/adcom/Ad;)Lio/bidmachine/protobuf/headerbidding/HeaderBiddingAd;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    invoke-virtual {v0}, Lio/bidmachine/protobuf/headerbidding/HeaderBiddingAd;->getBidder()Ljava/lang/String;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v0
+
+    .line 11
+    invoke-static {v0}, Lio/bidmachine/NetworkRegistry;->getAdapter(Ljava/lang/String;)Lio/bidmachine/NetworkAdapter;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v0
+
+    .line 15
+    goto :goto_0
+
+    .line 16
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 17
+    :goto_0
+    if-nez v0, :cond_3
+
+    .line 18
+    .line 19
+    sget-object v1, Lio/bidmachine/AdsType;->Native:Lio/bidmachine/AdsType;
+
+    .line 20
+    .line 21
+    if-ne p0, v1, :cond_1
+
+    .line 22
+    .line 23
+    const-string p1, "nast"
+
+    .line 24
+    .line 25
+    invoke-static {p1}, Lio/bidmachine/NetworkRegistry;->getAdapter(Ljava/lang/String;)Lio/bidmachine/NetworkAdapter;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object p1
+
+    .line 29
+    return-object p1
+
+    .line 30
+    :cond_1
+    invoke-virtual {p1}, Lcom/explorestack/protobuf/adcom/Ad;->hasDisplay()Z
+
+    .line 31
+    .line 32
+    .line 33
+    move-result v1
+
+    .line 34
+    if-eqz v1, :cond_2
+
+    .line 35
+    .line 36
+    const-string p1, "mraid"
+
+    .line 37
+    .line 38
+    invoke-static {p1}, Lio/bidmachine/NetworkRegistry;->getAdapter(Ljava/lang/String;)Lio/bidmachine/NetworkAdapter;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object p1
+
+    .line 42
+    return-object p1
+
+    .line 43
+    :cond_2
+    invoke-virtual {p1}, Lcom/explorestack/protobuf/adcom/Ad;->hasVideo()Z
+
+    .line 44
+    .line 45
+    .line 46
+    move-result p1
+
+    .line 47
+    if-eqz p1, :cond_3
+
+    .line 48
+    .line 49
+    const-string p1, "vast"
+
+    .line 50
+    .line 51
+    invoke-static {p1}, Lio/bidmachine/NetworkRegistry;->getAdapter(Ljava/lang/String;)Lio/bidmachine/NetworkAdapter;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object p1
+
+    .line 55
+    return-object p1
+
+    .line 56
+    :cond_3
+    return-object v0
+.end method
+
+.method public getBinder()Lio/bidmachine/ApiRequest$ApiAuctionDataBinder;
+    .locals 1
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lio/bidmachine/AdsType;->binder:Lio/bidmachine/ApiRequest$ApiAuctionDataBinder;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public getName()Ljava/lang/String;
+    .locals 1
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lio/bidmachine/AdsType;->name:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public isFullscreen()Z
+    .locals 1
+
+    .line 1
+    sget-object v0, Lio/bidmachine/AdsType;->Interstitial:Lio/bidmachine/AdsType;
+
+    .line 2
+    .line 3
+    if-eq p0, v0, :cond_1
+
+    .line 4
+    .line 5
+    sget-object v0, Lio/bidmachine/AdsType;->Rewarded:Lio/bidmachine/AdsType;
+
+    .line 6
+    .line 7
+    if-ne p0, v0, :cond_0
+
+    .line 8
+    .line 9
+    goto :goto_0
+
+    .line 10
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 11
+    return v0
+
+    .line 12
+    :cond_1
+    :goto_0
+    const/4 v0, 0x1
+
+    .line 13
+    return v0
+.end method
+
+.method public obtainHeaderBiddingAd(Lcom/explorestack/protobuf/adcom/Ad;)Lio/bidmachine/protobuf/headerbidding/HeaderBiddingAd;
+    .locals 4
+    .param p1    # Lcom/explorestack/protobuf/adcom/Ad;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+
+    .line 1
+    iget-object v0, p0, Lio/bidmachine/AdsType;->placementBuilders:[Lio/bidmachine/displays/PlacementBuilder;
+
+    .line 2
+    .line 3
+    array-length v1, v0
+
+    .line 4
+    const/4 v2, 0x0
+
+    .line 5
+    :goto_0
+    if-ge v2, v1, :cond_1
+
+    .line 6
+    .line 7
+    aget-object v3, v0, v2
+
+    .line 8
+    .line 9
+    invoke-virtual {v3, p1}, Lio/bidmachine/displays/PlacementBuilder;->obtainHeaderBiddingAd(Lcom/explorestack/protobuf/adcom/Ad;)Lio/bidmachine/protobuf/headerbidding/HeaderBiddingAd;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v3
+
+    .line 13
+    if-eqz v3, :cond_0
+
+    .line 14
+    .line 15
+    return-object v3
+
+    .line 16
+    :cond_0
+    add-int/lit8 v2, v2, 0x1
+
+    .line 17
+    .line 18
+    goto :goto_0
+
+    .line 19
+    :cond_1
+    const/4 p1, 0x0
+
+    .line 20
+    return-object p1
+.end method

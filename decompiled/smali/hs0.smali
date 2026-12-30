@@ -1,0 +1,12 @@
+.class public final Lhs0;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/io/Serializable;
+
+
+# instance fields
+.field public a:I
+
+.field public b:Z

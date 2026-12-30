@@ -1,0 +1,12 @@
+# Build outputs
+build/
+decompiled/build/
+decompiled/original/
+
+# Backup files
+*.bak
+*.orig
+
+# OS files
+.DS_Store
+Thumbs.db

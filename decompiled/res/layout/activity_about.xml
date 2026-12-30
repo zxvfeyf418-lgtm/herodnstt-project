@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/rootab" android:background="?android:windowBackground" android:layoutDirection="rtl" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/appbar_abt" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.google.android.material.appbar.MaterialToolbar android:id="@id/topAppBar" android:background="?android:windowBackground" android:layout_width="match_parent" android:layout_height="?actionBarSize" app:contentInsetEnd="0.0dp" app:contentInsetStart="0.0dp" app:contentInsetStartWithNavigation="16.0dp" app:navigationIcon="@drawable/ic_back" app:navigationIconTint="?colorPrimary" app:title="@string/about_title" app:titleMarginStart="0.0dp" app:titleTextColor="?colorOnSurface" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <androidx.core.widget.NestedScrollView android:id="@id/content_scrollabt" android:padding="16.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" app:cardBackgroundColor="?colorSurface" app:cardCornerRadius="24.0dp" app:cardElevation="0.0dp" app:strokeColor="?colorOutlineVariant" app:strokeWidth="1.0dp">
+                <LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <ImageView android:layout_gravity="center_horizontal" android:layout_width="64.0dp" android:layout_height="64.0dp" android:src="@drawable/ic_launcher" android:contentDescription="@string/app_name" />
+                    <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="?colorOnSurface" android:layout_gravity="center_horizontal" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="@string/about_app_name" />
+                    <TextView android:id="@id/tv_desc" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/about_desc" />
+                    <com.google.android.material.chip.ChipGroup android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" app:singleLine="true" app:singleSelection="false">
+                        <com.google.android.material.chip.Chip android:id="@id/chip_version" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/about_version_label" style="@style/Widget.Material3.Chip.Assist" />
+                        <com.google.android.material.chip.Chip android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/about_goal_label" style="@style/Widget.Material3.Chip.Assist" />
+                    </com.google.android.material.chip.ChipGroup>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardBackgroundColor="?colorSurface" app:cardCornerRadius="24.0dp" app:cardElevation="0.0dp" app:strokeColor="?colorOutlineVariant" app:strokeWidth="1.0dp">
+                <LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="16.0sp" android:textStyle="bold" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="@string/about_contact_header" />
+                    <com.google.android.material.button.MaterialButton android:id="@id/btn_email" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/about_email_cta" app:icon="@drawable/ic_mail" app:iconGravity="textStart" app:iconPadding="8.0dp" style="@style/Widget.Material3.Button.TonalButton" />
+                    <com.google.android.material.button.MaterialButton android:id="@id/btn_telegram" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/about_channel_cta" app:icon="@drawable/ic_telegram" app:iconGravity="textStart" app:iconPadding="8.0dp" style="@style/Widget.Material3.Button.TonalButton" />
+                    <com.google.android.material.button.MaterialButton android:id="@id/btn_privacy" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="سياسة الخصوصية" android:textAllCaps="false" style="@style/Widget.Material3.Button.OutlinedButton" />
+                    <com.google.android.material.button.MaterialButton android:id="@id/btn_terms" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="شروط الاستخدام" android:textAllCaps="false" style="@style/Widget.Material3.Button.OutlinedButton" />
+                    <com.google.android.material.button.MaterialButton android:textColor="?colorOnPrimary" android:id="@id/btn_share" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="@string/about_share_cta" android:backgroundTint="@color/colorPrimary" style="@style/Widget.Material3.Button" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

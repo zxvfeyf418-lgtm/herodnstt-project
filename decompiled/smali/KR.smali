@@ -1,0 +1,873 @@
+.class public final LKR;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public volatile a:Z
+
+.field public volatile b:I
+
+.field public c:LJR;
+
+.field public d:Ljava/util/ArrayList;
+
+.field public final e:LqD;
+
+
+# direct methods
+.method public constructor <init>(Lcom/explorestack/protobuf/G1;Ljava/util/Map;)V
+    .locals 2
+
+    .line 7
+    new-instance v0, LqD;
+
+    const/16 v1, 0xf
+
+    invoke-direct {v0, p1, v1}, LqD;-><init>(Ljava/lang/Object;I)V
+
+    invoke-direct {p0, v0, p2}, LKR;-><init>(LqD;Ljava/util/Map;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(LqD;Ljava/util/Map;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    iput-object p1, p0, LKR;->e:LqD;
+
+    const/4 p1, 0x1
+
+    .line 3
+    iput-boolean p1, p0, LKR;->a:Z
+
+    .line 4
+    iput p1, p0, LKR;->b:I
+
+    .line 5
+    new-instance p1, LJR;
+
+    invoke-direct {p1, p0, p2}, LJR;-><init>(LKR;Ljava/util/Map;)V
+
+    iput-object p1, p0, LKR;->c:LJR;
+
+    const/4 p1, 0x0
+
+    .line 6
+    iput-object p1, p0, LKR;->d:Ljava/util/ArrayList;
+
+    return-void
+.end method
+
+.method public static e(Lcom/explorestack/protobuf/G1;)LKR;
+    .locals 2
+
+    .line 1
+    new-instance v0, LKR;
+
+    .line 2
+    .line 3
+    sget-object v1, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
+
+    .line 4
+    .line 5
+    invoke-direct {v0, p0, v1}, LKR;-><init>(Lcom/explorestack/protobuf/G1;Ljava/util/Map;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-object v0
+.end method
+
+.method public static l(Lcom/explorestack/protobuf/G1;)LKR;
+    .locals 2
+
+    .line 1
+    new-instance v0, LKR;
+
+    .line 2
+    .line 3
+    new-instance v1, Ljava/util/LinkedHashMap;
+
+    .line 4
+    .line 5
+    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-direct {v0, p0, v1}, LKR;-><init>(Lcom/explorestack/protobuf/G1;Ljava/util/Map;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final a()V
+    .locals 2
+
+    .line 1
+    new-instance v0, LJR;
+
+    .line 2
+    .line 3
+    new-instance v1, Ljava/util/LinkedHashMap;
+
+    .line 4
+    .line 5
+    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-direct {v0, p0, v1}, LJR;-><init>(LKR;Ljava/util/Map;)V
+
+    .line 9
+    .line 10
+    .line 11
+    iput-object v0, p0, LKR;->c:LJR;
+
+    .line 12
+    .line 13
+    const/4 v0, 0x1
+
+    .line 14
+    iput v0, p0, LKR;->b:I
+
+    .line 15
+    .line 16
+    return-void
+.end method
+
+.method public final b(Ljava/util/ArrayList;)LJR;
+    .locals 3
+
+    .line 1
+    new-instance v0, Ljava/util/LinkedHashMap;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object p1
+
+    .line 10
+    :goto_0
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v1
+
+    .line 14
+    if-eqz v1, :cond_0
+
+    .line 15
+    .line 16
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v1
+
+    .line 20
+    check-cast v1, Lcom/explorestack/protobuf/Message;
+
+    .line 21
+    .line 22
+    iget-object v2, p0, LKR;->e:LqD;
+
+    .line 23
+    .line 24
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 25
+    .line 26
+    .line 27
+    check-cast v1, Lcom/explorestack/protobuf/G1;
+
+    .line 28
+    .line 29
+    iget-object v2, v1, Lcom/explorestack/protobuf/G1;->a:Ljava/lang/Object;
+
+    .line 30
+    .line 31
+    iget-object v1, v1, Lcom/explorestack/protobuf/G1;->b:Ljava/lang/Object;
+
+    .line 32
+    .line 33
+    invoke-interface {v0, v2, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 34
+    .line 35
+    .line 36
+    goto :goto_0
+
+    .line 37
+    :cond_0
+    new-instance p1, LJR;
+
+    .line 38
+    .line 39
+    invoke-direct {p1, p0, v0}, LJR;-><init>(LKR;Ljava/util/Map;)V
+
+    .line 40
+    .line 41
+    .line 42
+    return-object p1
+.end method
+
+.method public final c(LJR;)Ljava/util/ArrayList;
+    .locals 5
+
+    .line 1
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p1}, LJR;->entrySet()Ljava/util/Set;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object p1
+
+    .line 10
+    check-cast p1, LIR;
+
+    .line 11
+    .line 12
+    invoke-virtual {p1}, LIR;->iterator()Ljava/util/Iterator;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p1
+
+    .line 16
+    :goto_0
+    move-object v1, p1
+
+    .line 17
+    check-cast v1, LHR;
+
+    .line 18
+    .line 19
+    iget-object v1, v1, LHR;->c:Ljava/lang/Object;
+
+    .line 20
+    .line 21
+    check-cast v1, Ljava/util/Iterator;
+
+    .line 22
+    .line 23
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 24
+    .line 25
+    .line 26
+    move-result v2
+
+    .line 27
+    if-eqz v2, :cond_0
+
+    .line 28
+    .line 29
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object v1
+
+    .line 33
+    check-cast v1, Ljava/util/Map$Entry;
+
+    .line 34
+    .line 35
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    .line 36
+    .line 37
+    .line 38
+    move-result-object v2
+
+    .line 39
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object v1
+
+    .line 43
+    iget-object v3, p0, LKR;->e:LqD;
+
+    .line 44
+    .line 45
+    iget-object v3, v3, LqD;->b:Ljava/lang/Object;
+
+    .line 46
+    .line 47
+    check-cast v3, Lcom/explorestack/protobuf/G1;
+
+    .line 48
+    .line 49
+    invoke-virtual {v3}, Lcom/explorestack/protobuf/G1;->c()Lcom/explorestack/protobuf/D1;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object v3
+
+    .line 53
+    iput-object v2, v3, Lcom/explorestack/protobuf/D1;->b:Ljava/lang/Object;
+
+    .line 54
+    .line 55
+    const/4 v4, 0x1
+
+    .line 56
+    iput-boolean v4, v3, Lcom/explorestack/protobuf/D1;->d:Z
+
+    .line 57
+    .line 58
+    iput-object v1, v3, Lcom/explorestack/protobuf/D1;->c:Ljava/lang/Object;
+
+    .line 59
+    .line 60
+    iput-boolean v4, v3, Lcom/explorestack/protobuf/D1;->e:Z
+
+    .line 61
+    .line 62
+    new-instance v4, Lcom/explorestack/protobuf/G1;
+
+    .line 63
+    .line 64
+    iget-object v3, v3, Lcom/explorestack/protobuf/D1;->a:Lcom/explorestack/protobuf/F1;
+
+    .line 65
+    .line 66
+    invoke-direct {v4, v3, v2, v1}, Lcom/explorestack/protobuf/G1;-><init>(Lcom/explorestack/protobuf/F1;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    .line 67
+    .line 68
+    .line 69
+    invoke-virtual {v0, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 70
+    .line 71
+    .line 72
+    goto :goto_0
+
+    .line 73
+    :cond_0
+    return-object v0
+.end method
+
+.method public final d()LKR;
+    .locals 3
+
+    .line 1
+    new-instance v0, LKR;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, LKR;->h()Ljava/util/Map;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v1
+
+    .line 7
+    invoke-static {v1}, LNR;->c(Ljava/util/Map;)Ljava/util/LinkedHashMap;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v1
+
+    .line 11
+    iget-object v2, p0, LKR;->e:LqD;
+
+    .line 12
+    .line 13
+    invoke-direct {v0, v2, v1}, LKR;-><init>(LqD;Ljava/util/Map;)V
+
+    .line 14
+    .line 15
+    .line 16
+    return-object v0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
+
+    .line 1
+    instance-of v0, p1, LKR;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 p1, 0x0
+
+    .line 6
+    return p1
+
+    .line 7
+    :cond_0
+    check-cast p1, LKR;
+
+    .line 8
+    .line 9
+    invoke-virtual {p0}, LKR;->h()Ljava/util/Map;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v0
+
+    .line 13
+    invoke-virtual {p1}, LKR;->h()Ljava/util/Map;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p1
+
+    .line 17
+    invoke-static {v0, p1}, LNR;->e(Ljava/util/Map;Ljava/util/Map;)Z
+
+    .line 18
+    .line 19
+    .line 20
+    move-result p1
+
+    .line 21
+    return p1
+.end method
+
+.method public final f()V
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, LKR;->a:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    return-void
+
+    .line 6
+    :cond_0
+    new-instance v0, Ljava/lang/UnsupportedOperationException;
+
+    .line 7
+    .line 8
+    invoke-direct {v0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    .line 9
+    .line 10
+    .line 11
+    throw v0
+.end method
+
+.method public final g()Ljava/util/List;
+    .locals 2
+
+    .line 1
+    iget v0, p0, LKR;->b:I
+
+    .line 2
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    if-ne v0, v1, :cond_1
+
+    .line 5
+    .line 6
+    monitor-enter p0
+
+    .line 7
+    :try_start_0
+    iget v0, p0, LKR;->b:I
+
+    .line 8
+    .line 9
+    if-ne v0, v1, :cond_0
+
+    .line 10
+    .line 11
+    iget-object v0, p0, LKR;->c:LJR;
+
+    .line 12
+    .line 13
+    invoke-virtual {p0, v0}, LKR;->c(LJR;)Ljava/util/ArrayList;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v0
+
+    .line 17
+    iput-object v0, p0, LKR;->d:Ljava/util/ArrayList;
+
+    .line 18
+    .line 19
+    const/4 v0, 0x3
+
+    .line 20
+    iput v0, p0, LKR;->b:I
+
+    .line 21
+    .line 22
+    goto :goto_0
+
+    .line 23
+    :catchall_0
+    move-exception v0
+
+    .line 24
+    goto :goto_1
+
+    .line 25
+    :cond_0
+    :goto_0
+    monitor-exit p0
+
+    .line 26
+    goto :goto_2
+
+    .line 27
+    :goto_1
+    monitor-exit p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 28
+    throw v0
+
+    .line 29
+    :cond_1
+    :goto_2
+    iget-object v0, p0, LKR;->d:Ljava/util/ArrayList;
+
+    .line 30
+    .line 31
+    invoke-static {v0}, Ljava/util/Collections;->unmodifiableList(Ljava/util/List;)Ljava/util/List;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v0
+
+    .line 35
+    return-object v0
+.end method
+
+.method public final h()Ljava/util/Map;
+    .locals 2
+
+    .line 1
+    iget v0, p0, LKR;->b:I
+
+    .line 2
+    .line 3
+    const/4 v1, 0x2
+
+    .line 4
+    if-ne v0, v1, :cond_1
+
+    .line 5
+    .line 6
+    monitor-enter p0
+
+    .line 7
+    :try_start_0
+    iget v0, p0, LKR;->b:I
+
+    .line 8
+    .line 9
+    if-ne v0, v1, :cond_0
+
+    .line 10
+    .line 11
+    iget-object v0, p0, LKR;->d:Ljava/util/ArrayList;
+
+    .line 12
+    .line 13
+    invoke-virtual {p0, v0}, LKR;->b(Ljava/util/ArrayList;)LJR;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v0
+
+    .line 17
+    iput-object v0, p0, LKR;->c:LJR;
+
+    .line 18
+    .line 19
+    const/4 v0, 0x3
+
+    .line 20
+    iput v0, p0, LKR;->b:I
+
+    .line 21
+    .line 22
+    goto :goto_0
+
+    .line 23
+    :catchall_0
+    move-exception v0
+
+    .line 24
+    goto :goto_1
+
+    .line 25
+    :cond_0
+    :goto_0
+    monitor-exit p0
+
+    .line 26
+    goto :goto_2
+
+    .line 27
+    :goto_1
+    monitor-exit p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 28
+    throw v0
+
+    .line 29
+    :cond_1
+    :goto_2
+    iget-object v0, p0, LKR;->c:LJR;
+
+    .line 30
+    .line 31
+    invoke-static {v0}, Ljava/util/Collections;->unmodifiableMap(Ljava/util/Map;)Ljava/util/Map;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v0
+
+    .line 35
+    return-object v0
+.end method
+
+.method public final hashCode()I
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, LKR;->h()Ljava/util/Map;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-static {v0}, LNR;->a(Ljava/util/Map;)I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+.end method
+
+.method public final i()Ljava/util/List;
+    .locals 3
+
+    .line 1
+    iget v0, p0, LKR;->b:I
+
+    .line 2
+    .line 3
+    const/4 v1, 0x2
+
+    .line 4
+    if-eq v0, v1, :cond_1
+
+    .line 5
+    .line 6
+    iget v0, p0, LKR;->b:I
+
+    .line 7
+    .line 8
+    const/4 v2, 0x1
+
+    .line 9
+    if-ne v0, v2, :cond_0
+
+    .line 10
+    .line 11
+    iget-object v0, p0, LKR;->c:LJR;
+
+    .line 12
+    .line 13
+    invoke-virtual {p0, v0}, LKR;->c(LJR;)Ljava/util/ArrayList;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v0
+
+    .line 17
+    iput-object v0, p0, LKR;->d:Ljava/util/ArrayList;
+
+    .line 18
+    .line 19
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 20
+    iput-object v0, p0, LKR;->c:LJR;
+
+    .line 21
+    .line 22
+    iput v1, p0, LKR;->b:I
+
+    .line 23
+    .line 24
+    :cond_1
+    iget-object v0, p0, LKR;->d:Ljava/util/ArrayList;
+
+    .line 25
+    .line 26
+    return-object v0
+.end method
+
+.method public final j()LJR;
+    .locals 3
+
+    .line 1
+    iget v0, p0, LKR;->b:I
+
+    .line 2
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    if-eq v0, v1, :cond_1
+
+    .line 5
+    .line 6
+    iget v0, p0, LKR;->b:I
+
+    .line 7
+    .line 8
+    const/4 v2, 0x2
+
+    .line 9
+    if-ne v0, v2, :cond_0
+
+    .line 10
+    .line 11
+    iget-object v0, p0, LKR;->d:Ljava/util/ArrayList;
+
+    .line 12
+    .line 13
+    invoke-virtual {p0, v0}, LKR;->b(Ljava/util/ArrayList;)LJR;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v0
+
+    .line 17
+    iput-object v0, p0, LKR;->c:LJR;
+
+    .line 18
+    .line 19
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 20
+    iput-object v0, p0, LKR;->d:Ljava/util/ArrayList;
+
+    .line 21
+    .line 22
+    iput v1, p0, LKR;->b:I
+
+    .line 23
+    .line 24
+    :cond_1
+    iget-object v0, p0, LKR;->c:LJR;
+
+    .line 25
+    .line 26
+    return-object v0
+.end method
+
+.method public final k(LKR;)V
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, LKR;->j()LJR;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-virtual {p1}, LKR;->h()Ljava/util/Map;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p1
+
+    .line 9
+    invoke-static {p1}, LNR;->c(Ljava/util/Map;)Ljava/util/LinkedHashMap;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p1
+
+    .line 13
+    invoke-virtual {v0, p1}, LJR;->putAll(Ljava/util/Map;)V
+
+    .line 14
+    .line 15
+    .line 16
+    return-void
+.end method
