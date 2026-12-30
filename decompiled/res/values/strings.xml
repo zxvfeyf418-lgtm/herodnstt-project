@@ -28,10 +28,10 @@
     <string name="abc_shareactionprovider_share_with">مشاركة مع</string>
     <string name="abc_shareactionprovider_share_with_application">مشاركة مع %s</string>
     <string name="abc_toolbar_collapse_description">تصغير</string>
-    <string name="about_app_name">حول Hero DNSTT</string>
+    <string name="about_app_name">حول 2N5A</string>
     <string name="about_channel_cta">القناة: t.me/sslhtunnelmax</string>
     <string name="about_contact_header">الاتصال والروابط</string>
-    <string name="about_desc">Hero DNSTT تطبيق خفيف وآمن وسهل الاستخدام لمساعدتك على الاتصال بأمان واعتمادية. مع خيارات تخصيص بسيطة يمكنك إعداد خوادمك الخاصة وإدارة اتصالك بسهولة. هدفنا توفير السرعة والأمان والمرونة لتجربة الإنترنت الخاصة بك.</string>
+    <string name="about_desc">2N5A تطبيق خفيف وآمن وسهل الاستخدام لمساعدتك على الاتصال بأمان واعتمادية. مع خيارات تخصيص بسيطة يمكنك إعداد خوادمك الخاصة وإدارة اتصالك بسهولة. هدفنا توفير السرعة والأمان والمرونة لتجربة الإنترنت الخاصة بك.</string>
     <string name="about_email_cta">البريد: dnstthero@gmail.com</string>
     <string name="about_goal_label">سريع • آمن • مرن</string>
     <string name="about_share_cta">مشاركة التطبيق</string>
@@ -46,7 +46,7 @@
     <string name="apd_admob_banner_cta_tools">تثبيت</string>
     <string name="apd_admob_banner_headline_tools">إعلان تجريبي: Flood-It!</string>
     <string name="apd_admob_banner_icon_decs">أيقونة بنر AdMob</string>
-    <string name="app_name">👑 Hero DNSTT</string>
+    <string name="app_name">2N5A</string>
     <string name="appbar_scrolling_view_behavior">com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior</string>
     <string name="applovin_agree_message">اضغط «متابعة» إذا اخترت بدء استخدام تطبيقنا.</string>
     <string name="applovin_alt_privacy_policy_text" />
@@ -232,7 +232,7 @@
     <string name="hero_home_disconnected">غير متصل</string>
     <string name="hero_home_ready_hint">جاهز للاتصال</string>
     <string name="hero_home_test_connection">اختبار الاتصال</string>
-    <string name="hero_home_toolbar_title">HERO DNSTT</string>
+    <string name="hero_home_toolbar_title">2N5A</string>
     <string name="hero_mahboub_signature">Mahboub</string>
     <string name="hero_mahboub_signature_description">توقيع محبوب</string>
     <string name="hide_bottom_view_on_scroll_behavior">com.google.android.material.behavior.HideBottomViewOnScrollBehavior</string>

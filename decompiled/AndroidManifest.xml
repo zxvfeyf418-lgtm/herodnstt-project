@@ -89,13 +89,13 @@
         <activity android:exported="false" android:name="com.mahboub.herodnsttt.activities.LogsActivity" android:parentActivityName="com.mahboub.herodnsttt.activities.MainActivity">
             <meta-data android:name="android.support.PARENT_ACTIVITY" android:value="com.mahboub.herodnsttt.activities.MainActivity"/>
         </activity>
-        <service android:enabled="true" android:exported="false" android:foregroundServiceType="specialUse" android:label="Hero DNSTT" android:name="com.mahboub.herodnsttt.dnstt.TunnelVpnService" android:permission="android.permission.BIND_VPN_SERVICE">
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="specialUse" android:label="2N5A" android:name="com.mahboub.herodnsttt.dnstt.TunnelVpnService" android:permission="android.permission.BIND_VPN_SERVICE">
             <intent-filter>
                 <action android:name="android.net.VpnService"/>
             </intent-filter>
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="vpn tunnel"/>
         </service>
-        <service android:enabled="true" android:exported="false" android:foregroundServiceType="specialUse" android:label="Hero DNSTT" android:name="com.mahboub.herodnsttt.dnstt.OpenConnectVpnService" android:permission="android.permission.BIND_VPN_SERVICE">
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="specialUse" android:label="2N5A" android:name="com.mahboub.herodnsttt.dnstt.OpenConnectVpnService" android:permission="android.permission.BIND_VPN_SERVICE">
             <intent-filter>
                 <action android:name="android.net.VpnService"/>
             </intent-filter>
