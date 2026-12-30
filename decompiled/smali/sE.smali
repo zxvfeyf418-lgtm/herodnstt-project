@@ -8094,11 +8094,11 @@
 
     .line 32
     :cond_0
-    const-string v0, "herodnstt-profile://"
+    const-string v0, "aboualakbar-profile://"
 
     .line 33
     .line 34
-    const-string v1, "herodnstt://"
+    const-string v1, "aboualakbar://"
 
     .line 35
     .line 36

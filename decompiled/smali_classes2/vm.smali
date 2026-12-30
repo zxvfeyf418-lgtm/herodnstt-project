@@ -2430,7 +2430,7 @@
     return-object v0
 .end method
 
-.method public static a0(Lcom/mahboub/herodnsttt/Applications;Ljava/lang/String;)V
+.method public static a0(Lcom/aboualakbar/app/Applications;Ljava/lang/String;)V
     .locals 3
 
     .line 1
@@ -2476,7 +2476,7 @@
 
     .line 17
     :cond_1
-    invoke-static {p0}, Lvm;->v(Lcom/mahboub/herodnsttt/Applications;)Z
+    invoke-static {p0}, Lvm;->v(Lcom/aboualakbar/app/Applications;)Z
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -2484,7 +2484,7 @@
     .line 19
     .line 20
     :try_start_1
-    invoke-static {p0, p1}, Lvm;->u(Lcom/mahboub/herodnsttt/Applications;Ljava/lang/String;)Ljavax/crypto/spec/SecretKeySpec;
+    invoke-static {p0, p1}, Lvm;->u(Lcom/aboualakbar/app/Applications;Ljava/lang/String;)Ljavax/crypto/spec/SecretKeySpec;
 
     .line 21
     .line 22
@@ -13956,7 +13956,7 @@
     throw p0
 .end method
 
-.method public static u(Lcom/mahboub/herodnsttt/Applications;Ljava/lang/String;)Ljavax/crypto/spec/SecretKeySpec;
+.method public static u(Lcom/aboualakbar/app/Applications;Ljava/lang/String;)Ljavax/crypto/spec/SecretKeySpec;
     .locals 5
 
     .line 1
@@ -14254,7 +14254,7 @@
     return-void
 .end method
 
-.method public static v(Lcom/mahboub/herodnsttt/Applications;)Z
+.method public static v(Lcom/aboualakbar/app/Applications;)Z
     .locals 16
 
     .line 1

@@ -1721,11 +1721,11 @@
 
     .line 99
     .line 100
-    check-cast v0, Lcom/mahboub/herodnsttt/timer/TimerService;
+    check-cast v0, Lcom/aboualakbar/app/timer/TimerService;
 
     .line 101
     .line 102
-    iget-object v0, v0, Lcom/mahboub/herodnsttt/timer/TimerService;->h:Landroid/content/Context;
+    iget-object v0, v0, Lcom/aboualakbar/app/timer/TimerService;->h:Landroid/content/Context;
 
     .line 103
     .line 104
@@ -1761,7 +1761,7 @@
     .line 120
     .line 121
     :try_start_0
-    sget-boolean v0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->y:Z
+    sget-boolean v0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->y:Z
 
     .line 122
     .line 123
@@ -1773,7 +1773,7 @@
 
     .line 126
     .line 127
-    check-cast v0, Lcom/mahboub/herodnsttt/timer/TimerService;
+    check-cast v0, Lcom/aboualakbar/app/timer/TimerService;
 
     .line 128
     .line 129
@@ -1785,15 +1785,15 @@
 
     .line 132
     .line 133
-    check-cast v3, Lcom/mahboub/herodnsttt/timer/TimerService;
+    check-cast v3, Lcom/aboualakbar/app/timer/TimerService;
 
     .line 134
     .line 135
-    iget-object v3, v3, Lcom/mahboub/herodnsttt/timer/TimerService;->h:Landroid/content/Context;
+    iget-object v3, v3, Lcom/aboualakbar/app/timer/TimerService;->h:Landroid/content/Context;
 
     .line 136
     .line 137
-    const-class v4, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;
+    const-class v4, Lcom/aboualakbar/app/dnstt/SocksHttpService;
 
     .line 138
     .line 139
@@ -1824,7 +1824,7 @@
 
     .line 153
     .line 154
-    check-cast v2, Lcom/mahboub/herodnsttt/timer/TimerService;
+    check-cast v2, Lcom/aboualakbar/app/timer/TimerService;
 
     .line 155
     .line 156
@@ -1848,7 +1848,7 @@
 
     .line 165
     .line 166
-    check-cast v2, Lcom/mahboub/herodnsttt/timer/TimerService;
+    check-cast v2, Lcom/aboualakbar/app/timer/TimerService;
 
     .line 167
     .line 168
@@ -2195,11 +2195,11 @@
 
     .line 333
     .line 334
-    iget-object v0, v0, LkR;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v0, v0, LkR;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 335
     .line 336
-    sget-boolean v2, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v2, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 337
     .line 338
@@ -2231,7 +2231,7 @@
 
     .line 351
     :cond_7
-    iget-object v2, v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->z:Lw5;
+    iget-object v2, v0, Lcom/aboualakbar/app/activities/MainActivity;->z:Lw5;
 
     .line 352
     .line 353
@@ -2316,12 +2316,12 @@
     move-result-object v2
 
     .line 394
-    iput-object v2, v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->z:Lw5;
+    iput-object v2, v0, Lcom/aboualakbar/app/activities/MainActivity;->z:Lw5;
 
     .line 395
     .line 396
     :cond_8
-    iget-object v2, v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->z:Lw5;
+    iget-object v2, v0, Lcom/aboualakbar/app/activities/MainActivity;->z:Lw5;
 
     .line 397
     .line 398
@@ -2337,7 +2337,7 @@
 
     .line 403
     .line 404
-    iget-object v2, v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->z:Lw5;
+    iget-object v2, v0, Lcom/aboualakbar/app/activities/MainActivity;->z:Lw5;
 
     .line 405
     .line 406
@@ -2352,7 +2352,7 @@
 
     .line 410
     .line 411
-    invoke-direct {v2, v0}, LoR;-><init>(Lcom/mahboub/herodnsttt/activities/MainActivity;)V
+    invoke-direct {v2, v0}, LoR;-><init>(Lcom/aboualakbar/app/activities/MainActivity;)V
 
     .line 412
     .line 413

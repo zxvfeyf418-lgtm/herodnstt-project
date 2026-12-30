@@ -129,7 +129,7 @@
 
     .line 28
     .line 29
-    iget-object v9, v3, LB00;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v9, v3, LB00;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 30
     .line 31
@@ -349,7 +349,7 @@
 
     .line 130
     .line 131
-    iget-object v5, v0, LB00;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v5, v0, LB00;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 132
     .line 133
@@ -385,7 +385,7 @@
 
     .line 147
     .line 148
-    invoke-static {}, Lcom/mahboub/herodnsttt/activities/MainActivity;->x()Z
+    invoke-static {}, Lcom/aboualakbar/app/activities/MainActivity;->x()Z
 
     .line 149
     .line 150

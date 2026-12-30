@@ -28,7 +28,7 @@
 
     .line 2
     .line 3
-    iget-object v0, p1, Lfb0;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v0, p1, Lfb0;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 4
     .line 5

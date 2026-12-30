@@ -64,7 +64,7 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/mahboub/herodnsttt/activities/MainActivity;
+    check-cast v0, Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 4
     .line 5
@@ -76,7 +76,7 @@
 
     .line 8
     .line 9
-    sget-boolean v2, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v2, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 10
     .line 11
@@ -84,7 +84,7 @@
 
     .line 12
     .line 13
-    invoke-virtual {v0}, Lcom/mahboub/herodnsttt/activities/MainActivity;->v0()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/aboualakbar/app/activities/MainActivity;->v0()Ljava/lang/String;
 
     .line 14
     .line 15
@@ -112,7 +112,7 @@
 
     .line 26
     .line 27
-    invoke-virtual {v0}, Lcom/mahboub/herodnsttt/activities/MainActivity;->c1()V
+    invoke-virtual {v0}, Lcom/aboualakbar/app/activities/MainActivity;->c1()V
 
     .line 28
     .line 29
@@ -124,7 +124,7 @@
     const/4 v2, 0x1
 
     .line 32
-    sput-boolean v2, Lcom/mahboub/herodnsttt/activities/MainActivity;->X:Z
+    sput-boolean v2, Lcom/aboualakbar/app/activities/MainActivity;->X:Z
 
     .line 33
     .line 34
@@ -132,11 +132,11 @@
 
     .line 35
     .line 36
-    sput-boolean v2, Lcom/mahboub/herodnsttt/activities/MainActivity;->a0:Z
+    sput-boolean v2, Lcom/aboualakbar/app/activities/MainActivity;->a0:Z
 
     .line 37
     .line 38
-    sput-boolean v3, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sput-boolean v3, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 39
     .line 40
@@ -144,12 +144,12 @@
 
     .line 41
     .line 42
-    invoke-virtual {v0, p1}, Lcom/mahboub/herodnsttt/activities/MainActivity;->n1(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/aboualakbar/app/activities/MainActivity;->n1(Ljava/lang/String;)V
 
     .line 43
     .line 44
     .line 45
-    iget-boolean p1, v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->E:Z
+    iget-boolean p1, v0, Lcom/aboualakbar/app/activities/MainActivity;->E:Z
 
     .line 46
     .line 47
@@ -172,15 +172,15 @@
     const/4 p1, 0x0
 
     .line 56
-    sput-boolean p1, Lcom/mahboub/herodnsttt/activities/MainActivity;->X:Z
+    sput-boolean p1, Lcom/aboualakbar/app/activities/MainActivity;->X:Z
 
     .line 57
     .line 58
-    sput-boolean p1, Lcom/mahboub/herodnsttt/activities/MainActivity;->a0:Z
+    sput-boolean p1, Lcom/aboualakbar/app/activities/MainActivity;->a0:Z
 
     .line 59
     .line 60
-    sput-boolean p1, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sput-boolean p1, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 61
     .line 62

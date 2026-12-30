@@ -1572,7 +1572,7 @@
     move-result-object v0
 
     .line 740
-    const-string v1, "(?i)(?:hero|hysteria|hysteria2|hy2|vless|vmess|trojan|ss|herodnstt(?:-[a-z]+)?)://[^\\s]+"
+    const-string v1, "(?i)(?:hero|hysteria|hysteria2|hy2|vless|vmess|trojan|ss|aboualakbar(?:-[a-z]+)?)://[^\\s]+"
 
     .line 741
     .line 742

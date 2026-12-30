@@ -99,7 +99,7 @@
 
     .line 20
     .line 21
-    check-cast v0, Lcom/mahboub/herodnsttt/activities/MainActivity;
+    check-cast v0, Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 22
     .line 23
@@ -393,7 +393,7 @@
 
     .line 70
     .line 71
-    check-cast p3, Lcom/mahboub/herodnsttt/activities/MainActivity;
+    check-cast p3, Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 72
     .line 73
@@ -426,11 +426,11 @@
 
     .line 86
     :goto_1
-    sget-boolean p2, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean p2, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 87
     .line 88
-    invoke-virtual {p3, p4, p1}, Lcom/mahboub/herodnsttt/activities/MainActivity;->R(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p3, p4, p1}, Lcom/aboualakbar/app/activities/MainActivity;->R(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 89
     .line 90
@@ -492,7 +492,7 @@
 
     .line 119
     .line 120
-    invoke-virtual {p3, p2, p4}, Lcom/mahboub/herodnsttt/activities/MainActivity;->U(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {p3, p2, p4}, Lcom/aboualakbar/app/activities/MainActivity;->U(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 121
     .line 122
@@ -508,7 +508,7 @@
 
     .line 127
     .line 128
-    invoke-virtual {p3, p4, v0}, Lcom/mahboub/herodnsttt/activities/MainActivity;->U(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {p3, p4, v0}, Lcom/aboualakbar/app/activities/MainActivity;->U(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 129
     .line 130
@@ -536,7 +536,7 @@
 
     .line 141
     .line 142
-    invoke-virtual {p3, p2, p4}, Lcom/mahboub/herodnsttt/activities/MainActivity;->U(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {p3, p2, p4}, Lcom/aboualakbar/app/activities/MainActivity;->U(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 143
     .line 144
@@ -573,7 +573,7 @@
     .line 158
     .line 159
     :goto_2
-    invoke-virtual {p3, p2, p1}, Lcom/mahboub/herodnsttt/activities/MainActivity;->R(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p3, p2, p1}, Lcom/aboualakbar/app/activities/MainActivity;->R(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 160
     .line 161

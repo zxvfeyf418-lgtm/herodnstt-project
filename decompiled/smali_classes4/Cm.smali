@@ -9607,7 +9607,7 @@
 
     .line 1385
     .line 1386
-    const-string v1, "Direct backend requires MahboubDNS or magicdns"
+    const-string v1, "Direct backend requires AbuAlAkbarDNS or magicdns"
 
     .line 1387
     .line 1388
@@ -9745,7 +9745,7 @@
 
     .line 1452
     .line 1453
-    const-string v1, "Direct/TCP transport requires MahboubDNS"
+    const-string v1, "Direct/TCP transport requires AbuAlAkbarDNS"
 
     .line 1454
     .line 1455
@@ -11167,7 +11167,7 @@
 
     .line 2138
     .line 2139
-    const-string v1, "Unsupported MahboubDNS transport"
+    const-string v1, "Unsupported AbuAlAkbarDNS transport"
 
     .line 2140
     .line 2141

@@ -437,7 +437,7 @@
 
     .line 143
     .line 144
-    check-cast v3, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    check-cast v3, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 145
     .line 146
@@ -837,7 +837,7 @@
 
     .line 329
     .line 330
-    check-cast v7, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    check-cast v7, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 331
     .line 332
@@ -1172,7 +1172,7 @@
 
     .line 491
     .line 492
-    check-cast v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    check-cast v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 493
     .line 494
@@ -1230,7 +1230,7 @@
 
     .line 517
     .line 518
-    check-cast v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    check-cast v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 519
     .line 520
@@ -1377,7 +1377,7 @@
 
     .line 590
     .line 591
-    check-cast v4, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    check-cast v4, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 592
     .line 593
@@ -1561,7 +1561,7 @@
 
     .line 19
     .line 20
-    check-cast v1, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    check-cast v1, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 21
     .line 22
@@ -1585,7 +1585,7 @@
 
     .line 31
     .line 32
-    check-cast v3, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    check-cast v3, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 33
     .line 34
@@ -1637,7 +1637,7 @@
 
     .line 57
     .line 58
-    check-cast v3, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    check-cast v3, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 59
     .line 60
@@ -1711,7 +1711,7 @@
 
     .line 91
     .line 92
-    check-cast v3, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    check-cast v3, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 93
     .line 94
@@ -1767,7 +1767,7 @@
 
     .line 118
     .line 119
-    check-cast v2, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    check-cast v2, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 120
     .line 121
@@ -1815,7 +1815,7 @@
 
     .line 142
     .line 143
-    check-cast v2, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    check-cast v2, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 144
     .line 145
@@ -2167,7 +2167,7 @@
 
     .line 79
     .line 80
-    check-cast v12, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    check-cast v12, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 81
     .line 82
@@ -2180,7 +2180,7 @@
     .line 85
     .line 86
     .line 87
-    iget-object v12, v12, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->a:Landroid/net/Network;
+    iget-object v12, v12, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->a:Landroid/net/Network;
 
     .line 88
     .line 89
@@ -2539,7 +2539,7 @@
 
     .line 259
     .line 260
-    check-cast v12, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    check-cast v12, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 261
     .line 262
@@ -3477,7 +3477,7 @@
 
     .line 692
     .line 693
-    check-cast v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    check-cast v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 694
     .line 695
@@ -3693,7 +3693,7 @@
 
     .line 786
     .line 787
-    check-cast v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    check-cast v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 788
     .line 789
@@ -3722,11 +3722,11 @@
 
     .line 801
     .line 802
-    check-cast v2, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    check-cast v2, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 803
     .line 804
-    invoke-static {v2}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->b(Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;)Landroid/app/PendingIntent;
+    invoke-static {v2}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->b(Lcom/aboualakbar/app/dnstt/TunnelVpnService;)Landroid/app/PendingIntent;
 
     .line 805
     .line 806

@@ -7292,7 +7292,7 @@
 
     .line 12
     .line 13
-    check-cast v0, Lcom/mahboub/herodnsttt/activities/MainActivity;
+    check-cast v0, Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 14
     .line 15
@@ -7304,7 +7304,7 @@
 
     .line 18
     .line 19
-    sget-boolean v1, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v1, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 20
     .line 21
@@ -7355,7 +7355,7 @@
 
     .line 45
     .line 46
-    invoke-virtual {v0}, Lcom/mahboub/herodnsttt/activities/MainActivity;->U0()V
+    invoke-virtual {v0}, Lcom/aboualakbar/app/activities/MainActivity;->U0()V
 
     .line 47
     .line 48
@@ -7377,7 +7377,7 @@
 
     .line 56
     .line 57
-    const-class p2, Lcom/mahboub/herodnsttt/activities/LogsActivity;
+    const-class p2, Lcom/aboualakbar/app/activities/LogsActivity;
 
     .line 58
     .line 59
@@ -7408,7 +7408,7 @@
 
     .line 72
     .line 73
-    const-class p2, Lcom/mahboub/herodnsttt/activities/AboutActivity;
+    const-class p2, Lcom/aboualakbar/app/activities/AboutActivity;
 
     .line 74
     .line 75
@@ -7435,7 +7435,7 @@
 
     .line 86
     .line 87
-    invoke-virtual {v0}, Lcom/mahboub/herodnsttt/activities/MainActivity;->h1()V
+    invoke-virtual {v0}, Lcom/aboualakbar/app/activities/MainActivity;->h1()V
 
     .line 88
     .line 89
@@ -7453,7 +7453,7 @@
 
     .line 95
     .line 96
-    invoke-virtual {v0}, Lcom/mahboub/herodnsttt/activities/MainActivity;->W0()V
+    invoke-virtual {v0}, Lcom/aboualakbar/app/activities/MainActivity;->W0()V
 
     .line 97
     .line 98

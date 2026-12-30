@@ -2145,7 +2145,7 @@
     return-void
 .end method
 
-.method public static G(Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;Ljava/lang/String;)V
+.method public static G(Lcom/aboualakbar/app/dnstt/SocksHttpService;Ljava/lang/String;)V
     .locals 4
 
     .line 1

@@ -7,7 +7,7 @@
 
 
 # instance fields
-.field public final a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+.field public final a:Lcom/aboualakbar/app/activities/MainActivity;
 
 .field public final b:LgR;
 
@@ -43,7 +43,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/mahboub/herodnsttt/activities/MainActivity;LgR;)V
+.method public constructor <init>(Lcom/aboualakbar/app/activities/MainActivity;LgR;)V
     .locals 1
 
     .line 1
@@ -65,7 +65,7 @@
 
     .line 10
     .line 11
-    iput-object p1, p0, LSW;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iput-object p1, p0, LSW;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 12
     .line 13
@@ -191,7 +191,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, LSW;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v0, p0, LSW;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 2
     .line 3
@@ -242,7 +242,7 @@
 
     .line 2
     .line 3
-    iget-object v1, p0, LSW;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v1, p0, LSW;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 4
     .line 5
@@ -408,7 +408,7 @@
 
     .line 27
     .line 28
-    iget-object v5, p0, LSW;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v5, p0, LSW;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 29
     .line 30
@@ -768,11 +768,11 @@
 
     .line 6
     .line 7
-    iget-object v0, v0, LgR;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v0, v0, LgR;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 8
     .line 9
-    invoke-static {v0}, Lcom/mahboub/herodnsttt/activities/MainActivity;->g(Lcom/mahboub/herodnsttt/activities/MainActivity;)Z
+    invoke-static {v0}, Lcom/aboualakbar/app/activities/MainActivity;->g(Lcom/aboualakbar/app/activities/MainActivity;)Z
 
     .line 10
     .line 11
@@ -792,7 +792,7 @@
 
     .line 18
     .line 19
-    iget-object v1, p0, LSW;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v1, p0, LSW;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 20
     .line 21

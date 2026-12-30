@@ -3810,8 +3810,8 @@
     <public type="drawable" name="hero_gold_pulse" id="0x7f080218" />
     <public type="drawable" name="hero_gold_status" id="0x7f080219" />
     <public type="drawable" name="hero_icon_chip" id="0x7f08021a" />
-    <public type="drawable" name="hero_mahboub_eagle" id="0x7f08021b" />
-    <public type="drawable" name="hero_mahboub_signature_flourish" id="0x7f08021c" />
+    <public type="drawable" name="abou_al_akbar_eagle" id="0x7f08021b" />
+    <public type="drawable" name="abou_al_akbar_signature_flourish" id="0x7f08021c" />
     <public type="drawable" name="hero_metric_divider" id="0x7f08021d" />
     <public type="drawable" name="hero_name" id="0x7f08021e" />
     <public type="drawable" name="hero_nav_bar" id="0x7f08021f" />
@@ -4217,7 +4217,7 @@
     <public type="id" name="btnProtocolMagicHttp" id="0x7f0a00f1" />
     <public type="id" name="btnProtocolMagicdns" id="0x7f0a00f2" />
     <public type="id" name="btnProtocolMagicws" id="0x7f0a00f3" />
-    <public type="id" name="btnProtocolMahboub" id="0x7f0a00f4" />
+    <public type="id" name="btnProtocolAbuAlAkbar" id="0x7f0a00f4" />
     <public type="id" name="btnProtocolOpenConnect" id="0x7f0a00f5" />
     <public type="id" name="btnProtocolSlipstream" id="0x7f0a00f6" />
     <public type="id" name="btnRecentDns" id="0x7f0a00f7" />
@@ -4753,7 +4753,7 @@
     <public type="id" name="m3_side_sheet" id="0x7f0a0309" />
     <public type="id" name="magicProtocolSpinner" id="0x7f0a030a" />
     <public type="id" name="magicdnsSettings" id="0x7f0a030b" />
-    <public type="id" name="mahboubSignature" id="0x7f0a030c" />
+    <public type="id" name="abouAlAkbarSignature" id="0x7f0a030c" />
     <public type="id" name="mainForwardDns" id="0x7f0a030d" />
     <public type="id" name="mainGetIsp" id="0x7f0a030e" />
     <public type="id" name="mainIspDns" id="0x7f0a030f" />
@@ -5842,8 +5842,8 @@
     <public type="string" name="hero_home_ready_hint" id="0x7f1200e6" />
     <public type="string" name="hero_home_test_connection" id="0x7f1200e7" />
     <public type="string" name="hero_home_toolbar_title" id="0x7f1200e8" />
-    <public type="string" name="hero_mahboub_signature" id="0x7f1200e9" />
-    <public type="string" name="hero_mahboub_signature_description" id="0x7f1200ea" />
+    <public type="string" name="abou_al_akbar_signature" id="0x7f1200e9" />
+    <public type="string" name="abou_al_akbar_signature_description" id="0x7f1200ea" />
     <public type="string" name="hide_bottom_view_on_scroll_behavior" id="0x7f1200eb" />
     <public type="string" name="icon_content_description" id="0x7f1200ec" />
     <public type="string" name="item_view_role_description" id="0x7f1200ed" />
@@ -6618,8 +6618,8 @@
     <public type="style" name="Theme.AppCompat.NoActionBar" id="0x7f130299" />
     <public type="style" name="Theme.AppodealStackConsentActivity" id="0x7f13029a" />
     <public type="style" name="Theme.Design.Light.BottomSheetDialog" id="0x7f13029e" />
-    <public type="style" name="Theme.HeroDNSTT" id="0x7f1302a2" />
-    <public type="style" name="Theme.HeroDNSTT.Light" id="0x7f1302a3" />
+    <public type="style" name="Theme.AbouAlAkbar" id="0x7f1302a2" />
+    <public type="style" name="Theme.AbouAlAkbar.Light" id="0x7f1302a3" />
     <public type="style" name="Theme.Material3.Dark" id="0x7f1302a5" />
     <public type="style" name="Theme.Material3.Dark.Dialog" id="0x7f1302a7" />
     <public type="style" name="Theme.Material3.Dark.NoActionBar" id="0x7f1302ab" />

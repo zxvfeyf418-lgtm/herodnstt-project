@@ -9,17 +9,17 @@
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+.field public final synthetic b:Lcom/aboualakbar/app/activities/MainActivity;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/mahboub/herodnsttt/activities/MainActivity;I)V
+.method public synthetic constructor <init>(Lcom/aboualakbar/app/activities/MainActivity;I)V
     .locals 0
 
     .line 1
     iput p2, p0, LnQ;->a:I
 
-    iput-object p1, p0, LnQ;->b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iput-object p1, p0, LnQ;->b:Lcom/aboualakbar/app/activities/MainActivity;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -78,7 +78,7 @@
     const/4 v11, 0x0
 
     .line 23
-    iget-object v12, v1, LnQ;->b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v12, v1, LnQ;->b:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 24
     .line 25
@@ -87,11 +87,11 @@
     .line 26
     .line 27
     .line 28
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 29
     .line 30
-    invoke-virtual {v12, v11, v11}, Lcom/mahboub/herodnsttt/activities/MainActivity;->a1(ZZ)V
+    invoke-virtual {v12, v11, v11}, Lcom/aboualakbar/app/activities/MainActivity;->a1(ZZ)V
 
     .line 31
     .line 32
@@ -122,7 +122,7 @@
 
     .line 46
     :pswitch_0
-    iget-object v0, v12, Lcom/mahboub/herodnsttt/activities/MainActivity;->n:LB00;
+    iget-object v0, v12, Lcom/aboualakbar/app/activities/MainActivity;->n:LB00;
 
     .line 47
     .line 48
@@ -152,7 +152,7 @@
 
     .line 60
     :pswitch_1
-    iget-object v0, v12, Lcom/mahboub/herodnsttt/activities/MainActivity;->n:LB00;
+    iget-object v0, v12, Lcom/aboualakbar/app/activities/MainActivity;->n:LB00;
 
     .line 61
     .line 62
@@ -170,7 +170,7 @@
 
     .line 68
     :pswitch_2
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 69
     .line 70
@@ -183,7 +183,7 @@
 
     .line 74
     .line 75
-    const-class v2, Lcom/mahboub/herodnsttt/activities/AboutActivity;
+    const-class v2, Lcom/aboualakbar/app/activities/AboutActivity;
 
     .line 76
     .line 77
@@ -201,7 +201,7 @@
 
     .line 84
     :pswitch_3
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 85
     .line 86
@@ -227,11 +227,11 @@
 
     .line 97
     :pswitch_4
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 98
     .line 99
-    invoke-virtual {v12, v10, v10}, Lcom/mahboub/herodnsttt/activities/MainActivity;->a1(ZZ)V
+    invoke-virtual {v12, v10, v10}, Lcom/aboualakbar/app/activities/MainActivity;->a1(ZZ)V
 
     .line 100
     .line 101
@@ -240,11 +240,11 @@
 
     .line 103
     :pswitch_5
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 104
     .line 105
-    invoke-virtual {v12, v10, v10}, Lcom/mahboub/herodnsttt/activities/MainActivity;->a1(ZZ)V
+    invoke-virtual {v12, v10, v10}, Lcom/aboualakbar/app/activities/MainActivity;->a1(ZZ)V
 
     .line 106
     .line 107
@@ -253,7 +253,7 @@
 
     .line 109
     :pswitch_6
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 110
     .line 111
@@ -307,7 +307,7 @@
 
     .line 135
     .line 136
-    invoke-virtual {v12, v0}, Lcom/mahboub/herodnsttt/activities/MainActivity;->r1(Ljava/lang/String;)V
+    invoke-virtual {v12, v0}, Lcom/aboualakbar/app/activities/MainActivity;->r1(Ljava/lang/String;)V
 
     .line 137
     .line 138
@@ -453,7 +453,7 @@
 
     .line 208
     .line 209
-    invoke-direct {v4, v12, v0, v11}, LBQ;-><init>(Lcom/mahboub/herodnsttt/activities/MainActivity;Lorg/json/JSONArray;I)V
+    invoke-direct {v4, v12, v0, v11}, LBQ;-><init>(Lcom/aboualakbar/app/activities/MainActivity;Lorg/json/JSONArray;I)V
 
     .line 210
     .line 211
@@ -471,7 +471,7 @@
 
     .line 218
     .line 219
-    invoke-direct {v3, v12, v8}, LoQ;-><init>(Lcom/mahboub/herodnsttt/activities/MainActivity;I)V
+    invoke-direct {v3, v12, v8}, LoQ;-><init>(Lcom/aboualakbar/app/activities/MainActivity;I)V
 
     .line 220
     .line 221
@@ -501,7 +501,7 @@
 
     .line 233
     .line 234
-    invoke-virtual {v12, v0}, Lcom/mahboub/herodnsttt/activities/MainActivity;->r1(Ljava/lang/String;)V
+    invoke-virtual {v12, v0}, Lcom/aboualakbar/app/activities/MainActivity;->r1(Ljava/lang/String;)V
 
     .line 235
     .line 236
@@ -511,7 +511,7 @@
 
     .line 238
     :pswitch_7
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 239
     .line 240
@@ -520,7 +520,7 @@
     .line 241
     .line 242
     .line 243
-    iget-object v13, v1, LnQ;->b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v13, v1, LnQ;->b:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 244
     .line 245
@@ -580,7 +580,7 @@
     move-result-object v15
 
     .line 273
-    invoke-virtual {v13, v3, v7}, Lcom/mahboub/herodnsttt/activities/MainActivity;->U(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v13, v3, v7}, Lcom/aboualakbar/app/activities/MainActivity;->U(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 274
     .line 275
@@ -630,7 +630,7 @@
 
     .line 298
     .line 299
-    invoke-direct/range {v12 .. v18}, LyQ;-><init>(Lcom/mahboub/herodnsttt/activities/MainActivity;Ljava/lang/String;Ljava/lang/String;Landroid/view/View;Landroid/widget/TextView;I)V
+    invoke-direct/range {v12 .. v18}, LyQ;-><init>(Lcom/aboualakbar/app/activities/MainActivity;Ljava/lang/String;Ljava/lang/String;Landroid/view/View;Landroid/widget/TextView;I)V
 
     .line 300
     .line 301
@@ -653,11 +653,11 @@
 
     .line 311
     :pswitch_8
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 312
     .line 313
-    invoke-virtual {v12}, Lcom/mahboub/herodnsttt/activities/MainActivity;->u0()Ljava/lang/String;
+    invoke-virtual {v12}, Lcom/aboualakbar/app/activities/MainActivity;->u0()Ljava/lang/String;
 
     .line 314
     .line 315
@@ -669,7 +669,7 @@
 
     .line 318
     .line 319
-    invoke-direct {v2, v12, v0, v8}, LzQ;-><init>(Lcom/mahboub/herodnsttt/activities/MainActivity;Ljava/lang/String;I)V
+    invoke-direct {v2, v12, v0, v8}, LzQ;-><init>(Lcom/aboualakbar/app/activities/MainActivity;Ljava/lang/String;I)V
 
     .line 320
     .line 321
@@ -700,11 +700,11 @@
 
     .line 335
     :pswitch_9
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 336
     .line 337
-    invoke-virtual {v12}, Lcom/mahboub/herodnsttt/activities/MainActivity;->T0()V
+    invoke-virtual {v12}, Lcom/aboualakbar/app/activities/MainActivity;->T0()V
 
     .line 338
     .line 339
@@ -713,7 +713,7 @@
 
     .line 341
     :pswitch_a
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 342
     .line 343
@@ -725,11 +725,11 @@
 
     .line 346
     .line 347
-    iget-object v13, v1, LnQ;->b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v13, v1, LnQ;->b:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 348
     .line 349
-    invoke-virtual {v13, v0, v6}, Lcom/mahboub/herodnsttt/activities/MainActivity;->U(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v13, v0, v6}, Lcom/aboualakbar/app/activities/MainActivity;->U(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 350
     .line 351
@@ -759,7 +759,7 @@
     .line 363
     .line 364
     :try_start_1
-    invoke-virtual {v13}, Lcom/mahboub/herodnsttt/activities/MainActivity;->Z()Lorg/json/JSONObject;
+    invoke-virtual {v13}, Lcom/aboualakbar/app/activities/MainActivity;->Z()Lorg/json/JSONObject;
 
     .line 365
     .line 366
@@ -795,7 +795,7 @@
 
     .line 379
     .line 380
-    invoke-virtual {v13}, Lcom/mahboub/herodnsttt/activities/MainActivity;->T0()V
+    invoke-virtual {v13}, Lcom/aboualakbar/app/activities/MainActivity;->T0()V
 
     .line 381
     .line 382
@@ -809,7 +809,7 @@
 
     .line 386
     .line 387
-    invoke-virtual {v13, v3, v7}, Lcom/mahboub/herodnsttt/activities/MainActivity;->U(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v13, v3, v7}, Lcom/aboualakbar/app/activities/MainActivity;->U(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 388
     .line 389
@@ -829,7 +829,7 @@
 
     .line 396
     .line 397
-    invoke-virtual {v13}, Lcom/mahboub/herodnsttt/activities/MainActivity;->T0()V
+    invoke-virtual {v13}, Lcom/aboualakbar/app/activities/MainActivity;->T0()V
 
     .line 398
     .line 399
@@ -840,7 +840,7 @@
     .line 402
     :cond_5
     :try_start_2
-    invoke-virtual {v13}, Lcom/mahboub/herodnsttt/activities/MainActivity;->K1()V
+    invoke-virtual {v13}, Lcom/aboualakbar/app/activities/MainActivity;->K1()V
     :try_end_2
     .catch Ljava/lang/IllegalArgumentException; {:try_start_2 .. :try_end_2} :catch_2
 
@@ -867,7 +867,7 @@
 
     .line 414
     .line 415
-    invoke-virtual {v13, v3, v2}, Lcom/mahboub/herodnsttt/activities/MainActivity;->U(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v13, v3, v2}, Lcom/aboualakbar/app/activities/MainActivity;->U(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 416
     .line 417
@@ -911,7 +911,7 @@
     move-result-object v14
 
     .line 437
-    iget-object v2, v13, Lcom/mahboub/herodnsttt/activities/MainActivity;->A:Lfj0;
+    iget-object v2, v13, Lcom/aboualakbar/app/activities/MainActivity;->A:Lfj0;
 
     .line 438
     .line 439
@@ -925,7 +925,7 @@
     .line 443
     .line 444
     :cond_6
-    invoke-virtual {v13}, Lcom/mahboub/herodnsttt/activities/MainActivity;->J1()Z
+    invoke-virtual {v13}, Lcom/aboualakbar/app/activities/MainActivity;->J1()Z
 
     .line 445
     .line 446
@@ -976,7 +976,7 @@
 
     .line 468
     .line 469
-    invoke-direct/range {v12 .. v18}, LIQ;-><init>(Lcom/mahboub/herodnsttt/activities/MainActivity;Ljava/lang/String;Ljava/lang/String;ZLandroid/view/View;Landroid/widget/TextView;)V
+    invoke-direct/range {v12 .. v18}, LIQ;-><init>(Lcom/aboualakbar/app/activities/MainActivity;Ljava/lang/String;Ljava/lang/String;ZLandroid/view/View;Landroid/widget/TextView;)V
 
     .line 470
     .line 471
@@ -1087,7 +1087,7 @@
     move-result-object v14
 
     .line 524
-    invoke-virtual {v13, v3, v7}, Lcom/mahboub/herodnsttt/activities/MainActivity;->U(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v13, v3, v7}, Lcom/aboualakbar/app/activities/MainActivity;->U(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 525
     .line 526
@@ -1137,7 +1137,7 @@
 
     .line 549
     .line 550
-    invoke-direct/range {v12 .. v18}, LyQ;-><init>(Lcom/mahboub/herodnsttt/activities/MainActivity;Ljava/lang/String;Ljava/lang/String;Landroid/view/View;Landroid/widget/TextView;I)V
+    invoke-direct/range {v12 .. v18}, LyQ;-><init>(Lcom/aboualakbar/app/activities/MainActivity;Ljava/lang/String;Ljava/lang/String;Landroid/view/View;Landroid/widget/TextView;I)V
 
     .line 551
     .line 552
@@ -1161,7 +1161,7 @@
 
     .line 562
     :pswitch_b
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 563
     .line 564
@@ -1210,7 +1210,7 @@
 
     .line 586
     .line 587
-    invoke-virtual {v12, v3, v4}, Lcom/mahboub/herodnsttt/activities/MainActivity;->U(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v12, v3, v4}, Lcom/aboualakbar/app/activities/MainActivity;->U(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 588
     .line 589
@@ -1237,7 +1237,7 @@
     const/4 v5, 0x2
 
     .line 600
-    invoke-direct {v4, v12, v5}, LoQ;-><init>(Lcom/mahboub/herodnsttt/activities/MainActivity;I)V
+    invoke-direct {v4, v12, v5}, LoQ;-><init>(Lcom/aboualakbar/app/activities/MainActivity;I)V
 
     .line 601
     .line 602
@@ -1276,7 +1276,7 @@
 
     .line 620
     :pswitch_c
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 621
     .line 622
@@ -1320,7 +1320,7 @@
 
     .line 641
     .line 642
-    invoke-virtual {v12}, Lcom/mahboub/herodnsttt/activities/MainActivity;->C0()V
+    invoke-virtual {v12}, Lcom/aboualakbar/app/activities/MainActivity;->C0()V
 
     .line 643
     .line 644
@@ -1342,7 +1342,7 @@
     .line 651
     .line 652
     .line 653
-    invoke-virtual {v12, v0}, Lcom/mahboub/herodnsttt/activities/MainActivity;->l0(Landroid/content/Intent;)V
+    invoke-virtual {v12, v0}, Lcom/aboualakbar/app/activities/MainActivity;->l0(Landroid/content/Intent;)V
 
     .line 654
     .line 655
@@ -1352,7 +1352,7 @@
 
     .line 657
     :pswitch_d
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 658
     .line 659
@@ -1393,7 +1393,7 @@
 
     .line 677
     .line 678
-    const-string v4, "MahboubDNS"
+    const-string v4, "AbuAlAkbarDNS"
 
     .line 679
     .line 680
@@ -1421,11 +1421,11 @@
 
     .line 691
     .line 692
-    const-string v4, "libherodnstt.so"
+    const-string v4, "libaboualakbar.so"
 
     .line 693
     .line 694
-    const-string v5, "libmahboubclient.so"
+    const-string v5, "libaboualakbarclient.so"
 
     .line 695
     .line 696
@@ -1587,11 +1587,11 @@
 
     .line 775
     :pswitch_e
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 776
     .line 777
-    invoke-virtual {v12}, Lcom/mahboub/herodnsttt/activities/MainActivity;->b1()V
+    invoke-virtual {v12}, Lcom/aboualakbar/app/activities/MainActivity;->b1()V
 
     .line 778
     .line 779
@@ -1600,7 +1600,7 @@
 
     .line 781
     :pswitch_f
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 782
     .line 783
@@ -1660,7 +1660,7 @@
     .line 809
     .line 810
     .line 811
-    invoke-virtual {v12}, Lcom/mahboub/herodnsttt/activities/MainActivity;->E1()V
+    invoke-virtual {v12}, Lcom/aboualakbar/app/activities/MainActivity;->E1()V
 
     .line 812
     .line 813
@@ -1669,11 +1669,11 @@
 
     .line 815
     :pswitch_10
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 816
     .line 817
-    invoke-virtual {v12}, Lcom/mahboub/herodnsttt/activities/MainActivity;->W0()V
+    invoke-virtual {v12}, Lcom/aboualakbar/app/activities/MainActivity;->W0()V
 
     .line 818
     .line 819
@@ -1682,7 +1682,7 @@
 
     .line 821
     :pswitch_11
-    iget-object v0, v12, Lcom/mahboub/herodnsttt/activities/MainActivity;->n:LB00;
+    iget-object v0, v12, Lcom/aboualakbar/app/activities/MainActivity;->n:LB00;
 
     .line 822
     .line 823
@@ -1699,7 +1699,7 @@
 
     .line 829
     :cond_c
-    invoke-virtual {v12}, Lcom/mahboub/herodnsttt/activities/MainActivity;->O()Z
+    invoke-virtual {v12}, Lcom/aboualakbar/app/activities/MainActivity;->O()Z
 
     .line 830
     .line 831
@@ -1711,7 +1711,7 @@
 
     .line 834
     .line 835
-    invoke-virtual {v12}, Lcom/mahboub/herodnsttt/activities/MainActivity;->U0()V
+    invoke-virtual {v12}, Lcom/aboualakbar/app/activities/MainActivity;->U0()V
 
     .line 836
     .line 837
@@ -1720,7 +1720,7 @@
 
     .line 839
     :cond_d
-    invoke-virtual {v12}, Lcom/mahboub/herodnsttt/activities/MainActivity;->K()Z
+    invoke-virtual {v12}, Lcom/aboualakbar/app/activities/MainActivity;->K()Z
 
     .line 840
     .line 841
@@ -1736,7 +1736,7 @@
 
     .line 846
     :cond_e
-    iget-object v0, v12, Lcom/mahboub/herodnsttt/activities/MainActivity;->w:Lkb0;
+    iget-object v0, v12, Lcom/aboualakbar/app/activities/MainActivity;->w:Lkb0;
 
     .line 847
     .line 848
@@ -1764,7 +1764,7 @@
 
     .line 859
     :cond_f
-    iget-object v0, v12, Lcom/mahboub/herodnsttt/activities/MainActivity;->w:Lkb0;
+    iget-object v0, v12, Lcom/aboualakbar/app/activities/MainActivity;->w:Lkb0;
 
     .line 860
     .line 861
@@ -1792,7 +1792,7 @@
 
     .line 871
     .line 872
-    iget-object v4, v12, Lcom/mahboub/herodnsttt/activities/MainActivity;->w:Lkb0;
+    iget-object v4, v12, Lcom/aboualakbar/app/activities/MainActivity;->w:Lkb0;
 
     .line 873
     .line 874
@@ -1858,7 +1858,7 @@
 
     .line 902
     .line 903
-    invoke-direct {v3, v12, v11}, LoQ;-><init>(Lcom/mahboub/herodnsttt/activities/MainActivity;I)V
+    invoke-direct {v3, v12, v11}, LoQ;-><init>(Lcom/aboualakbar/app/activities/MainActivity;I)V
 
     .line 904
     .line 905
@@ -1882,7 +1882,7 @@
 
     .line 914
     .line 915
-    invoke-virtual {v12, v0}, Lcom/mahboub/herodnsttt/activities/MainActivity;->j1(Ljava/lang/String;)V
+    invoke-virtual {v12, v0}, Lcom/aboualakbar/app/activities/MainActivity;->j1(Ljava/lang/String;)V
 
     .line 916
     .line 917
@@ -1892,11 +1892,11 @@
 
     .line 919
     :pswitch_12
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 920
     .line 921
-    invoke-virtual {v12}, Lcom/mahboub/herodnsttt/activities/MainActivity;->U0()V
+    invoke-virtual {v12}, Lcom/aboualakbar/app/activities/MainActivity;->U0()V
 
     .line 922
     .line 923
@@ -1905,7 +1905,7 @@
 
     .line 925
     :pswitch_13
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 926
     .line 927
@@ -1913,7 +1913,7 @@
 
     .line 928
     .line 929
-    invoke-virtual {v12, v0}, Lcom/mahboub/herodnsttt/activities/MainActivity;->StartStop(Landroid/view/View;)V
+    invoke-virtual {v12, v0}, Lcom/aboualakbar/app/activities/MainActivity;->StartStop(Landroid/view/View;)V
 
     .line 930
     .line 931
@@ -1922,7 +1922,7 @@
 
     .line 933
     :pswitch_14
-    iget-object v0, v12, Lcom/mahboub/herodnsttt/activities/MainActivity;->n:LB00;
+    iget-object v0, v12, Lcom/aboualakbar/app/activities/MainActivity;->n:LB00;
 
     .line 934
     .line 935
@@ -1940,11 +1940,11 @@
 
     .line 941
     :pswitch_15
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 942
     .line 943
-    invoke-virtual {v12}, Lcom/mahboub/herodnsttt/activities/MainActivity;->t0()Z
+    invoke-virtual {v12}, Lcom/aboualakbar/app/activities/MainActivity;->t0()Z
 
     .line 944
     .line 945
@@ -2008,12 +2008,12 @@
     .line 975
     :cond_14
     :try_start_3
-    invoke-virtual {v12}, Lcom/mahboub/herodnsttt/activities/MainActivity;->I()V
+    invoke-virtual {v12}, Lcom/aboualakbar/app/activities/MainActivity;->I()V
 
     .line 976
     .line 977
     .line 978
-    iget v0, v12, Lcom/mahboub/herodnsttt/activities/MainActivity;->o:I
+    iget v0, v12, Lcom/aboualakbar/app/activities/MainActivity;->o:I
 
     .line 979
     .line 980
@@ -2025,7 +2025,7 @@
     move-result-object v0
 
     .line 984
-    invoke-virtual {v12, v11}, Lcom/mahboub/herodnsttt/activities/MainActivity;->q(Z)Lorg/json/JSONObject;
+    invoke-virtual {v12, v11}, Lcom/aboualakbar/app/activities/MainActivity;->q(Z)Lorg/json/JSONObject;
 
     .line 985
     .line 986
@@ -2083,7 +2083,7 @@
 
     .line 1013
     .line 1014
-    invoke-direct {v4, v12, v0, v11}, LrQ;-><init>(Lcom/mahboub/herodnsttt/activities/MainActivity;Ljava/lang/String;I)V
+    invoke-direct {v4, v12, v0, v11}, LrQ;-><init>(Lcom/aboualakbar/app/activities/MainActivity;Ljava/lang/String;I)V
 
     .line 1015
     .line 1016
@@ -2108,7 +2108,7 @@
 
     .line 1025
     .line 1026
-    invoke-virtual {v12, v0}, Lcom/mahboub/herodnsttt/activities/MainActivity;->r1(Ljava/lang/String;)V
+    invoke-virtual {v12, v0}, Lcom/aboualakbar/app/activities/MainActivity;->r1(Ljava/lang/String;)V
 
     .line 1027
     .line 1028
@@ -2118,11 +2118,11 @@
 
     .line 1030
     :pswitch_16
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 1031
     .line 1032
-    invoke-virtual {v12}, Lcom/mahboub/herodnsttt/activities/MainActivity;->h1()V
+    invoke-virtual {v12}, Lcom/aboualakbar/app/activities/MainActivity;->h1()V
 
     .line 1033
     .line 1034
@@ -2131,7 +2131,7 @@
 
     .line 1036
     :pswitch_17
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 1037
     .line 1038
@@ -2144,7 +2144,7 @@
 
     .line 1042
     .line 1043
-    const-class v2, Lcom/mahboub/herodnsttt/activities/LogsActivity;
+    const-class v2, Lcom/aboualakbar/app/activities/LogsActivity;
 
     .line 1044
     .line 1045
@@ -2162,7 +2162,7 @@
 
     .line 1052
     :pswitch_18
-    iget-object v0, v12, Lcom/mahboub/herodnsttt/activities/MainActivity;->n:LB00;
+    iget-object v0, v12, Lcom/aboualakbar/app/activities/MainActivity;->n:LB00;
 
     .line 1053
     .line 1054
@@ -2175,7 +2175,7 @@
 
     .line 1058
     :pswitch_19
-    iget-object v0, v12, Lcom/mahboub/herodnsttt/activities/MainActivity;->n:LB00;
+    iget-object v0, v12, Lcom/aboualakbar/app/activities/MainActivity;->n:LB00;
 
     .line 1059
     .line 1060
@@ -2188,7 +2188,7 @@
 
     .line 1064
     :pswitch_1a
-    iget-object v0, v12, Lcom/mahboub/herodnsttt/activities/MainActivity;->n:LB00;
+    iget-object v0, v12, Lcom/aboualakbar/app/activities/MainActivity;->n:LB00;
 
     .line 1065
     .line 1066
@@ -2201,7 +2201,7 @@
 
     .line 1070
     :pswitch_1b
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 1071
     .line 1072
@@ -2241,7 +2241,7 @@
 
     .line 1089
     .line 1090
-    iget-object v9, v1, LnQ;->b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v9, v1, LnQ;->b:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 1091
     .line 1092
@@ -2249,7 +2249,7 @@
 
     .line 1093
     .line 1094
-    invoke-virtual {v9, v0, v2}, Lcom/mahboub/herodnsttt/activities/MainActivity;->U(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v9, v0, v2}, Lcom/aboualakbar/app/activities/MainActivity;->U(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 1095
     .line 1096
@@ -2269,7 +2269,7 @@
 
     .line 1103
     .line 1104
-    invoke-direct {v0, v9, v8}, LlQ;-><init>(Lcom/mahboub/herodnsttt/activities/MainActivity;I)V
+    invoke-direct {v0, v9, v8}, LlQ;-><init>(Lcom/aboualakbar/app/activities/MainActivity;I)V
 
     .line 1105
     .line 1106
@@ -2313,7 +2313,7 @@
 
     .line 1124
     .line 1125
-    sget-boolean v3, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v3, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 1126
     .line 1127
@@ -2347,12 +2347,12 @@
 
     .line 1142
     .line 1143
-    invoke-virtual {v12, v4, v2}, Lcom/mahboub/herodnsttt/activities/MainActivity;->R(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v12, v4, v2}, Lcom/aboualakbar/app/activities/MainActivity;->R(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 1144
     .line 1145
     .line 1146
-    invoke-virtual {v12, v0}, Lcom/mahboub/herodnsttt/activities/MainActivity;->o1(I)V
+    invoke-virtual {v12, v0}, Lcom/aboualakbar/app/activities/MainActivity;->o1(I)V
 
     .line 1147
     .line 1148
@@ -2412,7 +2412,7 @@
 
     .line 1176
     .line 1177
-    invoke-virtual {v12, v0}, Lcom/mahboub/herodnsttt/activities/MainActivity;->r1(Ljava/lang/String;)V
+    invoke-virtual {v12, v0}, Lcom/aboualakbar/app/activities/MainActivity;->r1(Ljava/lang/String;)V
 
     .line 1178
     .line 1179
@@ -2425,12 +2425,12 @@
 
     .line 1182
     .line 1183
-    invoke-virtual {v12, v4, v2}, Lcom/mahboub/herodnsttt/activities/MainActivity;->R(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v12, v4, v2}, Lcom/aboualakbar/app/activities/MainActivity;->R(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 1184
     .line 1185
     .line 1186
-    invoke-virtual {v12, v0}, Lcom/mahboub/herodnsttt/activities/MainActivity;->o1(I)V
+    invoke-virtual {v12, v0}, Lcom/aboualakbar/app/activities/MainActivity;->o1(I)V
 
     .line 1187
     .line 1188
@@ -2489,7 +2489,7 @@
 
     .line 1215
     .line 1216
-    invoke-virtual {v12, v0}, Lcom/mahboub/herodnsttt/activities/MainActivity;->r1(Ljava/lang/String;)V
+    invoke-virtual {v12, v0}, Lcom/aboualakbar/app/activities/MainActivity;->r1(Ljava/lang/String;)V
 
     .line 1217
     .line 1218
@@ -2502,12 +2502,12 @@
 
     .line 1221
     .line 1222
-    invoke-virtual {v12, v4, v2}, Lcom/mahboub/herodnsttt/activities/MainActivity;->R(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v12, v4, v2}, Lcom/aboualakbar/app/activities/MainActivity;->R(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 1223
     .line 1224
     .line 1225
-    invoke-virtual {v12, v0}, Lcom/mahboub/herodnsttt/activities/MainActivity;->o1(I)V
+    invoke-virtual {v12, v0}, Lcom/aboualakbar/app/activities/MainActivity;->o1(I)V
 
     .line 1226
     .line 1227
@@ -2601,7 +2601,7 @@
 
     .line 1268
     :goto_d
-    invoke-virtual {v12, v2}, Lcom/mahboub/herodnsttt/activities/MainActivity;->K0(Ljava/lang/String;)V
+    invoke-virtual {v12, v2}, Lcom/aboualakbar/app/activities/MainActivity;->K0(Ljava/lang/String;)V
 
     .line 1269
     .line 1270

@@ -1,4 +1,4 @@
-.class public Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+.class public Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 .super Landroid/net/VpnService;
 .source "SourceFile"
 
@@ -14,7 +14,7 @@
 
 .field public static volatile i:Z = false
 
-.field public static volatile j:Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+.field public static volatile j:Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
 
 # instance fields
@@ -147,7 +147,7 @@
 
     .line 51
     .line 52
-    iput-object v0, p0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->e:LYh0;
+    iput-object v0, p0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->e:LYh0;
 
     .line 53
     .line 54
@@ -160,7 +160,7 @@
     .line 57
     .line 58
     .line 59
-    iput-object v0, p0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->f:Ljava/util/concurrent/atomic/AtomicBoolean;
+    iput-object v0, p0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->f:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     .line 60
     .line 61
@@ -173,7 +173,7 @@
     .line 64
     .line 65
     .line 66
-    iput-object v0, p0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->g:Lmj0;
+    iput-object v0, p0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->g:Lmj0;
 
     .line 67
     .line 68
@@ -190,7 +190,7 @@
     throw v0
 .end method
 
-.method public static synthetic a(Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;)V
+.method public static synthetic a(Lcom/aboualakbar/app/dnstt/TunnelVpnService;)V
     .locals 1
 
     .line 1
@@ -210,15 +210,15 @@
     const/4 v0, 0x0
 
     .line 9
-    sput-boolean v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->h:Z
+    sput-boolean v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->h:Z
 
     .line 10
     .line 11
-    sput-boolean v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->i:Z
+    sput-boolean v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->i:Z
 
     .line 12
     .line 13
-    sget-object v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->j:Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    sget-object v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->j:Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 14
     .line 15
@@ -229,12 +229,12 @@
     const/4 p0, 0x0
 
     .line 18
-    sput-object p0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->j:Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    sput-object p0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->j:Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 19
     .line 20
     :cond_0
-    invoke-static {}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->i()V
+    invoke-static {}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->i()V
 
     .line 21
     .line 22
@@ -246,7 +246,7 @@
     .locals 2
 
     .line 1
-    sget-object v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->j:Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    sget-object v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->j:Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 2
     .line 3
@@ -263,7 +263,7 @@
 
     .line 9
     .line 10
-    invoke-virtual {v0}, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->d()V
+    invoke-virtual {v0}, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->d()V
 
     .line 11
     .line 12
@@ -273,7 +273,7 @@
 
     .line 14
     .line 15
-    const-class v1, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    const-class v1, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 16
     .line 17
@@ -341,7 +341,7 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->f:Ljava/util/concurrent/atomic/AtomicBoolean;
+    iget-object v0, p0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->f:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     .line 2
     .line 3
@@ -367,11 +367,11 @@
 
     .line 12
     :cond_0
-    sput-boolean v2, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->i:Z
+    sput-boolean v2, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->i:Z
 
     .line 13
     .line 14
-    iget-object v0, p0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->d:LpB;
+    iget-object v0, p0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->d:LpB;
 
     .line 15
     .line 16
@@ -385,7 +385,7 @@
     .line 20
     .line 21
     :cond_1
-    iget-object v0, p0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->b:LJC;
+    iget-object v0, p0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->b:LJC;
 
     .line 22
     .line 23
@@ -399,7 +399,7 @@
     .line 27
     .line 28
     :cond_2
-    iget-object v0, p0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->c:LFC;
+    iget-object v0, p0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->c:LFC;
 
     .line 29
     .line 30
@@ -437,7 +437,7 @@
     monitor-exit v0
 
     .line 44
-    iget-object v0, p0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->e:LYh0;
+    iget-object v0, p0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->e:LYh0;
 
     .line 45
     .line 46
@@ -450,7 +450,7 @@
 
     .line 50
     .line 51
-    const-class v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;
+    const-class v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;
 
     .line 52
     .line 53
@@ -475,7 +475,7 @@
     const/4 v2, 0x0
 
     .line 64
-    invoke-direct {v1, p0, v2}, Lkj0;-><init>(Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;I)V
+    invoke-direct {v1, p0, v2}, Lkj0;-><init>(Lcom/aboualakbar/app/dnstt/TunnelVpnService;I)V
 
     .line 65
     .line 66
@@ -566,7 +566,7 @@
 
     .line 24
     :cond_1
-    iget-object p1, p0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->g:Lmj0;
+    iget-object p1, p0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->g:Lmj0;
 
     .line 25
     .line 26
@@ -582,14 +582,14 @@
     .line 2
     .line 3
     .line 4
-    sput-object p0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->j:Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    sput-object p0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->j:Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 5
     .line 6
     const/4 v0, 0x1
 
     .line 7
-    sput-boolean v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->h:Z
+    sput-boolean v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->h:Z
 
     .line 8
     .line 9
@@ -601,7 +601,7 @@
     move-result-object v0
 
     .line 13
-    iget-object v1, p0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->e:LYh0;
+    iget-object v1, p0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->e:LYh0;
 
     .line 14
     .line 15
@@ -647,7 +647,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->d()V
+    invoke-virtual {p0}, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->d()V
 
     .line 7
     .line 8
@@ -673,7 +673,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->d()V
+    invoke-virtual {p0}, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->d()V
 
     .line 7
     .line 8
@@ -709,7 +709,7 @@
 
     .line 12
     .line 13
-    iget-object v6, p0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->f:Ljava/util/concurrent/atomic/AtomicBoolean;
+    iget-object v6, p0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->f:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     .line 14
     .line 15
@@ -728,7 +728,7 @@
 
     .line 21
     .line 22
-    sget-boolean v6, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->z:Z
+    sget-boolean v6, Lcom/aboualakbar/app/dnstt/SocksHttpService;->z:Z
 
     .line 23
     .line 24
@@ -736,7 +736,7 @@
 
     .line 25
     .line 26
-    sget-boolean v6, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->y:Z
+    sget-boolean v6, Lcom/aboualakbar/app/dnstt/SocksHttpService;->y:Z
 
     .line 27
     .line 28
@@ -834,7 +834,7 @@
 
     .line 70
     .line 71
-    invoke-static {p0}, Ljj0;->c(Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;)Landroid/app/Notification$Builder;
+    invoke-static {p0}, Ljj0;->c(Lcom/aboualakbar/app/dnstt/TunnelVpnService;)Landroid/app/Notification$Builder;
 
     .line 72
     .line 73
@@ -856,7 +856,7 @@
     .line 80
     .line 81
     :goto_1
-    const-string v9, "Hero DNSTT"
+    const-string v9, "أبـو الأكـبر"
 
     .line 82
     .line 83
@@ -918,7 +918,7 @@
     .line 109
     .line 110
     :try_start_2
-    invoke-static {p0, v8}, LPZ;->q(Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;Landroid/app/Notification;)V
+    invoke-static {p0, v8}, LPZ;->q(Lcom/aboualakbar/app/dnstt/TunnelVpnService;Landroid/app/Notification;)V
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_2
 
@@ -1114,7 +1114,7 @@
 
     .line 193
     .line 194
-    iget-object p1, p0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->c:LFC;
+    iget-object p1, p0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->c:LFC;
 
     .line 195
     .line 196
@@ -1133,7 +1133,7 @@
     const/4 v1, 0x0
 
     .line 203
-    invoke-direct {v0, p0, p2, p3, v1}, Llj0;-><init>(Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;III)V
+    invoke-direct {v0, p0, p2, p3, v1}, Llj0;-><init>(Lcom/aboualakbar/app/dnstt/TunnelVpnService;III)V
 
     .line 204
     .line 205
@@ -1145,17 +1145,17 @@
     const/4 p3, 0x1
 
     .line 209
-    invoke-direct {p2, p0, p3}, Lkj0;-><init>(Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;I)V
+    invoke-direct {p2, p0, p3}, Lkj0;-><init>(Lcom/aboualakbar/app/dnstt/TunnelVpnService;I)V
 
     .line 210
     .line 211
     .line 212
-    invoke-direct {p1, p0, v0, p2}, LFC;-><init>(Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;Llj0;Lkj0;)V
+    invoke-direct {p1, p0, v0, p2}, LFC;-><init>(Lcom/aboualakbar/app/dnstt/TunnelVpnService;Llj0;Lkj0;)V
 
     .line 213
     .line 214
     .line 215
-    iput-object p1, p0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->c:LFC;
+    iput-object p1, p0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->c:LFC;
 
     .line 216
     .line 217
@@ -1231,7 +1231,7 @@
 
     .line 252
     .line 253
-    iget-object p1, p0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->b:LJC;
+    iget-object p1, p0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->b:LJC;
 
     .line 254
     .line 255
@@ -1250,7 +1250,7 @@
     const/4 v1, 0x1
 
     .line 262
-    invoke-direct {v0, p0, p2, p3, v1}, Llj0;-><init>(Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;III)V
+    invoke-direct {v0, p0, p2, p3, v1}, Llj0;-><init>(Lcom/aboualakbar/app/dnstt/TunnelVpnService;III)V
 
     .line 263
     .line 264
@@ -1262,17 +1262,17 @@
     const/4 p3, 0x1
 
     .line 268
-    invoke-direct {p2, p0, p3}, Lkj0;-><init>(Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;I)V
+    invoke-direct {p2, p0, p3}, Lkj0;-><init>(Lcom/aboualakbar/app/dnstt/TunnelVpnService;I)V
 
     .line 269
     .line 270
     .line 271
-    invoke-direct {p1, p0, v0, p2}, LJC;-><init>(Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;Llj0;Lkj0;)V
+    invoke-direct {p1, p0, v0, p2}, LJC;-><init>(Lcom/aboualakbar/app/dnstt/TunnelVpnService;Llj0;Lkj0;)V
 
     .line 272
     .line 273
     .line 274
-    iput-object p1, p0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->b:LJC;
+    iput-object p1, p0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->b:LJC;
 
     .line 275
     .line 276
@@ -1355,7 +1355,7 @@
     .line 313
     .line 314
     :cond_9
-    iget-object v1, p0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->d:LpB;
+    iget-object v1, p0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->d:LpB;
 
     .line 315
     .line 316
@@ -1390,7 +1390,7 @@
     const/4 v3, 0x2
 
     .line 330
-    invoke-direct {p1, p0, p2, p3, v3}, Llj0;-><init>(Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;III)V
+    invoke-direct {p1, p0, p2, p3, v3}, Llj0;-><init>(Lcom/aboualakbar/app/dnstt/TunnelVpnService;III)V
 
     .line 331
     .line 332
@@ -1402,17 +1402,17 @@
     const/4 p3, 0x1
 
     .line 336
-    invoke-direct {p2, p0, p3}, Lkj0;-><init>(Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;I)V
+    invoke-direct {p2, p0, p3}, Lkj0;-><init>(Lcom/aboualakbar/app/dnstt/TunnelVpnService;I)V
 
     .line 337
     .line 338
     .line 339
-    invoke-direct {v1, p0, v0, p1, p2}, LpB;-><init>(Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;Ljava/lang/String;Llj0;Lkj0;)V
+    invoke-direct {v1, p0, v0, p1, p2}, LpB;-><init>(Lcom/aboualakbar/app/dnstt/TunnelVpnService;Ljava/lang/String;Llj0;Lkj0;)V
 
     .line 340
     .line 341
     .line 342
-    iput-object v1, p0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->d:LpB;
+    iput-object v1, p0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->d:LpB;
 
     .line 343
     .line 344
@@ -1490,7 +1490,7 @@
 
     .line 383
     :cond_b
-    iget-object p2, p0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->e:LYh0;
+    iget-object p2, p0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->e:LYh0;
 
     .line 384
     .line 385
@@ -1619,7 +1619,7 @@
     .line 440
     :cond_e
     :goto_9
-    invoke-virtual {p0}, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->d()V
+    invoke-virtual {p0}, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->d()V
 
     .line 441
     .line 442

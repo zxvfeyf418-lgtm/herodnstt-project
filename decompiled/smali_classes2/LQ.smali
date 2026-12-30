@@ -53,7 +53,7 @@
     .line 8
     .line 9
     .line 10
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 11
     .line 12
@@ -74,7 +74,7 @@
 
     .line 20
     :pswitch_0
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 21
     .line 22

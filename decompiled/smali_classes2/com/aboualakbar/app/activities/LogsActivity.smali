@@ -1,4 +1,4 @@
-.class public Lcom/mahboub/herodnsttt/activities/LogsActivity;
+.class public Lcom/aboualakbar/app/activities/LogsActivity;
 .super LHa;
 .source "SourceFile"
 
@@ -425,7 +425,7 @@
 
     .line 9
     .line 10
-    invoke-static {}, Lcom/mahboub/herodnsttt/fragment/LogFragment;->g()V
+    invoke-static {}, Lcom/aboualakbar/app/fragment/LogFragment;->g()V
 
     .line 11
     .line 12

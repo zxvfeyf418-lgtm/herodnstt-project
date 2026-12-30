@@ -20908,7 +20908,7 @@
     .line 80
     .line 81
     :goto_0
-    const-string v2, "Hero DNSTT 7.99.48\n\nStatus: "
+    const-string v2, "أبـو الأكـبر 7.99.48\n\nStatus: "
 
     .line 82
     .line 83

@@ -167,7 +167,7 @@
 
     .line 66
     .line 67
-    sget-boolean p1, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean p1, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 68
     .line 69
@@ -202,11 +202,11 @@
 
     .line 84
     :pswitch_5
-    check-cast v1, Lcom/mahboub/herodnsttt/fragment/LogFragment;
+    check-cast v1, Lcom/aboualakbar/app/fragment/LogFragment;
 
     .line 85
     .line 86
-    sget-object p1, Lcom/mahboub/herodnsttt/fragment/LogFragment;->m:Ljava/lang/ref/WeakReference;
+    sget-object p1, Lcom/aboualakbar/app/fragment/LogFragment;->m:Ljava/lang/ref/WeakReference;
 
     .line 87
     .line 88
@@ -241,7 +241,7 @@
 
     .line 104
     .line 105
-    invoke-virtual {v1}, Lcom/mahboub/herodnsttt/fragment/LogFragment;->h()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/aboualakbar/app/fragment/LogFragment;->h()Ljava/lang/String;
 
     .line 106
     .line 107

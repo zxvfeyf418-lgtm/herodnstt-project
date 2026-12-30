@@ -72,7 +72,7 @@
     return p0
 .end method
 
-.method public static synthetic c(Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;)Landroid/app/Notification$Builder;
+.method public static synthetic c(Lcom/aboualakbar/app/dnstt/TunnelVpnService;)Landroid/app/Notification$Builder;
     .locals 2
 
     .line 1

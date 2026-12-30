@@ -1,4 +1,4 @@
-.class public Lcom/mahboub/herodnsttt/activities/DebugActivity;
+.class public Lcom/aboualakbar/app/activities/DebugActivity;
 .super Landroid/app/Activity;
 .source "SourceFile"
 
@@ -47,7 +47,7 @@
     move-result-object v0
 
     .line 18
-    iput-object v0, p0, Lcom/mahboub/herodnsttt/activities/DebugActivity;->a:[Ljava/lang/String;
+    iput-object v0, p0, Lcom/aboualakbar/app/activities/DebugActivity;->a:[Ljava/lang/String;
 
     .line 19
     .line 20
@@ -79,7 +79,7 @@
     move-result-object v0
 
     .line 34
-    iput-object v0, p0, Lcom/mahboub/herodnsttt/activities/DebugActivity;->b:[Ljava/lang/String;
+    iput-object v0, p0, Lcom/aboualakbar/app/activities/DebugActivity;->b:[Ljava/lang/String;
 
     .line 35
     .line 36
@@ -92,7 +92,7 @@
     .locals 7
 
     .line 1
-    iget-object v0, p0, Lcom/mahboub/herodnsttt/activities/DebugActivity;->a:[Ljava/lang/String;
+    iget-object v0, p0, Lcom/aboualakbar/app/activities/DebugActivity;->a:[Ljava/lang/String;
 
     .line 2
     .line 3
@@ -176,7 +176,7 @@
 
     .line 40
     .line 41
-    iget-object v5, p0, Lcom/mahboub/herodnsttt/activities/DebugActivity;->b:[Ljava/lang/String;
+    iget-object v5, p0, Lcom/aboualakbar/app/activities/DebugActivity;->b:[Ljava/lang/String;
 
     .line 42
     .line 43
@@ -321,7 +321,7 @@
 
     .line 110
     .line 111
-    invoke-direct {v0, p0}, LAm;-><init>(Lcom/mahboub/herodnsttt/activities/DebugActivity;)V
+    invoke-direct {v0, p0}, LAm;-><init>(Lcom/aboualakbar/app/activities/DebugActivity;)V
 
     .line 112
     .line 113

@@ -1,4 +1,4 @@
-.class public Lcom/mahboub/herodnsttt/activities/AboutActivity;
+.class public Lcom/aboualakbar/app/activities/AboutActivity;
 .super LHa;
 .source "SourceFile"
 
@@ -64,7 +64,7 @@
     const/4 v1, 0x0
 
     .line 16
-    invoke-direct {v0, p0, v1}, Lh;-><init>(Lcom/mahboub/herodnsttt/activities/AboutActivity;I)V
+    invoke-direct {v0, p0, v1}, Lh;-><init>(Lcom/aboualakbar/app/activities/AboutActivity;I)V
 
     .line 17
     .line 18
@@ -433,7 +433,7 @@
 
     .line 203
     .line 204
-    invoke-direct {v0, p0, v3}, Lh;-><init>(Lcom/mahboub/herodnsttt/activities/AboutActivity;I)V
+    invoke-direct {v0, p0, v3}, Lh;-><init>(Lcom/aboualakbar/app/activities/AboutActivity;I)V
 
     .line 205
     .line 206
@@ -463,7 +463,7 @@
     const/4 v1, 0x2
 
     .line 220
-    invoke-direct {v0, p0, v1}, Lh;-><init>(Lcom/mahboub/herodnsttt/activities/AboutActivity;I)V
+    invoke-direct {v0, p0, v1}, Lh;-><init>(Lcom/aboualakbar/app/activities/AboutActivity;I)V
 
     .line 221
     .line 222
@@ -493,7 +493,7 @@
     const/4 v1, 0x3
 
     .line 236
-    invoke-direct {v0, p0, v1}, Lh;-><init>(Lcom/mahboub/herodnsttt/activities/AboutActivity;I)V
+    invoke-direct {v0, p0, v1}, Lh;-><init>(Lcom/aboualakbar/app/activities/AboutActivity;I)V
 
     .line 237
     .line 238
@@ -523,7 +523,7 @@
     const/4 v1, 0x4
 
     .line 252
-    invoke-direct {v0, p0, v1}, Lh;-><init>(Lcom/mahboub/herodnsttt/activities/AboutActivity;I)V
+    invoke-direct {v0, p0, v1}, Lh;-><init>(Lcom/aboualakbar/app/activities/AboutActivity;I)V
 
     .line 253
     .line 254
@@ -553,7 +553,7 @@
     const/4 v1, 0x5
 
     .line 268
-    invoke-direct {v0, p0, v1}, Lh;-><init>(Lcom/mahboub/herodnsttt/activities/AboutActivity;I)V
+    invoke-direct {v0, p0, v1}, Lh;-><init>(Lcom/aboualakbar/app/activities/AboutActivity;I)V
 
     .line 269
     .line 270

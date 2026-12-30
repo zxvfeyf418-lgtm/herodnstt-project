@@ -37,7 +37,7 @@
     .line 4
     .line 5
     .line 6
-    sget-boolean p2, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean p2, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 7
     .line 8
@@ -50,7 +50,7 @@
 
     .line 12
     :pswitch_0
-    sget-boolean p1, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean p1, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 13
     .line 14
@@ -58,11 +58,11 @@
 
     .line 15
     :pswitch_1
-    sget p1, Lcom/mahboub/herodnsttt/activities/LogsActivity;->g:I
+    sget p1, Lcom/aboualakbar/app/activities/LogsActivity;->g:I
 
     .line 16
     .line 17
-    invoke-static {}, Lcom/mahboub/herodnsttt/fragment/LogFragment;->g()V
+    invoke-static {}, Lcom/aboualakbar/app/fragment/LogFragment;->g()V
 
     .line 18
     .line 19

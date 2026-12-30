@@ -689,7 +689,7 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;
+    check-cast v0, Lcom/aboualakbar/app/dnstt/SocksHttpService;
 
     .line 4
     .line 5
@@ -701,7 +701,7 @@
 
     .line 8
     .line 9
-    sget-object v2, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->u:Ljava/util/concurrent/atomic/AtomicLong;
+    sget-object v2, Lcom/aboualakbar/app/dnstt/SocksHttpService;->u:Ljava/util/concurrent/atomic/AtomicLong;
 
     .line 10
     .line 11

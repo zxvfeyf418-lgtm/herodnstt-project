@@ -52,7 +52,7 @@
 
     .line 10
     .line 11
-    iget-object v0, v1, LB00;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v0, v1, LB00;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 12
     .line 13

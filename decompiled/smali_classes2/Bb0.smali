@@ -303,7 +303,7 @@
 
     .line 133
     .line 134
-    iget-object v1, v0, LFb0;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v1, v0, LFb0;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 135
     .line 136

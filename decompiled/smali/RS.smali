@@ -400,7 +400,7 @@
 
     .line 137
     .line 138
-    iget-object v11, v2, LB00;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v11, v2, LB00;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 139
     .line 140

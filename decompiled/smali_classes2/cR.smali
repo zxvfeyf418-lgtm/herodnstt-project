@@ -9,19 +9,19 @@
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+.field public final synthetic b:Lcom/aboualakbar/app/activities/MainActivity;
 
 .field public final synthetic c:Landroid/view/View;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/mahboub/herodnsttt/activities/MainActivity;Landroid/view/View;I)V
+.method public synthetic constructor <init>(Lcom/aboualakbar/app/activities/MainActivity;Landroid/view/View;I)V
     .locals 0
 
     .line 1
     iput p3, p0, LcR;->a:I
 
-    iput-object p1, p0, LcR;->b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iput-object p1, p0, LcR;->b:Lcom/aboualakbar/app/activities/MainActivity;
 
     iput-object p2, p0, LcR;->c:Landroid/view/View;
 
@@ -51,7 +51,7 @@
 
     .line 7
     .line 8
-    iget-object v4, p0, LcR;->b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v4, p0, LcR;->b:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 9
     .line 10
@@ -60,7 +60,7 @@
     .line 11
     .line 12
     .line 13
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 14
     .line 15
@@ -76,7 +76,7 @@
 
     .line 20
     .line 21
-    iget-boolean v0, v4, Lcom/mahboub/herodnsttt/activities/MainActivity;->M:Z
+    iget-boolean v0, v4, Lcom/aboualakbar/app/activities/MainActivity;->M:Z
 
     .line 22
     .line 23
@@ -156,7 +156,7 @@
 
     .line 59
     :pswitch_0
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 60
     .line 61
@@ -172,7 +172,7 @@
 
     .line 66
     .line 67
-    iget-boolean v0, v4, Lcom/mahboub/herodnsttt/activities/MainActivity;->M:Z
+    iget-boolean v0, v4, Lcom/aboualakbar/app/activities/MainActivity;->M:Z
 
     .line 68
     .line 69

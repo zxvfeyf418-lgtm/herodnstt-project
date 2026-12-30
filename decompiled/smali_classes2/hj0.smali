@@ -415,7 +415,7 @@
 
     .line 4
     .line 5
-    sget-boolean v0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->y:Z
+    sget-boolean v0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->y:Z
 
     .line 6
     .line 7
@@ -423,7 +423,7 @@
 
     .line 8
     .line 9
-    sget-boolean v0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->z:Z
+    sget-boolean v0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->z:Z
 
     .line 10
     .line 11
@@ -913,7 +913,7 @@
 
     .line 44
     .line 45
-    sget-object v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->u:Ljava/util/concurrent/atomic/AtomicLong;
+    sget-object v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->u:Ljava/util/concurrent/atomic/AtomicLong;
 
     .line 46
     .line 47
@@ -1219,7 +1219,7 @@
 
     .line 87
     .line 88
-    invoke-static {v1}, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->c(Landroid/content/Context;)V
+    invoke-static {v1}, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->c(Landroid/content/Context;)V
     :try_end_6
     .catchall {:try_start_6 .. :try_end_6} :catchall_4
 
@@ -1335,7 +1335,7 @@
     .line 136
     .line 137
     .line 138
-    invoke-static {}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->i()V
+    invoke-static {}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->i()V
 
     .line 139
     .line 140
@@ -1768,7 +1768,7 @@
 
     .line 4
     .line 5
-    sget-boolean v0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->y:Z
+    sget-boolean v0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->y:Z
 
     .line 6
     .line 7
@@ -1776,7 +1776,7 @@
 
     .line 8
     .line 9
-    sget-boolean v0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->z:Z
+    sget-boolean v0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->z:Z
 
     .line 10
     .line 11
@@ -3033,7 +3033,7 @@
 
     .line 403
     .line 404
-    const-class v2, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    const-class v2, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 405
     .line 406
@@ -3331,7 +3331,7 @@
 
     .line 43
     .line 44
-    const-class v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;
+    const-class v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;
 
     .line 45
     .line 46

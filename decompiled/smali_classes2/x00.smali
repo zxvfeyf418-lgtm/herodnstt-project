@@ -61,7 +61,7 @@
 
     .line 13
     .line 14
-    iget-object v4, v3, LB00;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v4, v3, LB00;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 15
     .line 16
@@ -295,7 +295,7 @@
 
     .line 128
     .line 129
-    iget-object v1, v0, LB00;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v1, v0, LB00;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 130
     .line 131

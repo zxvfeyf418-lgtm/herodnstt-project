@@ -1874,7 +1874,7 @@
     throw v0
 .end method
 
-.method public b(Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;)V
+.method public b(Lcom/aboualakbar/app/dnstt/SocksHttpService;)V
     .locals 13
 
     .line 1
@@ -3096,7 +3096,7 @@
     throw p1
 .end method
 
-.method public c(Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;Ljava/lang/String;)V
+.method public c(Lcom/aboualakbar/app/dnstt/SocksHttpService;Ljava/lang/String;)V
     .locals 6
 
     .line 1
@@ -3572,7 +3572,7 @@
     throw p1
 .end method
 
-.method public d(Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;Lorg/json/JSONObject;)V
+.method public d(Lcom/aboualakbar/app/dnstt/SocksHttpService;Lorg/json/JSONObject;)V
     .locals 3
 
     .line 1

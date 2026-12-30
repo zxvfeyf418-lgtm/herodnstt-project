@@ -10494,7 +10494,7 @@
     throw p0
 .end method
 
-.method public static t(Lcom/mahboub/herodnsttt/activities/MainActivity;Lorg/json/JSONObject;LlQ;)V
+.method public static t(Lcom/aboualakbar/app/activities/MainActivity;Lorg/json/JSONObject;LlQ;)V
     .locals 4
 
     .line 1
@@ -10546,7 +10546,7 @@
     const/4 v3, 0x0
 
     .line 25
-    invoke-direct {v2, v3, p2, p0, p1}, LJ20;-><init>(ILlQ;Lcom/mahboub/herodnsttt/activities/MainActivity;Lorg/json/JSONObject;)V
+    invoke-direct {v2, v3, p2, p0, p1}, LJ20;-><init>(ILlQ;Lcom/aboualakbar/app/activities/MainActivity;Lorg/json/JSONObject;)V
 
     .line 26
     .line 27
@@ -10563,7 +10563,7 @@
     const/4 v2, 0x1
 
     .line 34
-    invoke-direct {v1, v2, p2, p0, p1}, LJ20;-><init>(ILlQ;Lcom/mahboub/herodnsttt/activities/MainActivity;Lorg/json/JSONObject;)V
+    invoke-direct {v1, v2, p2, p0, p1}, LJ20;-><init>(ILlQ;Lcom/aboualakbar/app/activities/MainActivity;Lorg/json/JSONObject;)V
 
     .line 35
     .line 36

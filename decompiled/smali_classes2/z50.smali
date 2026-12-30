@@ -4659,7 +4659,7 @@
 
     .line 23
     .line 24
-    const-string v2, "herodnstt-device://"
+    const-string v2, "aboualakbar-device://"
 
     .line 25
     .line 26

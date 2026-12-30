@@ -30,7 +30,7 @@
     .line 1
     new-instance v0, Landroid/app/NotificationChannel;
 
-    const-string v1, "herodnstt"
+    const-string v1, "aboualakbar"
 
     const-string v2, "Timer_Rem"
 
@@ -62,7 +62,7 @@
     .locals 1
 
     .line 1
-    const-string v0, "herodnstt"
+    const-string v0, "aboualakbar"
 
     invoke-virtual {p0, v0}, Landroid/app/Notification$Builder;->setChannelId(Ljava/lang/String;)Landroid/app/Notification$Builder;
 
@@ -71,7 +71,7 @@
     return-object p0
 .end method
 
-.method public static synthetic b(Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;)Landroid/app/Notification$Builder;
+.method public static synthetic b(Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;)Landroid/app/Notification$Builder;
     .locals 2
 
     .line 1
@@ -84,13 +84,13 @@
     return-object v0
 .end method
 
-.method public static synthetic c(Lcom/mahboub/herodnsttt/timer/TimerService;)Landroid/app/Notification$Builder;
+.method public static synthetic c(Lcom/aboualakbar/app/timer/TimerService;)Landroid/app/Notification$Builder;
     .locals 2
 
     .line 1
     new-instance v0, Landroid/app/Notification$Builder;
 
-    const-string v1, "herodnstt"
+    const-string v1, "aboualakbar"
 
     invoke-direct {v0, p0, v1}, Landroid/app/Notification$Builder;-><init>(Landroid/content/Context;Ljava/lang/String;)V
 
@@ -175,7 +175,7 @@
     .locals 1
 
     .line 1
-    const-string v0, "herodnstt"
+    const-string v0, "aboualakbar"
 
     invoke-virtual {p0, v0}, Landroid/app/Notification$Builder;->setChannelId(Ljava/lang/String;)Landroid/app/Notification$Builder;
 
@@ -262,7 +262,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic s(Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;Landroid/content/Intent;)V
+.method public static bridge synthetic s(Lcom/aboualakbar/app/dnstt/SocksHttpService;Landroid/content/Intent;)V
     .locals 0
 
     .line 1
@@ -328,9 +328,9 @@
     .line 1
     new-instance v0, Landroid/app/NotificationChannel;
 
-    const-string v1, "herodnstt"
+    const-string v1, "aboualakbar"
 
-    const-string v2, "herodnsttimer"
+    const-string v2, "aboualakbarimer"
 
     const/4 v3, 0x2
 

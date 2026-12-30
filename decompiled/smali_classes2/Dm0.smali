@@ -386,11 +386,11 @@
 
     .line 114
     .line 115
-    check-cast v1, Lcom/mahboub/herodnsttt/fragment/LogFragment;
+    check-cast v1, Lcom/aboualakbar/app/fragment/LogFragment;
 
     .line 116
     .line 117
-    iget-object v3, v1, Lcom/mahboub/herodnsttt/fragment/LogFragment;->b:Ljava/util/concurrent/atomic/AtomicBoolean;
+    iget-object v3, v1, Lcom/aboualakbar/app/fragment/LogFragment;->b:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     .line 118
     .line 119
@@ -409,11 +409,11 @@
 
     .line 125
     .line 126
-    iget-object v3, v1, Lcom/mahboub/herodnsttt/fragment/LogFragment;->a:Landroid/os/Handler;
+    iget-object v3, v1, Lcom/aboualakbar/app/fragment/LogFragment;->a:Landroid/os/Handler;
 
     .line 127
     .line 128
-    iget-object v1, v1, Lcom/mahboub/herodnsttt/fragment/LogFragment;->l:LVF;
+    iget-object v1, v1, Lcom/aboualakbar/app/fragment/LogFragment;->l:LVF;
 
     .line 129
     .line 130
@@ -535,11 +535,11 @@
 
     .line 38
     .line 39
-    iget-object v2, v0, LgR;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v2, v0, LgR;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 40
     .line 41
-    iget-object v2, v2, Lcom/mahboub/herodnsttt/activities/MainActivity;->h:Landroid/os/Handler;
+    iget-object v2, v2, Lcom/aboualakbar/app/activities/MainActivity;->h:Landroid/os/Handler;
 
     .line 42
     .line 43

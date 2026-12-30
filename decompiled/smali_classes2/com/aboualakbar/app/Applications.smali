@@ -1,4 +1,4 @@
-.class public Lcom/mahboub/herodnsttt/Applications;
+.class public Lcom/aboualakbar/app/Applications;
 .super Landroid/app/Application;
 .source "SourceFile"
 
@@ -319,12 +319,12 @@
     move-result-object v0
 
     .line 140
-    invoke-static {p0, v0}, Lvm;->a0(Lcom/mahboub/herodnsttt/Applications;Ljava/lang/String;)V
+    invoke-static {p0, v0}, Lvm;->a0(Lcom/aboualakbar/app/Applications;Ljava/lang/String;)V
 
     .line 141
     .line 142
     .line 143
-    invoke-static {p0}, Lv00;->a(Lcom/mahboub/herodnsttt/Applications;)V
+    invoke-static {p0}, Lv00;->a(Lcom/aboualakbar/app/Applications;)V
 
     .line 144
     .line 145
@@ -384,7 +384,7 @@
 
     .line 172
     :catch_0
-    sput-boolean v6, Lcom/mahboub/herodnsttt/Applications;->b:Z
+    sput-boolean v6, Lcom/aboualakbar/app/Applications;->b:Z
 
     .line 173
     .line 174
@@ -458,7 +458,7 @@
     move-result-object v0
 
     .line 206
-    iput-object v0, p0, Lcom/mahboub/herodnsttt/Applications;->a:Ljava/lang/Thread$UncaughtExceptionHandler;
+    iput-object v0, p0, Lcom/aboualakbar/app/Applications;->a:Ljava/lang/Thread$UncaughtExceptionHandler;
 
     .line 207
     .line 208

@@ -66,11 +66,11 @@
     .line 6
     .line 7
     .line 8
-    check-cast p2, Lcom/mahboub/herodnsttt/activities/MainActivity;
+    check-cast p2, Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 9
     .line 10
-    iget-boolean p1, p2, Lcom/mahboub/herodnsttt/activities/MainActivity;->E:Z
+    iget-boolean p1, p2, Lcom/aboualakbar/app/activities/MainActivity;->E:Z
 
     .line 11
     .line 12
@@ -94,7 +94,7 @@
 
     .line 21
     :cond_0
-    invoke-virtual {p2}, Lcom/mahboub/herodnsttt/activities/MainActivity;->t0()Z
+    invoke-virtual {p2}, Lcom/aboualakbar/app/activities/MainActivity;->t0()Z
 
     .line 22
     .line 23
@@ -110,7 +110,7 @@
 
     .line 28
     :cond_1
-    iget-object p1, p2, Lcom/mahboub/herodnsttt/activities/MainActivity;->w:Lkb0;
+    iget-object p1, p2, Lcom/aboualakbar/app/activities/MainActivity;->w:Lkb0;
 
     .line 29
     .line 30
@@ -215,15 +215,15 @@
 
     .line 77
     :pswitch_0
-    check-cast p2, Lcom/mahboub/herodnsttt/fragment/LogFragment;
+    check-cast p2, Lcom/aboualakbar/app/fragment/LogFragment;
 
     .line 78
     .line 79
-    sget-object p1, Lcom/mahboub/herodnsttt/fragment/LogFragment;->m:Ljava/lang/ref/WeakReference;
+    sget-object p1, Lcom/aboualakbar/app/fragment/LogFragment;->m:Ljava/lang/ref/WeakReference;
 
     .line 80
     .line 81
-    invoke-virtual {p2}, Lcom/mahboub/herodnsttt/fragment/LogFragment;->i()V
+    invoke-virtual {p2}, Lcom/aboualakbar/app/fragment/LogFragment;->i()V
 
     .line 82
     .line 83

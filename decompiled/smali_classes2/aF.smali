@@ -167,7 +167,7 @@
     move-result-object p0
 
     .line 79
-    const-string v1, "https://herodnstt.echotunnelscript.xyz/register"
+    const-string v1, "https://aboualakbar.echotunnelscript.xyz/register"
 
     .line 80
     .line 81

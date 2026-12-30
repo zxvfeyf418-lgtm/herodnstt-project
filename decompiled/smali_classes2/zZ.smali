@@ -778,11 +778,11 @@
 
     .line 135
     .line 136
-    check-cast v0, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;
+    check-cast v0, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;
 
     .line 137
     .line 138
-    iget-object v0, v0, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->e:Landroid/os/Handler;
+    iget-object v0, v0, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->e:Landroid/os/Handler;
 
     .line 139
     .line 140
@@ -1513,7 +1513,7 @@
     .line 493
     .line 494
     .line 495
-    const-string v8, "Hero DNSTT OpenVPN"
+    const-string v8, "أبـو الأكـبر OpenVPN"
 
     .line 496
     .line 497

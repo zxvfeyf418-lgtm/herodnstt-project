@@ -9,17 +9,17 @@
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+.field public final synthetic b:Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;I)V
+.method public synthetic constructor <init>(Lcom/aboualakbar/app/dnstt/TunnelVpnService;I)V
     .locals 0
 
     .line 1
     iput p2, p0, Lkj0;->a:I
 
-    iput-object p1, p0, Lkj0;->b:Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    iput-object p1, p0, Lkj0;->b:Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -41,11 +41,11 @@
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, Lkj0;->b:Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    iget-object v0, p0, Lkj0;->b:Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 7
     .line 8
-    invoke-static {v0}, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->a(Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;)V
+    invoke-static {v0}, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->a(Lcom/aboualakbar/app/dnstt/TunnelVpnService;)V
 
     .line 9
     .line 10
@@ -54,15 +54,15 @@
 
     .line 12
     :pswitch_0
-    iget-object v0, p0, Lkj0;->b:Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    iget-object v0, p0, Lkj0;->b:Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 13
     .line 14
-    sget-boolean v1, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->h:Z
+    sget-boolean v1, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->h:Z
 
     .line 15
     .line 16
-    invoke-virtual {v0}, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->d()V
+    invoke-virtual {v0}, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->d()V
 
     .line 17
     .line 18
@@ -71,11 +71,11 @@
 
     .line 20
     :pswitch_1
-    iget-object v0, p0, Lkj0;->b:Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    iget-object v0, p0, Lkj0;->b:Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 21
     .line 22
-    sget-boolean v1, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->h:Z
+    sget-boolean v1, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->h:Z
 
     .line 23
     .line 24
@@ -87,7 +87,7 @@
 
     .line 27
     :try_start_0
-    iget-object v3, v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->e:LYh0;
+    iget-object v3, v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->e:LYh0;
 
     .line 28
     .line 29
@@ -201,7 +201,7 @@
 
     .line 79
     .line 80
-    invoke-direct {v3, v0, v2}, Lkj0;-><init>(Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;I)V
+    invoke-direct {v3, v0, v2}, Lkj0;-><init>(Lcom/aboualakbar/app/dnstt/TunnelVpnService;I)V
 
     .line 81
     .line 82
@@ -272,7 +272,7 @@
 
     .line 113
     .line 114
-    invoke-direct {v3, v0, v2}, Lkj0;-><init>(Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;I)V
+    invoke-direct {v3, v0, v2}, Lkj0;-><init>(Lcom/aboualakbar/app/dnstt/TunnelVpnService;I)V
 
     .line 115
     .line 116
@@ -309,7 +309,7 @@
 
     .line 130
     .line 131
-    invoke-direct {v4, v0, v2}, Lkj0;-><init>(Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;I)V
+    invoke-direct {v4, v0, v2}, Lkj0;-><init>(Lcom/aboualakbar/app/dnstt/TunnelVpnService;I)V
 
     .line 132
     .line 133

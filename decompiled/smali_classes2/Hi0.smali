@@ -1482,7 +1482,7 @@
 
     .line 657
     .line 658
-    check-cast v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    check-cast v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 659
     .line 660
@@ -1495,7 +1495,7 @@
 
     .line 664
     .line 665
-    check-cast v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    check-cast v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 666
     .line 667
@@ -1565,7 +1565,7 @@
 
     .line 690
     .line 691
-    check-cast v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    check-cast v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 692
     .line 693
@@ -1658,7 +1658,7 @@
 
     .line 734
     .line 735
-    check-cast v2, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    check-cast v2, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 736
     .line 737
@@ -1671,7 +1671,7 @@
 
     .line 741
     .line 742
-    check-cast v2, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    check-cast v2, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 743
     .line 744

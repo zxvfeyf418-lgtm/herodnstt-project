@@ -10608,7 +10608,7 @@
 
     .line 27
     .line 28
-    const-string v0, "herodnstt-secure://"
+    const-string v0, "aboualakbar-secure://"
 
     .line 29
     .line 30

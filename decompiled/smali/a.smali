@@ -1361,7 +1361,7 @@
 
     .line 570
     :pswitch_e
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 571
     .line 572
@@ -1369,7 +1369,7 @@
 
     .line 573
     :pswitch_f
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 574
     .line 575
@@ -1377,7 +1377,7 @@
 
     .line 576
     :pswitch_10
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 577
     .line 578
@@ -1385,7 +1385,7 @@
 
     .line 579
     :pswitch_11
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 580
     .line 581
@@ -1393,7 +1393,7 @@
 
     .line 582
     :pswitch_12
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 583
     .line 584

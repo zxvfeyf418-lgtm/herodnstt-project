@@ -270,7 +270,7 @@
     .line 108
     .line 109
     :try_start_0
-    iget-object p2, v4, LB00;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object p2, v4, LB00;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 110
     .line 111
@@ -633,7 +633,7 @@
 
     .line 294
     :pswitch_4
-    check-cast v3, Lcom/mahboub/herodnsttt/activities/MainActivity;
+    check-cast v3, Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 295
     .line 296
@@ -641,7 +641,7 @@
 
     .line 297
     .line 298
-    sget-boolean p1, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean p1, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 299
     .line 300
@@ -683,7 +683,7 @@
 
     .line 318
     :goto_4
-    invoke-virtual {v3, v2}, Lcom/mahboub/herodnsttt/activities/MainActivity;->s0(Ljava/lang/String;)V
+    invoke-virtual {v3, v2}, Lcom/aboualakbar/app/activities/MainActivity;->s0(Ljava/lang/String;)V
 
     .line 319
     .line 320
@@ -692,7 +692,7 @@
 
     .line 322
     :pswitch_5
-    check-cast v4, Lcom/mahboub/herodnsttt/activities/MainActivity;
+    check-cast v4, Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 323
     .line 324
@@ -700,7 +700,7 @@
 
     .line 325
     .line 326
-    sget-boolean p1, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean p1, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 327
     .line 328
@@ -740,7 +740,7 @@
     .line 346
     .line 347
     .line 348
-    invoke-virtual {v4, v3}, Lcom/mahboub/herodnsttt/activities/MainActivity;->StartStop(Landroid/view/View;)V
+    invoke-virtual {v4, v3}, Lcom/aboualakbar/app/activities/MainActivity;->StartStop(Landroid/view/View;)V
 
     .line 349
     .line 350
@@ -757,7 +757,7 @@
 
     .line 355
     .line 356
-    sget-boolean p1, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean p1, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 357
     .line 358

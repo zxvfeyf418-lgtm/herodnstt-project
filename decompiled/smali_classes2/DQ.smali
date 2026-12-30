@@ -7,7 +7,7 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+.field public final synthetic a:Lcom/aboualakbar/app/activities/MainActivity;
 
 .field public final synthetic b:Lw5;
 
@@ -23,13 +23,13 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Lw5;Landroid/widget/EditText;Lcom/google/android/material/textfield/TextInputEditText;Lcom/google/android/material/textfield/TextInputLayout;Lcom/mahboub/herodnsttt/activities/MainActivity;Ljava/lang/String;Z)V
+.method public synthetic constructor <init>(Lw5;Landroid/widget/EditText;Lcom/google/android/material/textfield/TextInputEditText;Lcom/google/android/material/textfield/TextInputLayout;Lcom/aboualakbar/app/activities/MainActivity;Ljava/lang/String;Z)V
     .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p5, p0, LDQ;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iput-object p5, p0, LDQ;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     iput-object p1, p0, LDQ;->b:Lw5;
 
@@ -52,7 +52,7 @@
     .locals 8
 
     .line 1
-    sget-boolean p1, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean p1, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 2
     .line 3
@@ -87,7 +87,7 @@
 
     .line 17
     .line 18
-    iget-object v5, p0, LDQ;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v5, p0, LDQ;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 19
     .line 20
@@ -99,7 +99,7 @@
 
     .line 23
     .line 24
-    invoke-direct/range {v0 .. v7}, LMQ;-><init>(Lw5;Landroid/widget/EditText;Lcom/google/android/material/textfield/TextInputEditText;Lcom/google/android/material/textfield/TextInputLayout;Lcom/mahboub/herodnsttt/activities/MainActivity;Ljava/lang/String;Z)V
+    invoke-direct/range {v0 .. v7}, LMQ;-><init>(Lw5;Landroid/widget/EditText;Lcom/google/android/material/textfield/TextInputEditText;Lcom/google/android/material/textfield/TextInputLayout;Lcom/aboualakbar/app/activities/MainActivity;Ljava/lang/String;Z)V
 
     .line 25
     .line 26

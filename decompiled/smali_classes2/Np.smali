@@ -116,7 +116,7 @@
 
     .line 2
     .line 3
-    const-string v1, "herodnstt-device://"
+    const-string v1, "aboualakbar-device://"
 
     .line 4
     .line 5
@@ -155,7 +155,7 @@
     move-result-object v4
 
     .line 22
-    const-string v6, "herodnstt-recipient://"
+    const-string v6, "aboualakbar-recipient://"
 
     .line 23
     .line 24

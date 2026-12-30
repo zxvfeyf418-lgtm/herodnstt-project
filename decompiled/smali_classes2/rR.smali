@@ -11,11 +11,11 @@
 
 .field public final synthetic b:Ljava/lang/String;
 
-.field public final synthetic c:Lcom/mahboub/herodnsttt/activities/MainActivity;
+.field public final synthetic c:Lcom/aboualakbar/app/activities/MainActivity;
 
 
 # direct methods
-.method public constructor <init>(Lcom/mahboub/herodnsttt/activities/MainActivity;Landroid/widget/EditText;Ljava/lang/String;)V
+.method public constructor <init>(Lcom/aboualakbar/app/activities/MainActivity;Landroid/widget/EditText;Ljava/lang/String;)V
     .locals 0
 
     .line 1
@@ -24,7 +24,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, LrR;->c:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iput-object p1, p0, LrR;->c:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 5
     .line 6
@@ -157,11 +157,11 @@
     move-result-object p1
 
     .line 48
-    sget-boolean p2, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean p2, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 49
     .line 50
-    iget-object p2, p0, LrR;->c:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object p2, p0, LrR;->c:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 51
     .line 52
@@ -169,7 +169,7 @@
 
     .line 53
     .line 54
-    invoke-virtual {p2, p3, p1}, Lcom/mahboub/herodnsttt/activities/MainActivity;->R(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p2, p3, p1}, Lcom/aboualakbar/app/activities/MainActivity;->R(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 55
     .line 56

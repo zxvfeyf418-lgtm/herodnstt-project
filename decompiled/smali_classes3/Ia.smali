@@ -649,7 +649,7 @@
     :pswitch_d
     iget-object v0, p0, LIa;->b:Ljava/lang/Object;
 
-    check-cast v0, Lcom/mahboub/herodnsttt/activities/MainActivity;
+    check-cast v0, Lcom/aboualakbar/app/activities/MainActivity;
 
     iget-object v1, p0, LIa;->c:Ljava/lang/Object;
 
@@ -676,11 +676,11 @@
 
     if-nez v0, :cond_6
 
-    iget-object v0, v1, LlQ;->b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v0, v1, LlQ;->b:Lcom/aboualakbar/app/activities/MainActivity;
 
-    sget-boolean v1, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v1, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
-    invoke-virtual {v0, v2, v3}, Lcom/mahboub/herodnsttt/activities/MainActivity;->j0(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v0, v2, v3}, Lcom/aboualakbar/app/activities/MainActivity;->j0(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_6
     return-void
@@ -691,7 +691,7 @@
 
     move-object v2, v0
 
-    check-cast v2, Lcom/mahboub/herodnsttt/activities/MainActivity;
+    check-cast v2, Lcom/aboualakbar/app/activities/MainActivity;
 
     iget-object v0, p0, LIa;->c:Ljava/lang/Object;
 
@@ -738,7 +738,7 @@
 
     const/16 v1, 0xe
 
-    invoke-direct {v0, v2, v1}, LmQ;-><init>(Lcom/mahboub/herodnsttt/activities/MainActivity;I)V
+    invoke-direct {v0, v2, v1}, LmQ;-><init>(Lcom/aboualakbar/app/activities/MainActivity;I)V
 
     invoke-virtual {v2, v0}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
 
@@ -766,7 +766,7 @@
     .line 43
     iput-boolean v4, v0, LB00;->e:Z
 
-    iget-object v4, v0, LB00;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v4, v0, LB00;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     invoke-virtual {v4}, Landroid/app/Activity;->isDestroyed()Z
 

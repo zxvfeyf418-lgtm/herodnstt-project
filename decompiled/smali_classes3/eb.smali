@@ -55,7 +55,7 @@
 
     .line 4
     .line 5
-    sget-boolean v1, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v1, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 6
     .line 7
@@ -149,7 +149,7 @@
 
     .line 4
     .line 5
-    sget-boolean v1, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v1, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 6
     .line 7

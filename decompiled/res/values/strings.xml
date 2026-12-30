@@ -28,11 +28,11 @@
     <string name="abc_shareactionprovider_share_with">مشاركة مع</string>
     <string name="abc_shareactionprovider_share_with_application">مشاركة مع %s</string>
     <string name="abc_toolbar_collapse_description">تصغير</string>
-    <string name="about_app_name">حول 2N5A</string>
+    <string name="about_app_name">حول أبـو الأكـبر — 2n5a</string>
     <string name="about_channel_cta">القناة: t.me/sslhtunnelmax</string>
     <string name="about_contact_header">الاتصال والروابط</string>
-    <string name="about_desc">2N5A تطبيق خفيف وآمن وسهل الاستخدام لمساعدتك على الاتصال بأمان واعتمادية. مع خيارات تخصيص بسيطة يمكنك إعداد خوادمك الخاصة وإدارة اتصالك بسهولة. هدفنا توفير السرعة والأمان والمرونة لتجربة الإنترنت الخاصة بك.</string>
-    <string name="about_email_cta">البريد: dnstthero@gmail.com</string>
+    <string name="about_desc">أبـو الأكـبر تطبيق خفيف وآمن وسهل الاستخدام لمساعدتك على الاتصال بأمان واعتمادية. مع خيارات تخصيص بسيطة يمكنك إعداد خوادمك الخاصة وإدارة اتصالك بسهولة. هدفنا توفير السرعة والأمان والمرونة لتجربة الإنترنت الخاصة بك.\n\n© 2026 2n5a — أبـو الأكـبر. جميع الحقوق محفوظة.</string>
+    <string name="about_email_cta">البريد: aboualakbar@example.com</string>
     <string name="about_goal_label">سريع • آمن • مرن</string>
     <string name="about_share_cta">مشاركة التطبيق</string>
     <string name="about_title">حول</string>
@@ -46,7 +46,7 @@
     <string name="apd_admob_banner_cta_tools">تثبيت</string>
     <string name="apd_admob_banner_headline_tools">إعلان تجريبي: Flood-It!</string>
     <string name="apd_admob_banner_icon_decs">أيقونة بنر AdMob</string>
-    <string name="app_name">2N5A</string>
+    <string name="app_name">أبـو الأكـبر</string>
     <string name="appbar_scrolling_view_behavior">com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior</string>
     <string name="applovin_agree_message">اضغط «متابعة» إذا اخترت بدء استخدام تطبيقنا.</string>
     <string name="applovin_alt_privacy_policy_text" />
@@ -232,9 +232,9 @@
     <string name="hero_home_disconnected">غير متصل</string>
     <string name="hero_home_ready_hint">جاهز للاتصال</string>
     <string name="hero_home_test_connection">اختبار الاتصال</string>
-    <string name="hero_home_toolbar_title">2N5A</string>
-    <string name="hero_mahboub_signature">Mahboub</string>
-    <string name="hero_mahboub_signature_description">توقيع محبوب</string>
+    <string name="hero_home_toolbar_title">أبـو الأكـبر</string>
+    <string name="abou_al_akbar_signature">أبـو الأكـبر</string>
+    <string name="abou_al_akbar_signature_description">توقيع أبـو الأكـبر</string>
     <string name="hide_bottom_view_on_scroll_behavior">com.google.android.material.behavior.HideBottomViewOnScrollBehavior</string>
     <string name="icon_content_description">رمز مربع الحوار</string>
     <string name="item_view_role_description">علامة تبويب</string>
@@ -401,10 +401,10 @@
     <string name="timer_time_added">تمت إضافة 3 ساعات</string>
     <string name="timer_zero_time">أضف وقتاً أولاً</string>
     <string name="vpn_disclosure_agree">أوافق وأتابع</string>
-    <string name="vpn_disclosure_message">عند الاتصال، يستخدم HERO خدمة VPN في Android لتوجيه حركة بيانات الجهاز، بما فيها عناوين الوجهات وطلبات DNS، عبر الخادم الذي تختاره. يتلقى الخادم البيانات اللازمة لتمرير الاتصال. وقد يرى محلّل DNS الذي تختاره طلبات DNS. إذا أدخلت بيانات تسجيل الدخول إلى الخادم، يستخدمها HERO لإنشاء الاتصال. تشرح سياسة الخصوصية الإعلانات والخدمات الأخرى بصورة منفصلة. إذا لم توافق، لن يبدأ اتصال VPN.</string>
+    <string name="vpn_disclosure_message">عند الاتصال، يستخدم أبـو الأكـبر خدمة VPN في Android لتوجيه حركة بيانات الجهاز، بما فيها عناوين الوجهات وطلبات DNS، عبر الخادم الذي تختاره. يتلقى الخادم البيانات اللازمة لتمرير الاتصال. وقد يرى محلّل DNS الذي تختاره طلبات DNS. إذا أدخلت بيانات تسجيل الدخول إلى الخادم، يستخدمها أبـو الأكـبر لإنشاء الاتصال. تشرح سياسة الخصوصية الإعلانات والخدمات الأخرى بصورة منفصلة. إذا لم توافق، لن يبدأ اتصال VPN.</string>
     <string name="vpn_disclosure_not_now">ليس الآن</string>
     <string name="vpn_disclosure_save_failed">تعذّر حفظ الموافقة. لم يبدأ اتصال VPN.</string>
-    <string name="vpn_disclosure_title">كيف يتعامل HERO مع بيانات اتصال VPN</string>
+    <string name="vpn_disclosure_title">كيف يتعامل أبـو الأكـبر مع بيانات اتصال VPN</string>
     <string name="wait">يرجى الانتظار…</string>
     <string name="watermark_label_prefix">"AdMob - "</string>
 </resources>

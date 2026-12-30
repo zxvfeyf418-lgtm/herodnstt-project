@@ -7,7 +7,7 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+.field public final synthetic a:Lcom/aboualakbar/app/activities/MainActivity;
 
 .field public final synthetic b:Ljava/util/ArrayList;
 
@@ -15,13 +15,13 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/mahboub/herodnsttt/activities/MainActivity;Ljava/util/ArrayList;Lw5;)V
+.method public synthetic constructor <init>(Lcom/aboualakbar/app/activities/MainActivity;Ljava/util/ArrayList;Lw5;)V
     .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, LaR;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iput-object p1, p0, LaR;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     iput-object p2, p0, LaR;->b:Ljava/util/ArrayList;
 
@@ -36,7 +36,7 @@
     .locals 0
 
     .line 1
-    sget-boolean p1, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean p1, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 2
     .line 3
@@ -69,11 +69,11 @@
     .line 16
     .line 17
     .line 18
-    iget-object p2, p0, LaR;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object p2, p0, LaR;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 19
     .line 20
-    invoke-virtual {p2, p1}, Lcom/mahboub/herodnsttt/activities/MainActivity;->f1(I)V
+    invoke-virtual {p2, p1}, Lcom/aboualakbar/app/activities/MainActivity;->f1(I)V
 
     .line 21
     .line 22

@@ -2623,7 +2623,7 @@
 
     .line 24
     .line 25
-    iget-object v0, v1, LpB;->a:Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    iget-object v0, v1, LpB;->a:Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 26
     .line 27
@@ -2757,7 +2757,7 @@
     .line 88
     .line 89
     .line 90
-    iget-object v4, v1, LpB;->a:Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    iget-object v4, v1, LpB;->a:Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 91
     .line 92
@@ -4053,7 +4053,7 @@
 
     .line 24
     .line 25
-    iget-object v0, v1, LFC;->a:Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    iget-object v0, v1, LFC;->a:Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 26
     .line 27
@@ -4164,7 +4164,7 @@
     .line 77
     .line 78
     .line 79
-    iget-object v4, v1, LFC;->a:Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    iget-object v4, v1, LFC;->a:Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 80
     .line 81
@@ -5069,7 +5069,7 @@
 
     .line 31
     .line 32
-    iget-object v0, v2, LJC;->a:Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    iget-object v0, v2, LJC;->a:Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 33
     .line 34
@@ -5448,7 +5448,7 @@
     .line 217
     .line 218
     .line 219
-    iget-object v5, v2, LJC;->a:Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    iget-object v5, v2, LJC;->a:Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 220
     .line 221

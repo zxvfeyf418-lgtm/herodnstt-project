@@ -18,7 +18,7 @@
 
 .field public final G:Lcom/google/android/material/button/MaterialButton;
 
-.field public final a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+.field public final a:Lcom/aboualakbar/app/activities/MainActivity;
 
 .field public final b:Landroid/widget/LinearLayout;
 
@@ -72,7 +72,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/mahboub/herodnsttt/activities/MainActivity;Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;Lay;)V
+.method public constructor <init>(Lcom/aboualakbar/app/activities/MainActivity;Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;Lay;)V
     .locals 18
 
     .line 1
@@ -164,7 +164,7 @@
 
     .line 46
     .line 47
-    iput-object v4, v0, Lfj0;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iput-object v4, v0, Lfj0;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 48
     .line 49
@@ -1316,7 +1316,7 @@
     .line 627
     .line 628
     .line 629
-    const-string v3, "MahboubDNS"
+    const-string v3, "AbuAlAkbarDNS"
 
     .line 630
     .line 631
@@ -2098,7 +2098,7 @@
 
     .line 1011
     .line 1012
-    iget-object v3, v0, Lfj0;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v3, v0, Lfj0;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 1013
     .line 1014
@@ -3157,7 +3157,7 @@
 
     .line 2
     .line 3
-    iget-object v1, p0, Lfj0;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v1, p0, Lfj0;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 4
     .line 5
@@ -3480,7 +3480,7 @@
 
     .line 10
     .line 11
-    iget-object v1, p0, Lfj0;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v1, p0, Lfj0;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 12
     .line 13
@@ -3935,7 +3935,7 @@
     int-to-float p1, p1
 
     .line 2
-    iget-object v0, p0, Lfj0;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v0, p0, Lfj0;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 3
     .line 4
@@ -3991,7 +3991,7 @@
 
     .line 6
     .line 7
-    iget-object v1, p0, Lfj0;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v1, p0, Lfj0;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 8
     .line 9
@@ -5033,7 +5033,7 @@
 
     .line 2
     .line 3
-    iget-object v1, p0, Lfj0;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v1, p0, Lfj0;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 4
     .line 5
@@ -6648,7 +6648,7 @@
 
     .line 416
     .line 417
-    iget-object v3, v0, Lfj0;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v3, v0, Lfj0;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 418
     .line 419
@@ -7366,7 +7366,7 @@
 
     const-string v13, "auto"
 
-    iget-object v14, v0, Lfj0;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v14, v0, Lfj0;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     const-string v12, ""
 
@@ -11101,7 +11101,7 @@
 
     .line 2
     .line 3
-    iget-object v1, p0, Lfj0;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v1, p0, Lfj0;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 4
     .line 5

@@ -1848,7 +1848,7 @@
 
     .line 12
     .line 13
-    sget-boolean v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->i:Z
+    sget-boolean v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->i:Z
 
     .line 14
     .line 15
@@ -1904,11 +1904,11 @@
 
     .line 37
     .line 38
-    check-cast v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    check-cast v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 39
     .line 40
-    iget-object v1, v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->f:Ljava/util/concurrent/atomic/AtomicBoolean;
+    iget-object v1, v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->f:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     .line 41
     .line 42
@@ -1924,7 +1924,7 @@
 
     .line 47
     .line 48
-    iget-object v1, v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->b:LJC;
+    iget-object v1, v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->b:LJC;
 
     .line 49
     .line 50
@@ -2163,7 +2163,7 @@
     .line 152
     :cond_6
     :goto_3
-    iget-object v1, v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->f:Ljava/util/concurrent/atomic/AtomicBoolean;
+    iget-object v1, v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->f:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     .line 153
     .line 154
@@ -2179,7 +2179,7 @@
 
     .line 159
     .line 160
-    iget-object v1, v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->c:LFC;
+    iget-object v1, v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->c:LFC;
 
     .line 161
     .line 162
@@ -2193,7 +2193,7 @@
     .line 166
     .line 167
     :cond_7
-    iget-object v1, v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->f:Ljava/util/concurrent/atomic/AtomicBoolean;
+    iget-object v1, v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->f:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     .line 168
     .line 169
@@ -2209,7 +2209,7 @@
 
     .line 174
     .line 175
-    iget-object v0, v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->d:LpB;
+    iget-object v0, v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->d:LpB;
 
     .line 176
     .line 177
@@ -2318,7 +2318,7 @@
 
     .line 27
     .line 28
-    sget-boolean v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->i:Z
+    sget-boolean v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->i:Z
 
     .line 29
     .line 30
@@ -2350,7 +2350,7 @@
 
     .line 43
     .line 44
-    check-cast v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    check-cast v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 45
     .line 46
@@ -2420,11 +2420,11 @@
 
     .line 78
     .line 79
-    check-cast v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    check-cast v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 80
     .line 81
-    invoke-static {v0}, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->c(Landroid/content/Context;)V
+    invoke-static {v0}, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->c(Landroid/content/Context;)V
 
     .line 82
     .line 83

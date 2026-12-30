@@ -9,7 +9,7 @@
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+.field public final synthetic b:Lcom/aboualakbar/app/activities/MainActivity;
 
 .field public final synthetic c:Ljava/lang/String;
 
@@ -21,13 +21,13 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/mahboub/herodnsttt/activities/MainActivity;Ljava/lang/String;Ljava/lang/String;Landroid/view/View;Landroid/widget/TextView;I)V
+.method public synthetic constructor <init>(Lcom/aboualakbar/app/activities/MainActivity;Ljava/lang/String;Ljava/lang/String;Landroid/view/View;Landroid/widget/TextView;I)V
     .locals 0
 
     .line 1
     iput p6, p0, LyQ;->a:I
 
-    iput-object p1, p0, LyQ;->b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iput-object p1, p0, LyQ;->b:Lcom/aboualakbar/app/activities/MainActivity;
 
     iput-object p2, p0, LyQ;->c:Ljava/lang/String;
 
@@ -68,7 +68,7 @@
     .line 9
     .line 10
     .line 11
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 12
     .line 13
@@ -374,7 +374,7 @@
     const/4 v6, 0x0
 
     .line 156
-    iget-object v2, p0, LyQ;->b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v2, p0, LyQ;->b:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 157
     .line 158
@@ -386,7 +386,7 @@
 
     .line 161
     .line 162
-    invoke-direct/range {v1 .. v6}, LHQ;-><init>(Lcom/mahboub/herodnsttt/activities/MainActivity;Landroid/view/View;Landroid/widget/TextView;Ljava/lang/String;I)V
+    invoke-direct/range {v1 .. v6}, LHQ;-><init>(Lcom/aboualakbar/app/activities/MainActivity;Landroid/view/View;Landroid/widget/TextView;Ljava/lang/String;I)V
 
     .line 163
     .line 164
@@ -400,11 +400,11 @@
 
     .line 169
     :pswitch_0
-    iget-object v4, p0, LyQ;->b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v4, p0, LyQ;->b:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 170
     .line 171
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 172
     .line 173
@@ -858,7 +858,7 @@
 
     .line 397
     .line 398
-    invoke-direct/range {v3 .. v8}, LHQ;-><init>(Lcom/mahboub/herodnsttt/activities/MainActivity;Landroid/view/View;Landroid/widget/TextView;Ljava/lang/String;I)V
+    invoke-direct/range {v3 .. v8}, LHQ;-><init>(Lcom/aboualakbar/app/activities/MainActivity;Landroid/view/View;Landroid/widget/TextView;Ljava/lang/String;I)V
 
     .line 399
     .line 400

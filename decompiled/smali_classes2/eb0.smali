@@ -693,7 +693,7 @@
     .line 289
     .line 290
     :try_start_0
-    iget-object v5, v12, Lfb0;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v5, v12, Lfb0;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 291
     .line 292

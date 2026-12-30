@@ -61,7 +61,7 @@
 
     .line 14
     .line 15
-    sget-boolean p1, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean p1, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 16
     .line 17
@@ -74,11 +74,11 @@
 
     .line 21
     :pswitch_1
-    check-cast v1, Lcom/mahboub/herodnsttt/fragment/LogFragment;
+    check-cast v1, Lcom/aboualakbar/app/fragment/LogFragment;
 
     .line 22
     .line 23
-    iput-boolean p2, v1, Lcom/mahboub/herodnsttt/fragment/LogFragment;->k:Z
+    iput-boolean p2, v1, Lcom/aboualakbar/app/fragment/LogFragment;->k:Z
 
     .line 24
     .line 25

@@ -388,7 +388,7 @@
 
     .line 43
     .line 44
-    check-cast v0, Lcom/mahboub/herodnsttt/activities/MainActivity;
+    check-cast v0, Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 45
     .line 46
@@ -423,7 +423,7 @@
     const/4 v1, 0x0
 
     .line 61
-    invoke-virtual {v0, v1, v2}, Lcom/mahboub/herodnsttt/activities/MainActivity;->a1(ZZ)V
+    invoke-virtual {v0, v1, v2}, Lcom/aboualakbar/app/activities/MainActivity;->a1(ZZ)V
 
     .line 62
     .line 63
@@ -432,7 +432,7 @@
 
     .line 65
     :cond_2
-    invoke-virtual {v0, v2, v2}, Lcom/mahboub/herodnsttt/activities/MainActivity;->a1(ZZ)V
+    invoke-virtual {v0, v2, v2}, Lcom/aboualakbar/app/activities/MainActivity;->a1(ZZ)V
 
     .line 66
     .line 67

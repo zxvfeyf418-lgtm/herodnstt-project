@@ -36,7 +36,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;Lorg/json/JSONObject;II)V
+.method public constructor <init>(Lcom/aboualakbar/app/dnstt/SocksHttpService;Lorg/json/JSONObject;II)V
     .locals 1
 
     .line 1
@@ -763,7 +763,7 @@
     :cond_5
     if-eqz v38, :cond_6
 
-    const-string v14, "libmahboubclient"
+    const-string v14, "libaboualakbarclient"
 
     goto :goto_3
 
@@ -775,7 +775,7 @@
     goto :goto_3
 
     :cond_7
-    const-string v14, "libherodnstt"
+    const-string v14, "libaboualakbar"
 
     :goto_3
     if-eqz v12, :cond_8
@@ -3389,7 +3389,7 @@
 
     iget-object v4, v1, Lem;->a:Landroid/content/Context;
 
-    const-class v5, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;
+    const-class v5, Lcom/aboualakbar/app/dnstt/SocksHttpService;
 
     invoke-direct {v3, v4, v5}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
 

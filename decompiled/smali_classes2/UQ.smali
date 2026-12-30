@@ -40,7 +40,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(Lcom/mahboub/herodnsttt/activities/MainActivity;ILjava/lang/Object;Ljava/lang/Object;I)V
+.method public synthetic constructor <init>(Lcom/aboualakbar/app/activities/MainActivity;ILjava/lang/Object;Ljava/lang/Object;I)V
     .locals 0
 
     .line 2
@@ -111,7 +111,7 @@
 
     .line 24
     :pswitch_0
-    check-cast v4, Lcom/mahboub/herodnsttt/activities/MainActivity;
+    check-cast v4, Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 25
     .line 26
@@ -150,7 +150,7 @@
 
     .line 41
     .line 42
-    invoke-direct {v1, v0, v2, v4, v3}, LL20;-><init>(ILlQ;Lcom/mahboub/herodnsttt/activities/MainActivity;Lorg/json/JSONObject;)V
+    invoke-direct {v1, v0, v2, v4, v3}, LL20;-><init>(ILlQ;Lcom/aboualakbar/app/activities/MainActivity;Lorg/json/JSONObject;)V
 
     .line 43
     .line 44
@@ -177,7 +177,7 @@
     .line 54
     .line 55
     .line 56
-    const-string v1, "herodnstt-recipient://\u2026"
+    const-string v1, "aboualakbar-recipient://\u2026"
 
     .line 57
     .line 58
@@ -251,7 +251,7 @@
 
     .line 93
     .line 94
-    invoke-direct {v5, v0, v4, v2, v3}, LM20;-><init>(Landroid/widget/EditText;Lcom/mahboub/herodnsttt/activities/MainActivity;LlQ;Lorg/json/JSONObject;)V
+    invoke-direct {v5, v0, v4, v2, v3}, LM20;-><init>(Landroid/widget/EditText;Lcom/aboualakbar/app/activities/MainActivity;LlQ;Lorg/json/JSONObject;)V
 
     .line 95
     .line 96
@@ -275,7 +275,7 @@
 
     .line 106
     :pswitch_1
-    check-cast v4, Lcom/mahboub/herodnsttt/activities/MainActivity;
+    check-cast v4, Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 107
     .line 108
@@ -287,7 +287,7 @@
 
     .line 111
     .line 112
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 113
     .line 114
@@ -394,7 +394,7 @@
 
     .line 158
     .line 159
-    invoke-direct {v0, v4, v1}, LmQ;-><init>(Lcom/mahboub/herodnsttt/activities/MainActivity;I)V
+    invoke-direct {v0, v4, v1}, LmQ;-><init>(Lcom/aboualakbar/app/activities/MainActivity;I)V
 
     .line 160
     .line 161
@@ -534,7 +534,7 @@
     const/4 v2, 0x4
 
     .line 215
-    invoke-direct {v0, v4, v1, v2}, LzQ;-><init>(Lcom/mahboub/herodnsttt/activities/MainActivity;Ljava/lang/String;I)V
+    invoke-direct {v0, v4, v1, v2}, LzQ;-><init>(Lcom/aboualakbar/app/activities/MainActivity;Ljava/lang/String;I)V
 
     .line 216
     .line 217

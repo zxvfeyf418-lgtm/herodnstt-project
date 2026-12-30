@@ -212,7 +212,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic q(Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;Landroid/app/Notification;)V
+.method public static bridge synthetic q(Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;Landroid/app/Notification;)V
     .locals 2
 
     .line 1

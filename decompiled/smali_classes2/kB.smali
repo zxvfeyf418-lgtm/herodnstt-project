@@ -184,7 +184,7 @@
 
     .line 66
     :catch_0
-    const-string v0, "License text unavailable in this installation. Reinstall the official Hero package or consult its matching source distribution."
+    const-string v0, "License text unavailable in this installation. Reinstall the official 2n5a package or consult its matching source distribution."
 
     .line 67
     .line 68

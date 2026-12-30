@@ -241,7 +241,7 @@
 
     .line 8
     .line 9
-    sget-boolean v2, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v2, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 10
     .line 11

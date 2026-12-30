@@ -61,7 +61,7 @@
     return-void
 .end method
 
-.method public static declared-synchronized a(Lcom/mahboub/herodnsttt/Applications;)V
+.method public static declared-synchronized a(Lcom/aboualakbar/app/Applications;)V
     .locals 1
 
     .line 1

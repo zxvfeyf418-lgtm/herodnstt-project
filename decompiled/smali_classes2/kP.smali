@@ -443,7 +443,7 @@
 
     .line 203
     :pswitch_6
-    check-cast v6, Lcom/mahboub/herodnsttt/activities/MainActivity;
+    check-cast v6, Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 204
     .line 205
@@ -451,7 +451,7 @@
 
     .line 206
     .line 207
-    sget-boolean v1, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v1, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 208
     .line 209
@@ -464,7 +464,7 @@
 
     .line 213
     .line 214
-    invoke-virtual {v6, v1}, Lcom/mahboub/herodnsttt/activities/MainActivity;->f1(I)V
+    invoke-virtual {v6, v1}, Lcom/aboualakbar/app/activities/MainActivity;->f1(I)V
 
     .line 215
     .line 216
@@ -473,7 +473,7 @@
 
     .line 218
     :pswitch_7
-    check-cast v6, Lcom/mahboub/herodnsttt/activities/MainActivity;
+    check-cast v6, Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 219
     .line 220
@@ -481,11 +481,11 @@
 
     .line 221
     .line 222
-    sget-boolean v1, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v1, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 223
     .line 224
-    invoke-virtual {v6}, Lcom/mahboub/herodnsttt/activities/MainActivity;->K()Z
+    invoke-virtual {v6}, Lcom/aboualakbar/app/activities/MainActivity;->K()Z
 
     .line 225
     .line 226
@@ -596,7 +596,7 @@
 
     .line 273
     :pswitch_8
-    check-cast v6, Lcom/mahboub/herodnsttt/activities/MainActivity;
+    check-cast v6, Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 274
     .line 275
@@ -604,11 +604,11 @@
 
     .line 276
     .line 277
-    sget-boolean v1, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v1, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 278
     .line 279
-    invoke-virtual {v6}, Lcom/mahboub/herodnsttt/activities/MainActivity;->t()Ljava/lang/String;
+    invoke-virtual {v6}, Lcom/aboualakbar/app/activities/MainActivity;->t()Ljava/lang/String;
 
     .line 280
     .line 281
@@ -632,7 +632,7 @@
 
     .line 290
     .line 291
-    invoke-virtual {v6, v1}, Lcom/mahboub/herodnsttt/activities/MainActivity;->r1(Ljava/lang/String;)V
+    invoke-virtual {v6, v1}, Lcom/aboualakbar/app/activities/MainActivity;->r1(Ljava/lang/String;)V
 
     .line 292
     .line 293
@@ -646,7 +646,7 @@
     .line 296
     .line 297
     .line 298
-    invoke-virtual {v6, v1}, Lcom/mahboub/herodnsttt/activities/MainActivity;->s0(Ljava/lang/String;)V
+    invoke-virtual {v6, v1}, Lcom/aboualakbar/app/activities/MainActivity;->s0(Ljava/lang/String;)V
 
     .line 299
     .line 300
@@ -660,7 +660,7 @@
 
     .line 303
     .line 304
-    check-cast v5, Lcom/mahboub/herodnsttt/activities/MainActivity;
+    check-cast v5, Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 305
     .line 306
@@ -1329,7 +1329,7 @@
 
     .line 618
     :pswitch_b
-    check-cast v6, Lcom/mahboub/herodnsttt/fragment/LogFragment;
+    check-cast v6, Lcom/aboualakbar/app/fragment/LogFragment;
 
     .line 619
     .line 620
@@ -1337,7 +1337,7 @@
 
     .line 621
     .line 622
-    iget-boolean v1, v6, Lcom/mahboub/herodnsttt/fragment/LogFragment;->j:Z
+    iget-boolean v1, v6, Lcom/aboualakbar/app/fragment/LogFragment;->j:Z
 
     .line 623
     .line 624
@@ -1345,7 +1345,7 @@
 
     .line 625
     .line 626
-    iput-boolean v2, v6, Lcom/mahboub/herodnsttt/fragment/LogFragment;->j:Z
+    iput-boolean v2, v6, Lcom/aboualakbar/app/fragment/LogFragment;->j:Z
 
     .line 627
     .line 628
@@ -1371,7 +1371,7 @@
     .line 636
     .line 637
     .line 638
-    iget-boolean v1, v6, Lcom/mahboub/herodnsttt/fragment/LogFragment;->j:Z
+    iget-boolean v1, v6, Lcom/aboualakbar/app/fragment/LogFragment;->j:Z
 
     .line 639
     .line 640
@@ -1387,12 +1387,12 @@
     move-result-object v1
 
     .line 646
-    iput-object v1, v6, Lcom/mahboub/herodnsttt/fragment/LogFragment;->c:[LqP;
+    iput-object v1, v6, Lcom/aboualakbar/app/fragment/LogFragment;->c:[LqP;
 
     .line 647
     .line 648
     :cond_1a
-    invoke-virtual {v6}, Lcom/mahboub/herodnsttt/fragment/LogFragment;->i()V
+    invoke-virtual {v6}, Lcom/aboualakbar/app/fragment/LogFragment;->i()V
 
     .line 649
     .line 650

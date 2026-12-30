@@ -11,13 +11,13 @@
 
 .field public final synthetic b:Lorg/json/JSONObject;
 
-.field public final synthetic c:Lcom/mahboub/herodnsttt/activities/MainActivity;
+.field public final synthetic c:Lcom/aboualakbar/app/activities/MainActivity;
 
 .field public final synthetic d:LlQ;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILlQ;Lcom/mahboub/herodnsttt/activities/MainActivity;Lorg/json/JSONObject;)V
+.method public synthetic constructor <init>(ILlQ;Lcom/aboualakbar/app/activities/MainActivity;Lorg/json/JSONObject;)V
     .locals 0
 
     .line 1
@@ -25,7 +25,7 @@
 
     iput-object p4, p0, LL20;->b:Lorg/json/JSONObject;
 
-    iput-object p3, p0, LL20;->c:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iput-object p3, p0, LL20;->c:Lcom/aboualakbar/app/activities/MainActivity;
 
     iput-object p2, p0, LL20;->d:LlQ;
 
@@ -66,7 +66,7 @@
 
     .line 14
     :try_start_0
-    const-string v2, "HeroDNSTT private profile owner v1"
+    const-string v2, "AbouAlAkbar private profile owner v1"
 
     .line 15
     .line 16
@@ -96,7 +96,7 @@
 
     .line 26
     :goto_0
-    iget-object v3, p0, LL20;->c:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v3, p0, LL20;->c:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 27
     .line 28
@@ -226,7 +226,7 @@
 
     .line 90
     .line 91
-    iget-object v2, p0, LL20;->c:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v2, p0, LL20;->c:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 92
     .line 93

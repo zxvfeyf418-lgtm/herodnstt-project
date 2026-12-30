@@ -560,11 +560,11 @@
 
     .line 8
     .line 9
-    check-cast v0, Lcom/mahboub/herodnsttt/activities/MainActivity;
+    check-cast v0, Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 10
     .line 11
-    invoke-static {v0}, Lcom/mahboub/herodnsttt/activities/MainActivity;->g(Lcom/mahboub/herodnsttt/activities/MainActivity;)Z
+    invoke-static {v0}, Lcom/aboualakbar/app/activities/MainActivity;->g(Lcom/aboualakbar/app/activities/MainActivity;)Z
 
     .line 12
     .line 13

@@ -178,7 +178,7 @@
 
     .line 45
     .line 46
-    iget-object v2, v10, LB00;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v2, v10, LB00;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 47
     .line 48
@@ -206,7 +206,7 @@
 
     .line 59
     .line 60
-    invoke-static {}, Lcom/mahboub/herodnsttt/activities/MainActivity;->x()Z
+    invoke-static {}, Lcom/aboualakbar/app/activities/MainActivity;->x()Z
 
     .line 61
     .line 62
@@ -511,7 +511,7 @@
     .line 204
     :catch_1
     :cond_2
-    iget-object v1, v3, LB00;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v1, v3, LB00;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 205
     .line 206
@@ -661,7 +661,7 @@
 
     .line 275
     :pswitch_3
-    check-cast v9, Lcom/mahboub/herodnsttt/activities/MainActivity;
+    check-cast v9, Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 276
     .line 277
@@ -689,7 +689,7 @@
 
     .line 288
     .line 289
-    sget-boolean v1, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v1, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 290
     .line 291

@@ -9,17 +9,17 @@
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Lcom/mahboub/herodnsttt/activities/AboutActivity;
+.field public final synthetic b:Lcom/aboualakbar/app/activities/AboutActivity;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/mahboub/herodnsttt/activities/AboutActivity;I)V
+.method public synthetic constructor <init>(Lcom/aboualakbar/app/activities/AboutActivity;I)V
     .locals 0
 
     .line 1
     iput p2, p0, Lh;->a:I
 
-    iput-object p1, p0, Lh;->b:Lcom/mahboub/herodnsttt/activities/AboutActivity;
+    iput-object p1, p0, Lh;->b:Lcom/aboualakbar/app/activities/AboutActivity;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -40,11 +40,11 @@
 
     .line 4
     .line 5
-    const-class v1, Lcom/mahboub/herodnsttt/activities/PolicyActivity;
+    const-class v1, Lcom/aboualakbar/app/activities/PolicyActivity;
 
     .line 6
     .line 7
-    iget-object v2, p0, Lh;->b:Lcom/mahboub/herodnsttt/activities/AboutActivity;
+    iget-object v2, p0, Lh;->b:Lcom/aboualakbar/app/activities/AboutActivity;
 
     .line 8
     .line 9
@@ -53,7 +53,7 @@
     .line 10
     .line 11
     .line 12
-    sget p1, Lcom/mahboub/herodnsttt/activities/AboutActivity;->g:I
+    sget p1, Lcom/aboualakbar/app/activities/AboutActivity;->g:I
 
     .line 13
     .line 14
@@ -84,7 +84,7 @@
 
     .line 28
     :pswitch_0
-    sget p1, Lcom/mahboub/herodnsttt/activities/AboutActivity;->g:I
+    sget p1, Lcom/aboualakbar/app/activities/AboutActivity;->g:I
 
     .line 29
     .line 30
@@ -115,7 +115,7 @@
 
     .line 44
     :pswitch_1
-    sget p1, Lcom/mahboub/herodnsttt/activities/AboutActivity;->g:I
+    sget p1, Lcom/aboualakbar/app/activities/AboutActivity;->g:I
 
     .line 45
     .line 46
@@ -123,7 +123,7 @@
 
     .line 47
     .line 48
-    const-string v0, "Hero DNSTT \u2014 secure & reliable tunneling.\nPackage: "
+    const-string v0, "أبـو الأكـبر \u2014 secure & reliable tunneling.\nPackage: "
 
     .line 49
     .line 50
@@ -184,7 +184,7 @@
     .line 79
     .line 80
     .line 81
-    const-string p1, "Share Hero DNSTT"
+    const-string p1, "Share أبـو الأكـبر"
 
     .line 82
     .line 83
@@ -205,7 +205,7 @@
 
     .line 91
     :pswitch_2
-    sget p1, Lcom/mahboub/herodnsttt/activities/AboutActivity;->g:I
+    sget p1, Lcom/aboualakbar/app/activities/AboutActivity;->g:I
 
     .line 92
     .line 93
@@ -252,7 +252,7 @@
 
     .line 113
     :pswitch_3
-    sget p1, Lcom/mahboub/herodnsttt/activities/AboutActivity;->g:I
+    sget p1, Lcom/aboualakbar/app/activities/AboutActivity;->g:I
 
     .line 114
     .line 115
@@ -265,7 +265,7 @@
 
     .line 119
     .line 120
-    const-string v0, "mailto:dnstthero@gmail.com"
+    const-string v0, "mailto:aboualakbar@example.com"
 
     .line 121
     .line 122
@@ -290,7 +290,7 @@
 
     .line 132
     .line 133
-    const-string v1, "About Hero DNSTT"
+    const-string v1, "About أبـو الأكـبر"
 
     .line 134
     .line 135
@@ -312,7 +312,7 @@
 
     .line 142
     :pswitch_4
-    sget p1, Lcom/mahboub/herodnsttt/activities/AboutActivity;->g:I
+    sget p1, Lcom/aboualakbar/app/activities/AboutActivity;->g:I
 
     .line 143
     .line 144

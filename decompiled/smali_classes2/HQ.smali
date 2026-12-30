@@ -9,7 +9,7 @@
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+.field public final synthetic b:Lcom/aboualakbar/app/activities/MainActivity;
 
 .field public final synthetic c:Landroid/view/View;
 
@@ -19,13 +19,13 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/mahboub/herodnsttt/activities/MainActivity;Landroid/view/View;Landroid/widget/TextView;Ljava/lang/String;I)V
+.method public synthetic constructor <init>(Lcom/aboualakbar/app/activities/MainActivity;Landroid/view/View;Landroid/widget/TextView;Ljava/lang/String;I)V
     .locals 0
 
     .line 1
     iput p5, p0, LHQ;->a:I
 
-    iput-object p1, p0, LHQ;->b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iput-object p1, p0, LHQ;->b:Lcom/aboualakbar/app/activities/MainActivity;
 
     iput-object p2, p0, LHQ;->c:Landroid/view/View;
 
@@ -63,7 +63,7 @@
 
     .line 9
     .line 10
-    iget-object v5, p0, LHQ;->b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v5, p0, LHQ;->b:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 11
     .line 12
@@ -72,7 +72,7 @@
     .line 13
     .line 14
     .line 15
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 16
     .line 17
@@ -120,7 +120,7 @@
 
     .line 37
     :pswitch_0
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 38
     .line 39
@@ -168,7 +168,7 @@
 
     .line 59
     :pswitch_1
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 60
     .line 61
@@ -258,7 +258,7 @@
     const/4 v3, 0x5
 
     .line 104
-    invoke-direct {v1, v5, v2, v3}, LrQ;-><init>(Lcom/mahboub/herodnsttt/activities/MainActivity;Ljava/lang/String;I)V
+    invoke-direct {v1, v5, v2, v3}, LrQ;-><init>(Lcom/aboualakbar/app/activities/MainActivity;Ljava/lang/String;I)V
 
     .line 105
     .line 106

@@ -467,15 +467,15 @@
 
     .line 204
     .line 205
-    check-cast v0, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;
+    check-cast v0, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;
 
     .line 206
     .line 207
-    sget-boolean v1, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->m:Z
+    sget-boolean v1, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->m:Z
 
     .line 208
     .line 209
-    iget-boolean v1, v0, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->f:Z
+    iget-boolean v1, v0, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->f:Z
 
     .line 210
     .line 211
@@ -483,11 +483,11 @@
 
     .line 212
     .line 213
-    iget-wide v1, v0, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->k:J
+    iget-wide v1, v0, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->k:J
 
     .line 214
     .line 215
-    invoke-static {v1, v2}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->d(J)Z
+    invoke-static {v1, v2}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->d(J)Z
 
     .line 216
     .line 217
@@ -503,7 +503,7 @@
 
     .line 222
     .line 223
-    invoke-virtual {v0, v1}, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->c(Ljava/lang/String;)V
+    invoke-virtual {v0, v1}, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->c(Ljava/lang/String;)V
 
     .line 224
     .line 225
@@ -734,7 +734,7 @@
 
     .line 332
     .line 333
-    check-cast v0, Lcom/mahboub/herodnsttt/activities/MainActivity;
+    check-cast v0, Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 334
     .line 335
@@ -762,11 +762,11 @@
 
     .line 346
     .line 347
-    sget-boolean v1, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v1, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 348
     .line 349
-    invoke-virtual {v0}, Lcom/mahboub/herodnsttt/activities/MainActivity;->z0()V
+    invoke-virtual {v0}, Lcom/aboualakbar/app/activities/MainActivity;->z0()V
 
     .line 350
     .line 351
@@ -784,7 +784,7 @@
 
     .line 356
     .line 357
-    sget-boolean v4, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v4, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 358
     .line 359
@@ -934,11 +934,11 @@
 
     .line 428
     .line 429
-    check-cast v0, Lcom/mahboub/herodnsttt/fragment/LogFragment;
+    check-cast v0, Lcom/aboualakbar/app/fragment/LogFragment;
 
     .line 430
     .line 431
-    iget-object v1, v0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->b:Ljava/util/concurrent/atomic/AtomicBoolean;
+    iget-object v1, v0, Lcom/aboualakbar/app/fragment/LogFragment;->b:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     .line 432
     .line 433
@@ -947,7 +947,7 @@
     .line 434
     .line 435
     .line 436
-    iget-boolean v1, v0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->j:Z
+    iget-boolean v1, v0, Lcom/aboualakbar/app/fragment/LogFragment;->j:Z
 
     .line 437
     .line 438
@@ -987,11 +987,11 @@
     move-result-object v1
 
     .line 456
-    iput-object v1, v0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->c:[LqP;
+    iput-object v1, v0, Lcom/aboualakbar/app/fragment/LogFragment;->c:[LqP;
 
     .line 457
     .line 458
-    invoke-virtual {v0}, Lcom/mahboub/herodnsttt/fragment/LogFragment;->i()V
+    invoke-virtual {v0}, Lcom/aboualakbar/app/fragment/LogFragment;->i()V
 
     .line 459
     .line 460

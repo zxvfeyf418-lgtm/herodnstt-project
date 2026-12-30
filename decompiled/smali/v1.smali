@@ -67,9 +67,9 @@
     .line 1
     new-instance v0, Landroid/app/NotificationChannel;
 
-    const-string v1, "Hero DNSTT"
+    const-string v1, "أبـو الأكـبر"
 
-    const-string v2, "Hero DNSTT Service"
+    const-string v2, "أبـو الأكـبر Service"
 
     const/4 v3, 0x3
 
@@ -262,7 +262,7 @@
     .locals 1
 
     .line 1
-    const-string v0, "Notifications for Hero DNSTT"
+    const-string v0, "Notifications for أبـو الأكـبر"
 
     invoke-virtual {p0, v0}, Landroid/app/NotificationChannel;->setDescription(Ljava/lang/String;)V
 

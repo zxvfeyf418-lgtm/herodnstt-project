@@ -1274,7 +1274,7 @@
 
     invoke-direct {v0, v9}, Landroid/net/VpnService$Builder;-><init>(Landroid/net/VpnService;)V
 
-    const-string v5, "Hero DNSTT OpenConnect"
+    const-string v5, "أبـو الأكـبر OpenConnect"
 
     invoke-virtual {v0, v5}, Landroid/net/VpnService$Builder;->setSession(Ljava/lang/String;)Landroid/net/VpnService$Builder;
 

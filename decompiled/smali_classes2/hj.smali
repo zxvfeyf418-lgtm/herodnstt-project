@@ -108,7 +108,7 @@
 
     .line 10
     .line 11
-    const-string v0, "herodnstt-secure://"
+    const-string v0, "aboualakbar-secure://"
 
     .line 12
     .line 13
@@ -530,7 +530,7 @@
 
     .line 50
     .line 51
-    const-string v5, "herodnstt-secure://"
+    const-string v5, "aboualakbar-secure://"
 
     .line 52
     .line 53

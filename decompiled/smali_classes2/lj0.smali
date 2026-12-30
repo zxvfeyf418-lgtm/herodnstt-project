@@ -28,7 +28,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;III)V
+.method public synthetic constructor <init>(Lcom/aboualakbar/app/dnstt/TunnelVpnService;III)V
     .locals 0
 
     .line 2
@@ -108,7 +108,7 @@
 
     .line 30
     .line 31
-    check-cast v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    check-cast v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 32
     .line 33
@@ -116,7 +116,7 @@
 
     .line 34
     .line 35
-    iget-object v1, v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->f:Ljava/util/concurrent/atomic/AtomicBoolean;
+    iget-object v1, v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->f:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     .line 36
     .line 37
@@ -157,7 +157,7 @@
     move-result-object p1
 
     .line 55
-    iget-object v0, v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->e:LYh0;
+    iget-object v0, v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->e:LYh0;
 
     .line 56
     .line 57
@@ -175,7 +175,7 @@
 
     .line 62
     .line 63
-    check-cast v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    check-cast v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 64
     .line 65
@@ -183,7 +183,7 @@
 
     .line 66
     .line 67
-    iget-object v1, v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->f:Ljava/util/concurrent/atomic/AtomicBoolean;
+    iget-object v1, v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->f:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     .line 68
     .line 69
@@ -224,7 +224,7 @@
     move-result-object p1
 
     .line 87
-    iget-object v0, v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->e:LYh0;
+    iget-object v0, v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->e:LYh0;
 
     .line 88
     .line 89
@@ -242,7 +242,7 @@
 
     .line 94
     .line 95
-    check-cast v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    check-cast v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 96
     .line 97
@@ -250,7 +250,7 @@
 
     .line 98
     .line 99
-    iget-object v1, v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->f:Ljava/util/concurrent/atomic/AtomicBoolean;
+    iget-object v1, v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->f:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     .line 100
     .line 101
@@ -291,7 +291,7 @@
     move-result-object p1
 
     .line 119
-    iget-object v0, v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->e:LYh0;
+    iget-object v0, v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->e:LYh0;
 
     .line 120
     .line 121

@@ -8,15 +8,15 @@
 
 .field public final synthetic b:I
 
-.field public final synthetic c:Lcom/mahboub/herodnsttt/fragment/LogFragment;
+.field public final synthetic c:Lcom/aboualakbar/app/fragment/LogFragment;
 
 
 # direct methods
-.method public constructor <init>(Lcom/mahboub/herodnsttt/fragment/LogFragment;Landroid/content/Context;Ljava/util/ArrayList;II)V
+.method public constructor <init>(Lcom/aboualakbar/app/fragment/LogFragment;Landroid/content/Context;Ljava/util/ArrayList;II)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, LoP;->c:Lcom/mahboub/herodnsttt/fragment/LogFragment;
+    iput-object p1, p0, LoP;->c:Lcom/aboualakbar/app/fragment/LogFragment;
 
     .line 2
     .line 3
@@ -59,11 +59,11 @@
 
     .line 6
     .line 7
-    iget-object p3, p0, LoP;->c:Lcom/mahboub/herodnsttt/fragment/LogFragment;
+    iget-object p3, p0, LoP;->c:Lcom/aboualakbar/app/fragment/LogFragment;
 
     .line 8
     .line 9
-    iget-object p3, p3, Lcom/mahboub/herodnsttt/fragment/LogFragment;->d:Ljava/util/ArrayList;
+    iget-object p3, p3, Lcom/aboualakbar/app/fragment/LogFragment;->d:Ljava/util/ArrayList;
 
     .line 10
     .line 11

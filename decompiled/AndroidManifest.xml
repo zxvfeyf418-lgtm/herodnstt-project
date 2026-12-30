@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="36" android:compileSdkVersionCodename="16" package="com.mahboub.herodnsttt" platformBuildVersionCode="36" platformBuildVersionName="16">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="36" android:compileSdkVersionCodename="16" package="com.aboualakbar.app" platformBuildVersionCode="36" platformBuildVersionName="16">
     <uses-permission android:name="android.permission.INTERNET"/>
     <uses-permission android:name="android.permission.REORDER_TASKS"/>
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
@@ -73,41 +73,41 @@
     <uses-permission android:name="com.samsung.android.mapsagent.permission.READ_APP_INFO"/>
     <uses-permission android:name="com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA"/>
     <uses-permission android:name="android.permission.ACCESS_ADSERVICES_CUSTOM_AUDIENCE"/>
-    <permission android:name="com.mahboub.herodnsttt.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
-    <uses-permission android:name="com.mahboub.herodnsttt.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
-    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:dataExtractionRules="@xml/data_extraction_rules" android:extractNativeLibs="true" android:fullBackupContent="false" android:hardwareAccelerated="true" android:icon="@drawable/ic_launcher" android:label="@string/app_name" android:largeHeap="true" android:name="com.mahboub.herodnsttt.Applications" android:networkSecurityConfig="@xml/network_security_config" android:supportsRtl="true" android:theme="@style/Theme.HeroDNSTT" android:usesCleartextTraffic="true">
-        <activity android:exported="true" android:name="com.mahboub.herodnsttt.activities.MainActivity">
+    <permission android:name="com.aboualakbar.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.aboualakbar.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:dataExtractionRules="@xml/data_extraction_rules" android:extractNativeLibs="true" android:fullBackupContent="false" android:hardwareAccelerated="true" android:icon="@drawable/ic_launcher" android:label="@string/app_name" android:largeHeap="true" android:name="com.aboualakbar.app.Applications" android:networkSecurityConfig="@xml/network_security_config" android:supportsRtl="true" android:theme="@style/Theme.AbouAlAkbar" android:usesCleartextTraffic="true">
+        <activity android:exported="true" android:name="com.aboualakbar.app.activities.MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity>
-        <activity android:exported="false" android:name="com.mahboub.herodnsttt.activities.PolicyActivity"/>
-        <activity android:exported="false" android:name="com.mahboub.herodnsttt.activities.AboutActivity" android:parentActivityName="com.mahboub.herodnsttt.activities.MainActivity">
-            <meta-data android:name="android.support.PARENT_ACTIVITY" android:value="com.mahboub.herodnsttt.activities.MainActivity"/>
+        <activity android:exported="false" android:name="com.aboualakbar.app.activities.PolicyActivity"/>
+        <activity android:exported="false" android:name="com.aboualakbar.app.activities.AboutActivity" android:parentActivityName="com.aboualakbar.app.activities.MainActivity">
+            <meta-data android:name="android.support.PARENT_ACTIVITY" android:value="com.aboualakbar.app.activities.MainActivity"/>
         </activity>
-        <activity android:exported="false" android:name="com.mahboub.herodnsttt.activities.LogsActivity" android:parentActivityName="com.mahboub.herodnsttt.activities.MainActivity">
-            <meta-data android:name="android.support.PARENT_ACTIVITY" android:value="com.mahboub.herodnsttt.activities.MainActivity"/>
+        <activity android:exported="false" android:name="com.aboualakbar.app.activities.LogsActivity" android:parentActivityName="com.aboualakbar.app.activities.MainActivity">
+            <meta-data android:name="android.support.PARENT_ACTIVITY" android:value="com.aboualakbar.app.activities.MainActivity"/>
         </activity>
-        <service android:enabled="true" android:exported="false" android:foregroundServiceType="specialUse" android:label="2N5A" android:name="com.mahboub.herodnsttt.dnstt.TunnelVpnService" android:permission="android.permission.BIND_VPN_SERVICE">
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="specialUse" android:label="أبـو الأكـبر" android:name="com.aboualakbar.app.dnstt.TunnelVpnService" android:permission="android.permission.BIND_VPN_SERVICE">
             <intent-filter>
                 <action android:name="android.net.VpnService"/>
             </intent-filter>
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="vpn tunnel"/>
         </service>
-        <service android:enabled="true" android:exported="false" android:foregroundServiceType="specialUse" android:label="2N5A" android:name="com.mahboub.herodnsttt.dnstt.OpenConnectVpnService" android:permission="android.permission.BIND_VPN_SERVICE">
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="specialUse" android:label="أبـو الأكـبر" android:name="com.aboualakbar.app.dnstt.OpenConnectVpnService" android:permission="android.permission.BIND_VPN_SERVICE">
             <intent-filter>
                 <action android:name="android.net.VpnService"/>
             </intent-filter>
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="vpn tunnel"/>
         </service>
-        <service android:enabled="true" android:exported="false" android:foregroundServiceType="specialUse" android:label="VPN Service" android:name="com.mahboub.herodnsttt.dnstt.SocksHttpService" android:stopWithTask="false">
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="specialUse" android:label="VPN Service" android:name="com.aboualakbar.app.dnstt.SocksHttpService" android:stopWithTask="false">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User-started VPN tunnel transport management and connection statistics"/>
         </service>
-        <service android:enabled="true" android:foregroundServiceType="specialUse" android:launchMode="singleTask" android:name="com.mahboub.herodnsttt.timer.TimerService">
+        <service android:enabled="true" android:foregroundServiceType="specialUse" android:launchMode="singleTask" android:name="com.aboualakbar.app.timer.TimerService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="@string/explanation_for_timer_service"/>
         </service>
-        <activity android:name="com.mahboub.herodnsttt.activities.DebugActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.aboualakbar.app.activities.DebugActivity" android:screenOrientation="portrait"/>
         <meta-data android:name="android.max_aspect" android:value="4.0"/>
         <uses-library android:name="org.apache.http.legacy" android:required="false"/>
         <meta-data android:name="com.google.android.gms.ads.APPLICATION_ID" android:value="ca-app-pub-9137728102653889~2153111618"/>
@@ -119,7 +119,7 @@
                 <action android:name="com.android.vending.INSTALL_REFERRER"/>
             </intent-filter>
         </receiver>
-        <provider android:authorities="com.mahboub.herodnsttt.applovininitprovider" android:exported="false" android:initOrder="101" android:name="com.applovin.sdk.AppLovinInitProvider"/>
+        <provider android:authorities="com.aboualakbar.app.applovininitprovider" android:exported="false" android:initOrder="101" android:name="com.applovin.sdk.AppLovinInitProvider"/>
         <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:exported="false" android:hardwareAccelerated="true" android:launchMode="singleTop" android:name="com.applovin.adview.AppLovinFullscreenActivity" android:screenOrientation="behind" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
         <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:name="com.applovin.sdk.AppLovinWebViewActivity"/>
         <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:name="com.applovin.mediation.MaxDebuggerActivity" android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"/>
@@ -162,7 +162,7 @@
             <meta-data android:name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
         </service>
         <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:enableOnBackInvokedCallback="false" android:exported="false" android:name="com.google.android.gms.ads.AdActivity" android:theme="@android:style/Theme.Translucent"/>
-        <provider android:authorities="com.mahboub.herodnsttt.mobileadsinitprovider" android:exported="false" android:initOrder="100" android:name="com.google.android.gms.ads.MobileAdsInitProvider"/>
+        <provider android:authorities="com.aboualakbar.app.mobileadsinitprovider" android:exported="false" android:initOrder="100" android:name="com.google.android.gms.ads.MobileAdsInitProvider"/>
         <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.ads.AdService"/>
         <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="false" android:name="com.google.android.gms.ads.OutOfContextTestingActivity"/>
         <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTask" android:name="com.google.android.gms.ads.NotificationHandlerActivity" android:taskAffinity="" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
@@ -171,7 +171,7 @@
         <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:exported="false" android:hardwareAccelerated="false" android:name="com.unity3d.services.ads.adunit.AdUnitTransparentSoftwareActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"/>
         <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:exported="false" android:hardwareAccelerated="false" android:name="com.unity3d.services.ads.adunit.AdUnitSoftwareActivity" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
         <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:exported="false" android:hardwareAccelerated="true" android:name="com.unity3d.ads.adplayer.FullScreenWebViewDisplay" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
-        <provider android:authorities="com.mahboub.herodnsttt.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+        <provider android:authorities="com.aboualakbar.app.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
             <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
             <meta-data android:name="com.unity3d.services.core.configuration.AdsSdkInitializer" android:value="androidx.startup"/>
             <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
@@ -184,20 +184,20 @@
                 <action android:name="com.android.vending.INSTALL_REFERRER"/>
             </intent-filter>
         </receiver>
-        <provider android:authorities="com.mahboub.herodnsttt.firebaseinitprovider" android:directBootAware="true" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+        <provider android:authorities="com.aboualakbar.app.firebaseinitprovider" android:directBootAware="true" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
         <meta-data android:name="io.sentry.dsn" android:value="https://19bf3a1f35004cbe8b0e90999cb10c39@sentry.appodeal.com/42"/>
         <meta-data android:name="io.sentry.release" android:value="3.10.0"/>
         <meta-data android:name="io.sentry.auto-init" android:value="false"/>
         <meta-data android:name="io.sentry.ndk.scope-sync.enable" android:value="true"/>
         <meta-data android:name="io.sentry.proguard-uuid" android:value="2fc9fc4a-a2ed-4e19-9561-5e9e83c126cb"/>
-        <provider android:authorities="com.mahboub.herodnsttt.bidmachineinitprovider" android:exported="false" android:initOrder="100" android:name="io.bidmachine.BidMachineInitProvider"/>
+        <provider android:authorities="com.aboualakbar.app.bidmachineinitprovider" android:exported="false" android:initOrder="100" android:name="io.bidmachine.BidMachineInitProvider"/>
         <activity android:name="io.bidmachine.nativead.view.VideoPlayerActivity" android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen"/>
         <activity android:configChanges="keyboardHidden|orientation|screenSize" android:hardwareAccelerated="true" android:name="io.bidmachine.iab.mraid.MraidActivity" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
         <activity android:configChanges="keyboardHidden|orientation|screenSize" android:hardwareAccelerated="true" android:name="io.bidmachine.iab.vast.activity.VastActivity" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
         <activity android:configChanges="keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:hardwareAccelerated="true" android:launchMode="singleTop" android:name="com.vungle.ads.internal.ui.VungleActivity"/>
-        <provider android:authorities="com.mahboub.herodnsttt.vungle-provider" android:exported="false" android:initOrder="102" android:name="com.vungle.ads.VungleProvider"/>
+        <provider android:authorities="com.aboualakbar.app.vungle-provider" android:exported="false" android:initOrder="102" android:name="com.vungle.ads.VungleProvider"/>
         <uses-library android:name="android.ext.adservices" android:required="false"/>
-        <provider android:authorities="com.mahboub.herodnsttt.FacebookInitProvider" android:exported="false" android:name="com.facebook.internal.FacebookInitProvider"/>
+        <provider android:authorities="com.aboualakbar.app.FacebookInitProvider" android:exported="false" android:name="com.facebook.internal.FacebookInitProvider"/>
         <receiver android:exported="false" android:name="com.facebook.CurrentAccessTokenExpirationBroadcastReceiver">
             <intent-filter>
                 <action android:name="com.facebook.sdk.ACTION_CURRENT_ACCESS_TOKEN_CHANGED"/>
@@ -253,7 +253,7 @@
             </intent-filter>
         </receiver>
         <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
-        <provider android:authorities="com.mahboub.herodnsttt.adjust-lifecycle-provider" android:exported="false" android:name="com.adjust.sdk.SystemLifecycleContentProvider"/>
+        <provider android:authorities="com.aboualakbar.app.adjust-lifecycle-provider" android:exported="false" android:name="com.adjust.sdk.SystemLifecycleContentProvider"/>
         <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
             <intent-filter>
                 <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
@@ -274,7 +274,7 @@
         <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.explorestack.iab.vast.activity.VastActivity" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
         <activity android:name="sg.bigo.ads.ad.splash.AdSplashActivity" android:screenOrientation="portrait" android:theme="@android:style/Theme"/>
         <activity android:name="sg.bigo.ads.ad.splash.LandscapeAdSplashActivity" android:screenOrientation="landscape" android:theme="@android:style/Theme"/>
-        <provider android:authorities="com.mahboub.herodnsttt.BigoAdsProvider" android:exported="false" android:name="sg.bigo.ads.controller.provider.BigoAdsProvider"/>
+        <provider android:authorities="com.aboualakbar.app.BigoAdsProvider" android:exported="false" android:name="sg.bigo.ads.controller.provider.BigoAdsProvider"/>
         <activity android:name="sg.bigo.ads.controller.form.AdFormActivity" android:windowSoftInputMode="adjustPan"/>
         <activity android:configChanges="orientation|screenSize" android:name="sg.bigo.ads.api.AdActivity" android:screenOrientation="portrait" android:theme="@android:style/Theme.Holo.Light.NoActionBar" android:windowSoftInputMode="stateAlwaysHidden"/>
         <activity android:configChanges="orientation|screenSize" android:name="sg.bigo.ads.api.PopupAdActivity" android:screenOrientation="portrait" android:theme="@style/TransparentDialog" android:windowSoftInputMode="stateAlwaysHidden"/>

@@ -1180,7 +1180,7 @@
 
     .line 543
     .line 544
-    check-cast v0, Lcom/mahboub/herodnsttt/activities/MainActivity;
+    check-cast v0, Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 545
     .line 546
@@ -1212,11 +1212,11 @@
 
     .line 559
     .line 560
-    check-cast v5, Lcom/mahboub/herodnsttt/views/WaveView;
+    check-cast v5, Lcom/aboualakbar/app/views/WaveView;
 
     .line 561
     .line 562
-    iget-boolean v6, v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->K:Z
+    iget-boolean v6, v0, Lcom/aboualakbar/app/activities/MainActivity;->K:Z
 
     .line 563
     .line 564
@@ -1473,7 +1473,7 @@
 
     .line 680
     .line 681
-    iget v2, v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->o:I
+    iget v2, v0, Lcom/aboualakbar/app/activities/MainActivity;->o:I
 
     .line 682
     .line 683
@@ -1512,7 +1512,7 @@
 
     .line 697
     .line 698
-    invoke-virtual {v0, v2, v13}, Lcom/mahboub/herodnsttt/activities/MainActivity;->U(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0, v2, v13}, Lcom/aboualakbar/app/activities/MainActivity;->U(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 699
     .line 700
@@ -1720,7 +1720,7 @@
     .line 798
     .line 799
     :cond_13
-    invoke-virtual {v0}, Lcom/mahboub/herodnsttt/activities/MainActivity;->X()Z
+    invoke-virtual {v0}, Lcom/aboualakbar/app/activities/MainActivity;->X()Z
 
     .line 800
     .line 801
@@ -1742,11 +1742,11 @@
     .line 809
     .line 810
     :cond_14
-    iget-object v3, v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->I:Landroid/os/Handler;
+    iget-object v3, v0, Lcom/aboualakbar/app/activities/MainActivity;->I:Landroid/os/Handler;
 
     .line 811
     .line 812
-    iget-object v0, v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->J:LAC;
+    iget-object v0, v0, Lcom/aboualakbar/app/activities/MainActivity;->J:LAC;
 
     .line 813
     .line 814

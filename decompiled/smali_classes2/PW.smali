@@ -45,7 +45,7 @@
 
     .line 7
     .line 8
-    iget-object v0, p1, LSW;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v0, p1, LSW;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 9
     .line 10

@@ -3140,7 +3140,7 @@
     .line 4
     .line 5
     .line 6
-    const-string v1, "About Hero"
+    const-string v1, "حول أبـو الأكـبر — 2n5a"
 
     .line 7
     .line 8
@@ -3152,7 +3152,7 @@
     move-result-object v0
 
     .line 12
-    const-string v1, "Hero DNSTT\nVersion 7.99.48\n\n\u00a9 2026 Hero\nBranding, interface and original Hero contributions."
+    const-string v1, "أبـو الأكـبر\nVersion 7.99.55\n\n\u00a9 2026 2n5a \u2014 أبـو الأكـبر\nجميع الحقوق محفوظة."
 
     .line 13
     .line 14

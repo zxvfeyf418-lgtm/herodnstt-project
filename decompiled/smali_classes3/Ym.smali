@@ -22,7 +22,7 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(ILlQ;Lcom/mahboub/herodnsttt/activities/MainActivity;Lorg/json/JSONObject;)V
+.method public synthetic constructor <init>(ILlQ;Lcom/aboualakbar/app/activities/MainActivity;Lorg/json/JSONObject;)V
     .locals 1
 
     .line 1
@@ -93,7 +93,7 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/mahboub/herodnsttt/activities/MainActivity;
+    check-cast v0, Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 4
     .line 5
@@ -117,7 +117,7 @@
 
     .line 14
     .line 15
-    sget-boolean v4, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v4, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 16
     .line 17
@@ -136,7 +136,7 @@
     .line 23
     .line 24
     .line 25
-    invoke-virtual {v0, v2}, Lcom/mahboub/herodnsttt/activities/MainActivity;->H0(Lorg/json/JSONArray;)V
+    invoke-virtual {v0, v2}, Lcom/aboualakbar/app/activities/MainActivity;->H0(Lorg/json/JSONArray;)V
 
     .line 26
     .line 27
@@ -145,7 +145,7 @@
 
     .line 29
     .line 30
-    invoke-virtual {v0, p1}, Lcom/mahboub/herodnsttt/activities/MainActivity;->r1(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/aboualakbar/app/activities/MainActivity;->r1(Ljava/lang/String;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -163,7 +163,7 @@
 
     .line 36
     .line 37
-    invoke-virtual {v0, p1}, Lcom/mahboub/herodnsttt/activities/MainActivity;->r1(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/aboualakbar/app/activities/MainActivity;->r1(Ljava/lang/String;)V
 
     .line 38
     .line 39
@@ -218,7 +218,7 @@
     move-object v3, v1
 
     .line 8
-    check-cast v3, Lcom/mahboub/herodnsttt/activities/MainActivity;
+    check-cast v3, Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 9
     .line 10
@@ -250,7 +250,7 @@
     .line 22
     .line 23
     .line 24
-    const-string v0, "HeroDNSTT private profile owner v1"
+    const-string v0, "AbouAlAkbar private profile owner v1"
 
     .line 25
     .line 26
@@ -282,7 +282,7 @@
 
     .line 39
     .line 40
-    invoke-direct/range {v2 .. v7}, LUQ;-><init>(Lcom/mahboub/herodnsttt/activities/MainActivity;ILjava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct/range {v2 .. v7}, LUQ;-><init>(Lcom/aboualakbar/app/activities/MainActivity;ILjava/lang/Object;Ljava/lang/Object;I)V
 
     .line 41
     .line 42

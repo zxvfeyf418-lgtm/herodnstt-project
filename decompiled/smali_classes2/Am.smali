@@ -7,11 +7,11 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/mahboub/herodnsttt/activities/DebugActivity;
+.field public final synthetic a:Lcom/aboualakbar/app/activities/DebugActivity;
 
 
 # direct methods
-.method public constructor <init>(Lcom/mahboub/herodnsttt/activities/DebugActivity;)V
+.method public constructor <init>(Lcom/aboualakbar/app/activities/DebugActivity;)V
     .locals 0
 
     .line 1
@@ -20,7 +20,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, LAm;->a:Lcom/mahboub/herodnsttt/activities/DebugActivity;
+    iput-object p1, p0, LAm;->a:Lcom/aboualakbar/app/activities/DebugActivity;
 
     .line 5
     .line 6
@@ -33,7 +33,7 @@
     .locals 0
 
     .line 1
-    iget-object p1, p0, LAm;->a:Lcom/mahboub/herodnsttt/activities/DebugActivity;
+    iget-object p1, p0, LAm;->a:Lcom/aboualakbar/app/activities/DebugActivity;
 
     .line 2
     .line 3

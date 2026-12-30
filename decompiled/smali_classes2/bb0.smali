@@ -104,7 +104,7 @@
     .line 34
     .line 35
     :cond_0
-    invoke-static {}, Lcom/mahboub/herodnsttt/activities/MainActivity;->x()Z
+    invoke-static {}, Lcom/aboualakbar/app/activities/MainActivity;->x()Z
 
     .line 36
     .line 37

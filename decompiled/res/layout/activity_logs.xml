@@ -4,5 +4,5 @@
     <com.google.android.material.appbar.AppBarLayout android:id="@id/appBarlg" android:layout_width="match_parent" android:layout_height="wrap_content">
         <com.google.android.material.appbar.MaterialToolbar android:id="@id/toolbarlg" android:background="?android:windowBackground" android:layout_width="match_parent" android:layout_height="?actionBarSize" app:navigationIcon="@drawable/ic_back" app:navigationIconTint="?colorPrimary" app:title="@string/logs_title" app:titleTextColor="?colorOnSurface" style="@style/Widget.Material3.Toolbar" />
     </com.google.android.material.appbar.AppBarLayout>
-    <androidx.fragment.app.FragmentContainerView android:name="com.mahboub.herodnsttt.fragment.LogFragment" android:id="@id/logs_container" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+    <androidx.fragment.app.FragmentContainerView android:name="com.aboualakbar.app.fragment.LogFragment" android:id="@id/logs_container" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
 </androidx.coordinatorlayout.widget.CoordinatorLayout>

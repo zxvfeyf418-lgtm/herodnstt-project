@@ -7,7 +7,7 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+.field public final synthetic a:Lcom/aboualakbar/app/activities/MainActivity;
 
 .field public final synthetic b:Z
 
@@ -17,13 +17,13 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/mahboub/herodnsttt/activities/MainActivity;ZZ[LOb;)V
+.method public synthetic constructor <init>(Lcom/aboualakbar/app/activities/MainActivity;ZZ[LOb;)V
     .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, LuQ;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iput-object p1, p0, LuQ;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     iput-boolean p2, p0, LuQ;->b:Z
 
@@ -40,7 +40,7 @@
     .locals 15
 
     .line 1
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 2
     .line 3
@@ -114,7 +114,7 @@
 
     .line 32
     .line 33
-    iget-object v4, p0, LuQ;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v4, p0, LuQ;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 34
     .line 35
@@ -122,7 +122,7 @@
 
     .line 36
     .line 37
-    invoke-virtual {v4, v0, v2}, Lcom/mahboub/herodnsttt/activities/MainActivity;->U(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v4, v0, v2}, Lcom/aboualakbar/app/activities/MainActivity;->U(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 38
     .line 39

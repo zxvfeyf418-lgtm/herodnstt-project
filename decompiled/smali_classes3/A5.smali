@@ -1842,7 +1842,7 @@
 
     move-object v5, v0
 
-    check-cast v5, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;
+    check-cast v5, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;
 
     iget-object v0, v1, LA5;->c:Ljava/lang/Object;
 
@@ -1856,7 +1856,7 @@
 
     check-cast v13, Landroid/content/Intent;
 
-    sget-boolean v0, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->m:Z
+    sget-boolean v0, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->m:Z
 
     const-string v14, "bondPorts"
 
@@ -2005,15 +2005,15 @@
     .line 8
     :goto_5
     :try_start_0
-    iget-boolean v0, v5, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->f:Z
+    iget-boolean v0, v5, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->f:Z
 
     if-nez v0, :cond_1b
 
     move-object v10, v4
 
-    iget-wide v3, v5, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->k:J
+    iget-wide v3, v5, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->k:J
 
-    invoke-static {v3, v4}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->d(J)Z
+    invoke-static {v3, v4}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->d(J)Z
 
     move-result v0
     :try_end_0
@@ -2141,7 +2141,7 @@
     invoke-direct {v12, v1, v5, v13}, LQW;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     .line 12
-    iget-boolean v1, v5, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->d:Z
+    iget-boolean v1, v5, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->d:Z
     :try_end_3
     .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_e
     .catch Ljava/lang/LinkageError; {:try_start_3 .. :try_end_3} :catch_0
@@ -2152,7 +2152,7 @@
     move-object v1, v4
 
     :try_start_4
-    iget-object v4, v5, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->c:LyZ;
+    iget-object v4, v5, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->c:LyZ;
 
     move-object/from16 v21, v0
 
@@ -2423,7 +2423,7 @@
     move-object v2, v4
 
     .line 13
-    iget-object v4, v5, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->b:LsZ;
+    iget-object v4, v5, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->b:LsZ;
 
     const-string v0, "ocServer"
 
@@ -2720,16 +2720,16 @@
 
     move-result-wide v6
 
-    iget-wide v8, v5, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->k:J
+    iget-wide v8, v5, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->k:J
 
     .line 15
-    invoke-static {v8, v9}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->d(J)Z
+    invoke-static {v8, v9}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->d(J)Z
 
     move-result v4
 
     if-eqz v4, :cond_9
 
-    sget-wide v10, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->w:J
+    sget-wide v10, Lcom/aboualakbar/app/dnstt/SocksHttpService;->w:J
 
     goto :goto_16
 
@@ -2743,13 +2743,13 @@
     if-eqz v4, :cond_1a
 
     .line 17
-    iget-boolean v4, v5, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->f:Z
+    iget-boolean v4, v5, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->f:Z
 
     if-nez v4, :cond_b
 
-    iget-wide v12, v5, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->k:J
+    iget-wide v12, v5, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->k:J
 
-    invoke-static {v12, v13}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->d(J)Z
+    invoke-static {v12, v13}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->d(J)Z
 
     move-result v4
 
@@ -2773,11 +2773,11 @@
 
     .line 18
     :goto_18
-    iget-boolean v12, v5, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->d:Z
+    iget-boolean v12, v5, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->d:Z
 
     if-eqz v12, :cond_c
 
-    iget-object v12, v5, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->c:LyZ;
+    iget-object v12, v5, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->c:LyZ;
 
     .line 19
     iget-boolean v12, v12, LyZ;->i:Z
@@ -2786,7 +2786,7 @@
 
     .line 20
     :cond_c
-    iget-object v12, v5, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->b:LsZ;
+    iget-object v12, v5, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->b:LsZ;
 
     .line 21
     iget-boolean v12, v12, LsZ;->f:Z
@@ -2804,11 +2804,11 @@
     if-ltz v28, :cond_19
 
     .line 23
-    iget-boolean v8, v5, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->d:Z
+    iget-boolean v8, v5, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->d:Z
 
     if-eqz v8, :cond_d
 
-    iget-object v8, v5, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->c:LyZ;
+    iget-object v8, v5, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->c:LyZ;
 
     .line 24
     iget-boolean v8, v8, LyZ;->i:Z
@@ -2817,7 +2817,7 @@
 
     .line 25
     :cond_d
-    iget-object v8, v5, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->b:LsZ;
+    iget-object v8, v5, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->b:LsZ;
 
     .line 26
     iget-boolean v8, v8, LsZ;->f:Z
@@ -2868,7 +2868,7 @@
 
     .line 27
     :goto_1c
-    iget-boolean v8, v5, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->d:Z
+    iget-boolean v8, v5, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->d:Z
 
     if-eqz v8, :cond_10
 
@@ -2908,7 +2908,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {v5}, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->b()Ljava/lang/String;
+    invoke-virtual {v5}, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->b()Ljava/lang/String;
 
     move-result-object v8
 
@@ -2925,13 +2925,13 @@
     invoke-static {v0}, LyP;->c(Ljava/lang/String;)V
 
     .line 28
-    iget-object v0, v5, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->e:Landroid/os/Handler;
+    iget-object v0, v5, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->e:Landroid/os/Handler;
 
     new-instance v8, LuZ;
 
     const/4 v10, 0x0
 
-    invoke-direct {v8, v5, v10}, LuZ;-><init>(Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;I)V
+    invoke-direct {v8, v5, v10}, LuZ;-><init>(Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;I)V
 
     invoke-virtual {v0, v8}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -2953,13 +2953,13 @@
 
     .line 29
     :goto_1f
-    iget-boolean v0, v5, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->f:Z
+    iget-boolean v0, v5, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->f:Z
 
     if-nez v0, :cond_15
 
-    iget-wide v10, v5, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->k:J
+    iget-wide v10, v5, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->k:J
 
-    invoke-static {v10, v11}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->d(J)Z
+    invoke-static {v10, v11}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->d(J)Z
 
     move-result v0
 
@@ -2982,16 +2982,16 @@
 
     move-object/from16 v28, v1
 
-    iget-wide v0, v5, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->k:J
+    iget-wide v0, v5, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->k:J
 
     .line 31
-    invoke-static {v0, v1}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->d(J)Z
+    invoke-static {v0, v1}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->d(J)Z
 
     move-result v0
 
     if-eqz v0, :cond_12
 
-    sget-wide v0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->w:J
+    sget-wide v0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->w:J
 
     goto :goto_20
 
@@ -3006,16 +3006,16 @@
     move-wide/from16 v31, v0
 
     .line 32
-    iget-wide v0, v5, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->k:J
+    iget-wide v0, v5, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->k:J
 
     .line 33
-    invoke-static {v0, v1}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->d(J)Z
+    invoke-static {v0, v1}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->d(J)Z
 
     move-result v0
 
     if-eqz v0, :cond_13
 
-    sget-boolean v0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->x:Z
+    sget-boolean v0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->x:Z
 
     if-eqz v0, :cond_13
 
@@ -3069,13 +3069,13 @@
     .line 36
     :cond_16
     :goto_21
-    iget-boolean v0, v5, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->f:Z
+    iget-boolean v0, v5, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->f:Z
 
     if-nez v0, :cond_18
 
-    iget-wide v0, v5, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->k:J
+    iget-wide v0, v5, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->k:J
 
-    invoke-static {v0, v1}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->d(J)Z
+    invoke-static {v0, v1}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->d(J)Z
 
     move-result v0
 
@@ -3099,7 +3099,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {v5}, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->b()Ljava/lang/String;
+    invoke-virtual {v5}, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->b()Ljava/lang/String;
 
     move-result-object v1
 
@@ -3148,13 +3148,13 @@
     .line 38
     :cond_18
     :goto_22
-    iget-object v0, v5, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->e:Landroid/os/Handler;
+    iget-object v0, v5, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->e:Landroid/os/Handler;
 
     new-instance v1, LuZ;
 
     const/4 v2, 0x1
 
-    invoke-direct {v1, v5, v2}, LuZ;-><init>(Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;I)V
+    invoke-direct {v1, v5, v2}, LuZ;-><init>(Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;I)V
 
     :goto_23
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
@@ -3182,20 +3182,20 @@
     .line 41
     :cond_1b
     :goto_24
-    iget-object v0, v5, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->e:Landroid/os/Handler;
+    iget-object v0, v5, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->e:Landroid/os/Handler;
 
     new-instance v1, LuZ;
 
     const/4 v2, 0x1
 
-    invoke-direct {v1, v5, v2}, LuZ;-><init>(Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;I)V
+    invoke-direct {v1, v5, v2}, LuZ;-><init>(Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;I)V
 
     goto :goto_23
 
     .line 42
     :goto_25
     :try_start_f
-    iget-boolean v1, v5, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->f:Z
+    iget-boolean v1, v5, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->f:Z
 
     if-nez v1, :cond_1d
 
@@ -3203,7 +3203,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {v5}, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->b()Ljava/lang/String;
+    invoke-virtual {v5}, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->b()Ljava/lang/String;
 
     move-result-object v2
 
@@ -3263,13 +3263,13 @@
 
     .line 43
     :cond_1d
-    iget-object v0, v5, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->e:Landroid/os/Handler;
+    iget-object v0, v5, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->e:Landroid/os/Handler;
 
     new-instance v1, LuZ;
 
     const/4 v2, 0x1
 
-    invoke-direct {v1, v5, v2}, LuZ;-><init>(Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;I)V
+    invoke-direct {v1, v5, v2}, LuZ;-><init>(Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;I)V
 
     goto :goto_23
 
@@ -3277,11 +3277,11 @@
     return-void
 
     :goto_28
-    iget-object v1, v5, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->e:Landroid/os/Handler;
+    iget-object v1, v5, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->e:Landroid/os/Handler;
 
     new-instance v3, LuZ;
 
-    invoke-direct {v3, v5, v2}, LuZ;-><init>(Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;I)V
+    invoke-direct {v3, v5, v2}, LuZ;-><init>(Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;I)V
 
     invoke-virtual {v1, v3}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 

@@ -121,7 +121,7 @@
     move-result-object v0
 
     .line 44
-    const-string v2, "herodnstt-recipient://"
+    const-string v2, "aboualakbar-recipient://"
 
     .line 45
     .line 46

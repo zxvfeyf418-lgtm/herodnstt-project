@@ -9,7 +9,7 @@
 # instance fields
 .field public final synthetic a:Landroid/widget/EditText;
 
-.field public final synthetic b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+.field public final synthetic b:Lcom/aboualakbar/app/activities/MainActivity;
 
 .field public final synthetic c:LlQ;
 
@@ -17,7 +17,7 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroid/widget/EditText;Lcom/mahboub/herodnsttt/activities/MainActivity;LlQ;Lorg/json/JSONObject;)V
+.method public synthetic constructor <init>(Landroid/widget/EditText;Lcom/aboualakbar/app/activities/MainActivity;LlQ;Lorg/json/JSONObject;)V
     .locals 0
 
     .line 1
@@ -25,7 +25,7 @@
 
     iput-object p1, p0, LM20;->a:Landroid/widget/EditText;
 
-    iput-object p2, p0, LM20;->b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iput-object p2, p0, LM20;->b:Lcom/aboualakbar/app/activities/MainActivity;
 
     iput-object p3, p0, LM20;->c:LlQ;
 
@@ -81,7 +81,7 @@
 
     .line 21
     .line 22
-    iget-object v1, p0, LM20;->b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v1, p0, LM20;->b:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 23
     .line 24

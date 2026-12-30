@@ -159,7 +159,7 @@
     const/4 v0, 0x1
 
     .line 19
-    sput-boolean v0, Lcom/mahboub/herodnsttt/Applications;->b:Z
+    sput-boolean v0, Lcom/aboualakbar/app/Applications;->b:Z
 
     .line 20
     .line 21

@@ -1566,15 +1566,15 @@
     .line 27
     .line 28
     :cond_0
-    iget-object p1, v0, LoR;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object p1, v0, LoR;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 29
     .line 30
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 31
     .line 32
-    invoke-virtual {p1}, Lcom/mahboub/herodnsttt/activities/MainActivity;->N()V
+    invoke-virtual {p1}, Lcom/aboualakbar/app/activities/MainActivity;->N()V
 
     .line 33
     .line 34
@@ -1605,11 +1605,11 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/mahboub/herodnsttt/activities/LogsActivity;
+    check-cast v0, Lcom/aboualakbar/app/activities/LogsActivity;
 
     .line 4
     .line 5
-    sget v1, Lcom/mahboub/herodnsttt/activities/LogsActivity;->g:I
+    sget v1, Lcom/aboualakbar/app/activities/LogsActivity;->g:I
 
     .line 6
     .line 7

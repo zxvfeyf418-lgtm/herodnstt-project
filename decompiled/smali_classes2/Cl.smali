@@ -3277,7 +3277,7 @@
     return-object p0
 .end method
 
-.method public static M(Lcom/mahboub/herodnsttt/activities/MainActivity;Ljava/lang/String;ILjava/lang/Runnable;)Landroid/widget/TextView;
+.method public static M(Lcom/aboualakbar/app/activities/MainActivity;Ljava/lang/String;ILjava/lang/Runnable;)Landroid/widget/TextView;
     .locals 3
 
     .line 1
@@ -7879,7 +7879,7 @@
     return-object p0
 .end method
 
-.method public static b0(Lcom/mahboub/herodnsttt/activities/MainActivity;Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;Ljava/util/ArrayList;ZZLlQ;Ljava/lang/Runnable;Ljava/lang/String;Ljava/lang/Runnable;)V
+.method public static b0(Lcom/aboualakbar/app/activities/MainActivity;Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;Ljava/util/ArrayList;ZZLlQ;Ljava/lang/Runnable;Ljava/lang/String;Ljava/lang/Runnable;)V
     .locals 20
 
     move-object/from16 v0, p0
@@ -8445,7 +8445,7 @@
     if-nez v3, :cond_15
 
     .line 24
-    invoke-static/range {p0 .. p1}, LCl;->u(Lcom/mahboub/herodnsttt/activities/MainActivity;Landroid/widget/LinearLayout;)V
+    invoke-static/range {p0 .. p1}, LCl;->u(Lcom/aboualakbar/app/activities/MainActivity;Landroid/widget/LinearLayout;)V
 
     .line 25
     :cond_15
@@ -8519,7 +8519,7 @@
     goto :goto_10
 
     :goto_11
-    invoke-static/range {v0 .. v5}, LCl;->i0(Lcom/mahboub/herodnsttt/activities/MainActivity;ILjava/lang/String;Ljava/lang/String;ZZ)Landroid/widget/LinearLayout;
+    invoke-static/range {v0 .. v5}, LCl;->i0(Lcom/aboualakbar/app/activities/MainActivity;ILjava/lang/String;Ljava/lang/String;ZZ)Landroid/widget/LinearLayout;
 
     move-result-object v1
 
@@ -8567,7 +8567,7 @@
     const-string v1, "More settings"
 
     :goto_12
-    invoke-static {v0, v1, v3, v7}, LCl;->M(Lcom/mahboub/herodnsttt/activities/MainActivity;Ljava/lang/String;ILjava/lang/Runnable;)Landroid/widget/TextView;
+    invoke-static {v0, v1, v3, v7}, LCl;->M(Lcom/aboualakbar/app/activities/MainActivity;Ljava/lang/String;ILjava/lang/Runnable;)Landroid/widget/TextView;
 
     move-result-object v1
 
@@ -8594,7 +8594,7 @@
     move-object/from16 v1, p9
 
     .line 29
-    invoke-static {v0, v1, v3, v8}, LCl;->M(Lcom/mahboub/herodnsttt/activities/MainActivity;Ljava/lang/String;ILjava/lang/Runnable;)Landroid/widget/TextView;
+    invoke-static {v0, v1, v3, v8}, LCl;->M(Lcom/aboualakbar/app/activities/MainActivity;Ljava/lang/String;ILjava/lang/Runnable;)Landroid/widget/TextView;
 
     move-result-object v1
 
@@ -8818,7 +8818,7 @@
     throw p0
 .end method
 
-.method public static c0(Lcom/mahboub/herodnsttt/activities/MainActivity;Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;LmQ;)V
+.method public static c0(Lcom/aboualakbar/app/activities/MainActivity;Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;LmQ;)V
     .locals 9
 
     .line 1
@@ -8984,7 +8984,7 @@
 
     .line 84
     :cond_0
-    invoke-static {p0, p1}, LCl;->u(Lcom/mahboub/herodnsttt/activities/MainActivity;Landroid/widget/LinearLayout;)V
+    invoke-static {p0, p1}, LCl;->u(Lcom/aboualakbar/app/activities/MainActivity;Landroid/widget/LinearLayout;)V
 
     .line 85
     .line 86
@@ -9009,7 +9009,7 @@
     move-object v6, p5
 
     .line 95
-    invoke-static/range {v3 .. v8}, LCl;->i0(Lcom/mahboub/herodnsttt/activities/MainActivity;ILjava/lang/String;Ljava/lang/String;ZZ)Landroid/widget/LinearLayout;
+    invoke-static/range {v3 .. v8}, LCl;->i0(Lcom/aboualakbar/app/activities/MainActivity;ILjava/lang/String;Ljava/lang/String;ZZ)Landroid/widget/LinearLayout;
 
     .line 96
     .line 97
@@ -10569,7 +10569,7 @@
     return v0
 .end method
 
-.method public static i0(Lcom/mahboub/herodnsttt/activities/MainActivity;ILjava/lang/String;Ljava/lang/String;ZZ)Landroid/widget/LinearLayout;
+.method public static i0(Lcom/aboualakbar/app/activities/MainActivity;ILjava/lang/String;Ljava/lang/String;ZZ)Landroid/widget/LinearLayout;
     .locals 16
 
     .line 1
@@ -13431,7 +13431,7 @@
 
     .line 993
     .line 994
-    const-string v1, "MahboubDNS supports UDP, TCP, Direct UDP or Direct TCP"
+    const-string v1, "AbuAlAkbarDNS supports UDP, TCP, Direct UDP or Direct TCP"
 
     .line 995
     .line 996
@@ -16682,7 +16682,7 @@
     return p0
 .end method
 
-.method public static u(Lcom/mahboub/herodnsttt/activities/MainActivity;Landroid/widget/LinearLayout;)V
+.method public static u(Lcom/aboualakbar/app/activities/MainActivity;Landroid/widget/LinearLayout;)V
     .locals 4
 
     .line 1

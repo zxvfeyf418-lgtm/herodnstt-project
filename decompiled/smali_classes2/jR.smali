@@ -11,11 +11,11 @@
 
 .field public final synthetic b:Landroid/widget/LinearLayout;
 
-.field public final synthetic c:Lcom/mahboub/herodnsttt/activities/MainActivity;
+.field public final synthetic c:Lcom/aboualakbar/app/activities/MainActivity;
 
 
 # direct methods
-.method public constructor <init>(Lcom/mahboub/herodnsttt/activities/MainActivity;[Ljava/lang/String;Landroid/widget/LinearLayout;)V
+.method public constructor <init>(Lcom/aboualakbar/app/activities/MainActivity;[Ljava/lang/String;Landroid/widget/LinearLayout;)V
     .locals 0
 
     .line 1
@@ -24,7 +24,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, LjR;->c:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iput-object p1, p0, LjR;->c:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 5
     .line 6
@@ -45,7 +45,7 @@
     .locals 1
 
     .line 1
-    invoke-static {}, Lcom/mahboub/herodnsttt/activities/MainActivity;->x()Z
+    invoke-static {}, Lcom/aboualakbar/app/activities/MainActivity;->x()Z
 
     .line 2
     .line 3
@@ -69,7 +69,7 @@
 
     .line 12
     .line 13
-    iget-object p5, p0, LjR;->c:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object p5, p0, LjR;->c:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 14
     .line 15
@@ -77,7 +77,7 @@
 
     .line 16
     .line 17
-    invoke-virtual {p5, v0, p4}, Lcom/mahboub/herodnsttt/activities/MainActivity;->U(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {p5, v0, p4}, Lcom/aboualakbar/app/activities/MainActivity;->U(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 18
     .line 19
@@ -101,7 +101,7 @@
 
     .line 28
     .line 29
-    invoke-virtual {p5, v0, p1}, Lcom/mahboub/herodnsttt/activities/MainActivity;->R(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p5, v0, p1}, Lcom/aboualakbar/app/activities/MainActivity;->R(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 30
     .line 31

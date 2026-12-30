@@ -496,7 +496,7 @@
 
     .line 66
     :sswitch_1
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 67
     .line 68

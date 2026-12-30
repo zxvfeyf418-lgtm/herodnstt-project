@@ -43,7 +43,7 @@
         <item name="android:windowEnterAnimation">@anim/abc_tooltip_enter</item>
         <item name="android:windowExitAnimation">@anim/abc_tooltip_exit</item>
     </style>
-    <style name="Base.AppTheme" parent="@style/Theme.HeroDNSTT" />
+    <style name="Base.AppTheme" parent="@style/Theme.AbouAlAkbar" />
     <style name="Base.CardView" parent="@android:style/Widget">
         <item name="cardCornerRadius">@dimen/cardview_default_radius</item>
         <item name="cardElevation">@dimen/cardview_default_elevation</item>
@@ -3373,7 +3373,7 @@
         <item name="android:windowMinWidthMajor">100.0%</item>
         <item name="android:windowMinWidthMinor">100.0%</item>
     </style>
-    <style name="NoTheme" parent="@style/Theme.HeroDNSTT" />
+    <style name="NoTheme" parent="@style/Theme.AbouAlAkbar" />
     <style name="Platform.AppCompat" parent="@style/Platform.V21.AppCompat" />
     <style name="Platform.AppCompat.Light" parent="@style/Platform.V21.AppCompat.Light" />
     <style name="Platform.MaterialComponents" parent="@style/Theme.AppCompat" />
@@ -4133,7 +4133,7 @@
         <item name="android:windowAnimationStyle">@style/Animation.Design.BottomSheetDialog</item>
         <item name="bottomSheetStyle">@style/Widget.Design.BottomSheet.Modal</item>
     </style>
-    <style name="Theme.HeroDNSTT" parent="@style/Theme.Material3.Dark.NoActionBar">
+    <style name="Theme.AbouAlAkbar" parent="@style/Theme.Material3.Dark.NoActionBar">
         <item name="android:colorBackground">#0A0A0F</item>
         <item name="android:windowBackground">#0A0A0F</item>
         <item name="android:fontFamily">sans-serif</item>
@@ -4176,7 +4176,7 @@
         <item name="switchStyle">@style/Widget.Hero.Switch</item>
         <item name="textInputStyle">@style/Widget.Hero.TextInput</item>
     </style>
-    <style name="Theme.HeroDNSTT.Light" parent="@style/Theme.Material3.Light.NoActionBar">
+    <style name="Theme.AbouAlAkbar.Light" parent="@style/Theme.Material3.Light.NoActionBar">
         <item name="android:colorBackground">#F4F7FB</item>
         <item name="android:windowBackground">#F4F7FB</item>
         <item name="android:fontFamily">sans-serif</item>

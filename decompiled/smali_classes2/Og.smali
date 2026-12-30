@@ -371,7 +371,7 @@
 
     .line 159
     .line 160
-    sget-boolean p1, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean p1, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 161
     .line 162
@@ -452,7 +452,7 @@
 
     .line 200
     .line 201
-    sget-boolean p1, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean p1, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 202
     .line 203
@@ -565,11 +565,11 @@
 
     .line 260
     :pswitch_e
-    check-cast v3, Lcom/mahboub/herodnsttt/activities/LogsActivity;
+    check-cast v3, Lcom/aboualakbar/app/activities/LogsActivity;
 
     .line 261
     .line 262
-    sget p1, Lcom/mahboub/herodnsttt/activities/LogsActivity;->g:I
+    sget p1, Lcom/aboualakbar/app/activities/LogsActivity;->g:I
 
     .line 263
     .line 264

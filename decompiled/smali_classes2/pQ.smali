@@ -9,7 +9,7 @@
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+.field public final synthetic b:Lcom/aboualakbar/app/activities/MainActivity;
 
 .field public final synthetic c:Ljava/lang/String;
 
@@ -17,13 +17,13 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/mahboub/herodnsttt/activities/MainActivity;Ljava/lang/String;Lorg/json/JSONObject;I)V
+.method public synthetic constructor <init>(Lcom/aboualakbar/app/activities/MainActivity;Ljava/lang/String;Lorg/json/JSONObject;I)V
     .locals 0
 
     .line 1
     iput p4, p0, LpQ;->a:I
 
-    iput-object p1, p0, LpQ;->b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iput-object p1, p0, LpQ;->b:Lcom/aboualakbar/app/activities/MainActivity;
 
     iput-object p2, p0, LpQ;->c:Ljava/lang/String;
 
@@ -49,7 +49,7 @@
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, LpQ;->b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v0, p0, LpQ;->b:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 7
     .line 8
@@ -57,7 +57,7 @@
 
     .line 9
     .line 10
-    iput-object v1, v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->T:Ljava/lang/String;
+    iput-object v1, v0, Lcom/aboualakbar/app/activities/MainActivity;->T:Ljava/lang/String;
 
     .line 11
     .line 12
@@ -65,7 +65,7 @@
 
     .line 13
     .line 14
-    invoke-virtual {v0, v1}, Lcom/mahboub/herodnsttt/activities/MainActivity;->F(Lorg/json/JSONObject;)V
+    invoke-virtual {v0, v1}, Lcom/aboualakbar/app/activities/MainActivity;->F(Lorg/json/JSONObject;)V
 
     .line 15
     .line 16
@@ -74,7 +74,7 @@
 
     .line 18
     :pswitch_0
-    iget-object v0, p0, LpQ;->b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v0, p0, LpQ;->b:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 19
     .line 20
@@ -82,7 +82,7 @@
 
     .line 21
     .line 22
-    iput-object v1, v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->T:Ljava/lang/String;
+    iput-object v1, v0, Lcom/aboualakbar/app/activities/MainActivity;->T:Ljava/lang/String;
 
     .line 23
     .line 24
@@ -90,7 +90,7 @@
 
     .line 25
     .line 26
-    invoke-virtual {v0, v1}, Lcom/mahboub/herodnsttt/activities/MainActivity;->s(Lorg/json/JSONObject;)V
+    invoke-virtual {v0, v1}, Lcom/aboualakbar/app/activities/MainActivity;->s(Lorg/json/JSONObject;)V
 
     .line 27
     .line 28

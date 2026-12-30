@@ -169,11 +169,11 @@
 
     .line 50
     .line 51
-    iget-object v1, v0, LgR;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v1, v0, LgR;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 52
     .line 53
-    iget-object v0, v0, LgR;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v0, v0, LgR;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 54
     .line 55
@@ -209,14 +209,14 @@
 
     .line 69
     .line 70
-    iput v1, v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->o:I
+    iput v1, v0, Lcom/aboualakbar/app/activities/MainActivity;->o:I
 
     .line 71
     .line 72
     const/4 v2, 0x0
 
     .line 73
-    invoke-virtual {v0, v1, v2}, Lcom/mahboub/herodnsttt/activities/MainActivity;->P0(IZ)V
+    invoke-virtual {v0, v1, v2}, Lcom/aboualakbar/app/activities/MainActivity;->P0(IZ)V
 
     .line 74
     .line 75

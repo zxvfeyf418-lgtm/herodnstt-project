@@ -27,7 +27,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;LKd0;)V
+.method public constructor <init>(Lcom/aboualakbar/app/dnstt/SocksHttpService;LKd0;)V
     .locals 2
 
     .line 1

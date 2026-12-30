@@ -1,4 +1,4 @@
-.class public Lcom/mahboub/herodnsttt/fragment/LogFragment;
+.class public Lcom/aboualakbar/app/fragment/LogFragment;
 .super Landroidx/fragment/app/l;
 .source "SourceFile"
 
@@ -53,7 +53,7 @@
     .line 5
     .line 6
     .line 7
-    sput-object v0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->m:Ljava/lang/ref/WeakReference;
+    sput-object v0, Lcom/aboualakbar/app/fragment/LogFragment;->m:Ljava/lang/ref/WeakReference;
 
     .line 8
     .line 9
@@ -86,7 +86,7 @@
     .line 11
     .line 12
     .line 13
-    iput-object v0, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->a:Landroid/os/Handler;
+    iput-object v0, p0, Lcom/aboualakbar/app/fragment/LogFragment;->a:Landroid/os/Handler;
 
     .line 14
     .line 15
@@ -99,7 +99,7 @@
     .line 18
     .line 19
     .line 20
-    iput-object v0, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->b:Ljava/util/concurrent/atomic/AtomicBoolean;
+    iput-object v0, p0, Lcom/aboualakbar/app/fragment/LogFragment;->b:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     .line 21
     .line 22
@@ -110,7 +110,7 @@
 
     .line 24
     .line 25
-    iput-object v1, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->c:[LqP;
+    iput-object v1, p0, Lcom/aboualakbar/app/fragment/LogFragment;->c:[LqP;
 
     .line 26
     .line 27
@@ -123,18 +123,18 @@
     .line 30
     .line 31
     .line 32
-    iput-object v1, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->d:Ljava/util/ArrayList;
+    iput-object v1, p0, Lcom/aboualakbar/app/fragment/LogFragment;->d:Ljava/util/ArrayList;
 
     .line 33
     .line 34
-    iput-boolean v0, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->j:Z
+    iput-boolean v0, p0, Lcom/aboualakbar/app/fragment/LogFragment;->j:Z
 
     .line 35
     .line 36
     const/4 v0, 0x1
 
     .line 37
-    iput-boolean v0, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->k:Z
+    iput-boolean v0, p0, Lcom/aboualakbar/app/fragment/LogFragment;->k:Z
 
     .line 38
     .line 39
@@ -150,7 +150,7 @@
     .line 43
     .line 44
     .line 45
-    iput-object v0, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->l:LVF;
+    iput-object v0, p0, Lcom/aboualakbar/app/fragment/LogFragment;->l:LVF;
 
     .line 46
     .line 47
@@ -187,7 +187,7 @@
     monitor-exit v0
 
     .line 12
-    sget-object v0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->m:Ljava/lang/ref/WeakReference;
+    sget-object v0, Lcom/aboualakbar/app/fragment/LogFragment;->m:Ljava/lang/ref/WeakReference;
 
     .line 13
     .line 14
@@ -199,7 +199,7 @@
     move-result-object v0
 
     .line 18
-    check-cast v0, Lcom/mahboub/herodnsttt/fragment/LogFragment;
+    check-cast v0, Lcom/aboualakbar/app/fragment/LogFragment;
 
     .line 19
     .line 20
@@ -239,11 +239,11 @@
     move-result-object v1
 
     .line 38
-    iput-object v1, v0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->c:[LqP;
+    iput-object v1, v0, Lcom/aboualakbar/app/fragment/LogFragment;->c:[LqP;
 
     .line 39
     .line 40
-    invoke-virtual {v0}, Lcom/mahboub/herodnsttt/fragment/LogFragment;->i()V
+    invoke-virtual {v0}, Lcom/aboualakbar/app/fragment/LogFragment;->i()V
 
     .line 41
     .line 42
@@ -337,7 +337,7 @@
 
     .line 4
     .line 5
-    const-string v2, "\u062a\u0634\u062e\u064a\u0635 Hero DNSTT\n\u0627\u0644\u0645\u0646\u0637\u0642\u0629 \u0627\u0644\u0632\u0645\u0646\u064a\u0629: "
+    const-string v2, "\u062a\u0634\u062e\u064a\u0635 أبـو الأكـبر\n\u0627\u0644\u0645\u0646\u0637\u0642\u0629 \u0627\u0644\u0632\u0645\u0646\u064a\u0629: "
 
     .line 6
     .line 7
@@ -435,7 +435,7 @@
     .line 55
     .line 56
     .line 57
-    iget-object v1, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->d:Ljava/util/ArrayList;
+    iget-object v1, p0, Lcom/aboualakbar/app/fragment/LogFragment;->d:Ljava/util/ArrayList;
 
     .line 58
     .line 59
@@ -551,7 +551,7 @@
 
     .line 2
     .line 3
-    iget-object v1, v0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->e:LoP;
+    iget-object v1, v0, Lcom/aboualakbar/app/fragment/LogFragment;->e:LoP;
 
     .line 4
     .line 5
@@ -563,7 +563,7 @@
 
     .line 8
     :cond_0
-    iget-object v1, v0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->h:Landroid/widget/ListView;
+    iget-object v1, v0, Lcom/aboualakbar/app/fragment/LogFragment;->h:Landroid/widget/ListView;
 
     .line 9
     .line 10
@@ -575,7 +575,7 @@
     move-result v1
 
     .line 14
-    iget-object v2, v0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->h:Landroid/widget/ListView;
+    iget-object v2, v0, Lcom/aboualakbar/app/fragment/LogFragment;->h:Landroid/widget/ListView;
 
     .line 15
     .line 16
@@ -610,7 +610,7 @@
 
     .line 29
     :goto_0
-    iget-object v4, v0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->d:Ljava/util/ArrayList;
+    iget-object v4, v0, Lcom/aboualakbar/app/fragment/LogFragment;->d:Ljava/util/ArrayList;
 
     .line 30
     .line 31
@@ -619,7 +619,7 @@
     .line 32
     .line 33
     .line 34
-    iget-object v5, v0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->f:Landroid/widget/EditText;
+    iget-object v5, v0, Lcom/aboualakbar/app/fragment/LogFragment;->f:Landroid/widget/EditText;
 
     .line 35
     .line 36
@@ -651,7 +651,7 @@
     move-result-object v5
 
     .line 50
-    iget-object v6, v0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->i:Landroid/widget/Spinner;
+    iget-object v6, v0, Lcom/aboualakbar/app/fragment/LogFragment;->i:Landroid/widget/Spinner;
 
     .line 51
     .line 52
@@ -680,7 +680,7 @@
     .line 63
     .line 64
     .line 65
-    iget-object v8, v0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->c:[LqP;
+    iget-object v8, v0, Lcom/aboualakbar/app/fragment/LogFragment;->c:[LqP;
 
     .line 66
     .line 67
@@ -1027,7 +1027,7 @@
     .line 221
     .line 222
     :cond_b
-    iget-object v3, v0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->e:LoP;
+    iget-object v3, v0, Lcom/aboualakbar/app/fragment/LogFragment;->e:LoP;
 
     .line 223
     .line 224
@@ -1036,7 +1036,7 @@
     .line 225
     .line 226
     .line 227
-    iget-object v3, v0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->g:Landroid/widget/TextView;
+    iget-object v3, v0, Lcom/aboualakbar/app/fragment/LogFragment;->g:Landroid/widget/TextView;
 
     .line 228
     .line 229
@@ -1049,7 +1049,7 @@
     .line 232
     .line 233
     .line 234
-    iget-boolean v6, v0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->j:Z
+    iget-boolean v6, v0, Lcom/aboualakbar/app/fragment/LogFragment;->j:Z
 
     .line 235
     .line 236
@@ -1097,7 +1097,7 @@
     .line 256
     .line 257
     .line 258
-    iget-object v6, v0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->c:[LqP;
+    iget-object v6, v0, Lcom/aboualakbar/app/fragment/LogFragment;->c:[LqP;
 
     .line 259
     .line 260
@@ -1161,7 +1161,7 @@
     .line 288
     .line 289
     .line 290
-    iget-boolean v3, v0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->k:Z
+    iget-boolean v3, v0, Lcom/aboualakbar/app/fragment/LogFragment;->k:Z
 
     .line 291
     .line 292
@@ -1169,7 +1169,7 @@
 
     .line 293
     .line 294
-    iget-boolean v3, v0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->j:Z
+    iget-boolean v3, v0, Lcom/aboualakbar/app/fragment/LogFragment;->j:Z
 
     .line 295
     .line 296
@@ -1189,7 +1189,7 @@
 
     .line 303
     .line 304
-    iget-object v1, v0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->h:Landroid/widget/ListView;
+    iget-object v1, v0, Lcom/aboualakbar/app/fragment/LogFragment;->h:Landroid/widget/ListView;
 
     .line 305
     .line 306
@@ -1222,7 +1222,7 @@
 
     .line 319
     .line 320
-    iget-object v3, v0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->h:Landroid/widget/ListView;
+    iget-object v3, v0, Lcom/aboualakbar/app/fragment/LogFragment;->h:Landroid/widget/ListView;
 
     .line 321
     .line 322
@@ -1423,7 +1423,7 @@
     .line 76
     .line 77
     .line 78
-    iput-object p3, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->f:Landroid/widget/EditText;
+    iput-object p3, p0, Lcom/aboualakbar/app/fragment/LogFragment;->f:Landroid/widget/EditText;
 
     .line 79
     .line 80
@@ -1432,7 +1432,7 @@
     .line 81
     .line 82
     .line 83
-    iget-object p3, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->f:Landroid/widget/EditText;
+    iget-object p3, p0, Lcom/aboualakbar/app/fragment/LogFragment;->f:Landroid/widget/EditText;
 
     .line 84
     .line 85
@@ -1445,7 +1445,7 @@
     .line 88
     .line 89
     .line 90
-    iget-object p3, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->f:Landroid/widget/EditText;
+    iget-object p3, p0, Lcom/aboualakbar/app/fragment/LogFragment;->f:Landroid/widget/EditText;
 
     .line 91
     .line 92
@@ -1454,7 +1454,7 @@
     .line 93
     .line 94
     .line 95
-    iget-object p3, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->f:Landroid/widget/EditText;
+    iget-object p3, p0, Lcom/aboualakbar/app/fragment/LogFragment;->f:Landroid/widget/EditText;
 
     .line 96
     .line 97
@@ -1463,7 +1463,7 @@
     .line 98
     .line 99
     .line 100
-    iget-object p3, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->f:Landroid/widget/EditText;
+    iget-object p3, p0, Lcom/aboualakbar/app/fragment/LogFragment;->f:Landroid/widget/EditText;
 
     .line 101
     .line 102
@@ -1496,7 +1496,7 @@
     .line 115
     .line 116
     .line 117
-    iput-object p3, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->i:Landroid/widget/Spinner;
+    iput-object p3, p0, Lcom/aboualakbar/app/fragment/LogFragment;->i:Landroid/widget/Spinner;
 
     .line 118
     .line 119
@@ -1533,7 +1533,7 @@
     .line 134
     .line 135
     .line 136
-    iget-object v1, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->i:Landroid/widget/Spinner;
+    iget-object v1, p0, Lcom/aboualakbar/app/fragment/LogFragment;->i:Landroid/widget/Spinner;
 
     .line 137
     .line 138
@@ -1542,7 +1542,7 @@
     .line 139
     .line 140
     .line 141
-    iget-object p3, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->i:Landroid/widget/Spinner;
+    iget-object p3, p0, Lcom/aboualakbar/app/fragment/LogFragment;->i:Landroid/widget/Spinner;
 
     .line 142
     .line 143
@@ -1569,7 +1569,7 @@
 
     .line 155
     .line 156
-    invoke-virtual {p0, p3, v1}, Lcom/mahboub/herodnsttt/fragment/LogFragment;->f(Landroid/widget/LinearLayout;Ljava/lang/String;)Landroid/widget/Button;
+    invoke-virtual {p0, p3, v1}, Lcom/aboualakbar/app/fragment/LogFragment;->f(Landroid/widget/LinearLayout;Ljava/lang/String;)Landroid/widget/Button;
 
     .line 157
     .line 158
@@ -1598,7 +1598,7 @@
 
     .line 170
     .line 171
-    invoke-virtual {p0, p3, v1}, Lcom/mahboub/herodnsttt/fragment/LogFragment;->f(Landroid/widget/LinearLayout;Ljava/lang/String;)Landroid/widget/Button;
+    invoke-virtual {p0, p3, v1}, Lcom/aboualakbar/app/fragment/LogFragment;->f(Landroid/widget/LinearLayout;Ljava/lang/String;)Landroid/widget/Button;
 
     .line 172
     .line 173
@@ -1610,7 +1610,7 @@
 
     .line 176
     .line 177
-    invoke-direct {v3, p0, v2, v7}, LlP;-><init>(Lcom/mahboub/herodnsttt/fragment/LogFragment;Landroid/content/Context;I)V
+    invoke-direct {v3, p0, v2, v7}, LlP;-><init>(Lcom/aboualakbar/app/fragment/LogFragment;Landroid/content/Context;I)V
 
     .line 178
     .line 179
@@ -1624,7 +1624,7 @@
 
     .line 184
     .line 185
-    invoke-virtual {p0, p3, v1}, Lcom/mahboub/herodnsttt/fragment/LogFragment;->f(Landroid/widget/LinearLayout;Ljava/lang/String;)Landroid/widget/Button;
+    invoke-virtual {p0, p3, v1}, Lcom/aboualakbar/app/fragment/LogFragment;->f(Landroid/widget/LinearLayout;Ljava/lang/String;)Landroid/widget/Button;
 
     .line 186
     .line 187
@@ -1639,7 +1639,7 @@
     const/4 v3, 0x1
 
     .line 192
-    invoke-direct {v1, p0, v2, v3}, LlP;-><init>(Lcom/mahboub/herodnsttt/fragment/LogFragment;Landroid/content/Context;I)V
+    invoke-direct {v1, p0, v2, v3}, LlP;-><init>(Lcom/aboualakbar/app/fragment/LogFragment;Landroid/content/Context;I)V
 
     .line 193
     .line 194
@@ -1708,7 +1708,7 @@
     .line 229
     .line 230
     .line 231
-    iput-object p2, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->g:Landroid/widget/TextView;
+    iput-object p2, p0, Lcom/aboualakbar/app/fragment/LogFragment;->g:Landroid/widget/TextView;
 
     .line 232
     .line 233
@@ -1717,7 +1717,7 @@
     .line 234
     .line 235
     .line 236
-    iget-object p2, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->g:Landroid/widget/TextView;
+    iget-object p2, p0, Lcom/aboualakbar/app/fragment/LogFragment;->g:Landroid/widget/TextView;
 
     .line 237
     .line 238
@@ -1735,7 +1735,7 @@
     .line 244
     .line 245
     .line 246
-    iput-object p2, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->h:Landroid/widget/ListView;
+    iput-object p2, p0, Lcom/aboualakbar/app/fragment/LogFragment;->h:Landroid/widget/ListView;
 
     .line 247
     .line 248
@@ -1747,7 +1747,7 @@
     .line 250
     .line 251
     .line 252
-    iget-object p2, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->h:Landroid/widget/ListView;
+    iget-object p2, p0, Lcom/aboualakbar/app/fragment/LogFragment;->h:Landroid/widget/ListView;
 
     .line 253
     .line 254
@@ -1773,23 +1773,23 @@
 
     .line 265
     .line 266
-    iget-object v3, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->d:Ljava/util/ArrayList;
+    iget-object v3, p0, Lcom/aboualakbar/app/fragment/LogFragment;->d:Ljava/util/ArrayList;
 
     .line 267
     .line 268
     move-object v1, p0
 
     .line 269
-    invoke-direct/range {v0 .. v5}, LoP;-><init>(Lcom/mahboub/herodnsttt/fragment/LogFragment;Landroid/content/Context;Ljava/util/ArrayList;II)V
+    invoke-direct/range {v0 .. v5}, LoP;-><init>(Lcom/aboualakbar/app/fragment/LogFragment;Landroid/content/Context;Ljava/util/ArrayList;II)V
 
     .line 270
     .line 271
     .line 272
-    iput-object v0, v1, Lcom/mahboub/herodnsttt/fragment/LogFragment;->e:LoP;
+    iput-object v0, v1, Lcom/aboualakbar/app/fragment/LogFragment;->e:LoP;
 
     .line 273
     .line 274
-    iget-object p2, v1, Lcom/mahboub/herodnsttt/fragment/LogFragment;->h:Landroid/widget/ListView;
+    iget-object p2, v1, Lcom/aboualakbar/app/fragment/LogFragment;->h:Landroid/widget/ListView;
 
     .line 275
     .line 276
@@ -1798,7 +1798,7 @@
     .line 277
     .line 278
     .line 279
-    iget-object p2, v1, Lcom/mahboub/herodnsttt/fragment/LogFragment;->f:Landroid/widget/EditText;
+    iget-object p2, v1, Lcom/aboualakbar/app/fragment/LogFragment;->f:Landroid/widget/EditText;
 
     .line 280
     .line 281
@@ -1819,7 +1819,7 @@
     .line 288
     .line 289
     .line 290
-    iget-object p2, v1, Lcom/mahboub/herodnsttt/fragment/LogFragment;->i:Landroid/widget/Spinner;
+    iget-object p2, v1, Lcom/aboualakbar/app/fragment/LogFragment;->i:Landroid/widget/Spinner;
 
     .line 291
     .line 292
@@ -1848,11 +1848,11 @@
     move-result-object p2
 
     .line 305
-    iput-object p2, v1, Lcom/mahboub/herodnsttt/fragment/LogFragment;->c:[LqP;
+    iput-object p2, v1, Lcom/aboualakbar/app/fragment/LogFragment;->c:[LqP;
 
     .line 306
     .line 307
-    invoke-virtual {p0}, Lcom/mahboub/herodnsttt/fragment/LogFragment;->i()V
+    invoke-virtual {p0}, Lcom/aboualakbar/app/fragment/LogFragment;->i()V
 
     .line 308
     .line 309
@@ -1864,7 +1864,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->a:Landroid/os/Handler;
+    iget-object v0, p0, Lcom/aboualakbar/app/fragment/LogFragment;->a:Landroid/os/Handler;
 
     .line 2
     .line 3
@@ -1876,23 +1876,23 @@
     .line 5
     .line 6
     .line 7
-    iput-object v1, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->e:LoP;
+    iput-object v1, p0, Lcom/aboualakbar/app/fragment/LogFragment;->e:LoP;
 
     .line 8
     .line 9
-    iput-object v1, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->f:Landroid/widget/EditText;
+    iput-object v1, p0, Lcom/aboualakbar/app/fragment/LogFragment;->f:Landroid/widget/EditText;
 
     .line 10
     .line 11
-    iput-object v1, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->g:Landroid/widget/TextView;
+    iput-object v1, p0, Lcom/aboualakbar/app/fragment/LogFragment;->g:Landroid/widget/TextView;
 
     .line 12
     .line 13
-    iput-object v1, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->h:Landroid/widget/ListView;
+    iput-object v1, p0, Lcom/aboualakbar/app/fragment/LogFragment;->h:Landroid/widget/ListView;
 
     .line 14
     .line 15
-    iput-object v1, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->i:Landroid/widget/Spinner;
+    iput-object v1, p0, Lcom/aboualakbar/app/fragment/LogFragment;->i:Landroid/widget/Spinner;
 
     .line 16
     .line 17
@@ -1922,7 +1922,7 @@
     .line 7
     .line 8
     .line 9
-    sput-object v0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->m:Ljava/lang/ref/WeakReference;
+    sput-object v0, Lcom/aboualakbar/app/fragment/LogFragment;->m:Ljava/lang/ref/WeakReference;
 
     .line 10
     .line 11
@@ -1952,7 +1952,7 @@
     monitor-exit v0
 
     .line 22
-    iget-boolean v0, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->j:Z
+    iget-boolean v0, p0, Lcom/aboualakbar/app/fragment/LogFragment;->j:Z
 
     .line 23
     .line 24
@@ -1968,11 +1968,11 @@
     move-result-object v0
 
     .line 30
-    iput-object v0, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->c:[LqP;
+    iput-object v0, p0, Lcom/aboualakbar/app/fragment/LogFragment;->c:[LqP;
 
     .line 31
     .line 32
-    invoke-virtual {p0}, Lcom/mahboub/herodnsttt/fragment/LogFragment;->i()V
+    invoke-virtual {p0}, Lcom/aboualakbar/app/fragment/LogFragment;->i()V
 
     .line 33
     .line 34
@@ -2024,7 +2024,7 @@
     monitor-exit v0
 
     .line 12
-    iget-object v0, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->a:Landroid/os/Handler;
+    iget-object v0, p0, Lcom/aboualakbar/app/fragment/LogFragment;->a:Landroid/os/Handler;
 
     .line 13
     .line 14
@@ -2036,7 +2036,7 @@
     .line 16
     .line 17
     .line 18
-    iget-object v0, p0, Lcom/mahboub/herodnsttt/fragment/LogFragment;->b:Ljava/util/concurrent/atomic/AtomicBoolean;
+    iget-object v0, p0, Lcom/aboualakbar/app/fragment/LogFragment;->b:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     .line 19
     .line 20

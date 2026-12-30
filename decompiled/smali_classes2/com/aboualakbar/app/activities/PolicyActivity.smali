@@ -1,4 +1,4 @@
-.class public Lcom/mahboub/herodnsttt/activities/PolicyActivity;
+.class public Lcom/aboualakbar/app/activities/PolicyActivity;
 .super LX6;
 .source "SourceFile"
 
@@ -324,7 +324,7 @@
     .line 106
     .line 107
     .line 108
-    invoke-virtual {p0, p3}, Lcom/mahboub/herodnsttt/activities/PolicyActivity;->e(Ljava/lang/String;)Landroid/widget/TextView;
+    invoke-virtual {p0, p3}, Lcom/aboualakbar/app/activities/PolicyActivity;->e(Ljava/lang/String;)Landroid/widget/TextView;
 
     .line 109
     .line 110
@@ -603,11 +603,11 @@
     .line 127
     .line 128
     .line 129
-    const-string v4, "Hero DNSTT"
+    const-string v4, "أبـو الأكـبر"
 
     .line 130
     .line 131
-    invoke-virtual {p0, v4}, Lcom/mahboub/herodnsttt/activities/PolicyActivity;->e(Ljava/lang/String;)Landroid/widget/TextView;
+    invoke-virtual {p0, v4}, Lcom/aboualakbar/app/activities/PolicyActivity;->e(Ljava/lang/String;)Landroid/widget/TextView;
 
     .line 132
     .line 133
@@ -632,11 +632,11 @@
 
     .line 143
     .line 144
-    const-string v6, "\u064a\u0633\u062a\u062e\u062f\u0645 Hero DNSTT \u062e\u062f\u0645\u0629 VpnService \u0641\u064a Android. \u0623\u062b\u0646\u0627\u0621 \u0627\u0644\u0627\u062a\u0635\u0627\u0644\u060c \u062a\u0648\u062c\u0647 \u062d\u0631\u0643\u0629 \u0628\u064a\u0627\u0646\u0627\u062a \u0627\u0644\u062c\u0647\u0627\u0632 \u0639\u0628\u0631 \u0627\u0644\u0646\u0641\u0642 \u0627\u0644\u0645\u062d\u0644\u064a \u0625\u0644\u0649 \u0627\u0644\u062e\u0627\u062f\u0645 \u0627\u0644\u0630\u064a \u0627\u062e\u062a\u0631\u062a\u0647. \u064a\u0637\u0627\u0644\u0628\u0643 \u0645\u0631\u0628\u0639 \u062d\u0648\u0627\u0631 \u0646\u0638\u0627\u0645\u064a \u0628\u0647\u0630\u0647 \u0627\u0644\u0645\u0648\u0627\u0641\u0642\u0629 \u0642\u0628\u0644 \u0623\u0648\u0644 \u0627\u062a\u0635\u0627\u0644."
+    const-string v6, "\u064a\u0633\u062a\u062e\u062f\u0645 أبـو الأكـبر \u062e\u062f\u0645\u0629 VpnService \u0641\u064a Android. \u0623\u062b\u0646\u0627\u0621 \u0627\u0644\u0627\u062a\u0635\u0627\u0644\u060c \u062a\u0648\u062c\u0647 \u062d\u0631\u0643\u0629 \u0628\u064a\u0627\u0646\u0627\u062a \u0627\u0644\u062c\u0647\u0627\u0632 \u0639\u0628\u0631 \u0627\u0644\u0646\u0641\u0642 \u0627\u0644\u0645\u062d\u0644\u064a \u0625\u0644\u0649 \u0627\u0644\u062e\u0627\u062f\u0645 \u0627\u0644\u0630\u064a \u0627\u062e\u062a\u0631\u062a\u0647. \u064a\u0637\u0627\u0644\u0628\u0643 \u0645\u0631\u0628\u0639 \u062d\u0648\u0627\u0631 \u0646\u0638\u0627\u0645\u064a \u0628\u0647\u0630\u0647 \u0627\u0644\u0645\u0648\u0627\u0641\u0642\u0629 \u0642\u0628\u0644 \u0623\u0648\u0644 \u0627\u062a\u0635\u0627\u0644."
 
     .line 145
     .line 146
-    invoke-virtual {p0, v2, v5, v6}, Lcom/mahboub/herodnsttt/activities/PolicyActivity;->f(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p0, v2, v5, v6}, Lcom/aboualakbar/app/activities/PolicyActivity;->f(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 147
     .line 148
@@ -649,7 +649,7 @@
 
     .line 152
     .line 153
-    invoke-virtual {p0, v2, v5, v6}, Lcom/mahboub/herodnsttt/activities/PolicyActivity;->f(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p0, v2, v5, v6}, Lcom/aboualakbar/app/activities/PolicyActivity;->f(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 154
     .line 155
@@ -662,7 +662,7 @@
 
     .line 159
     .line 160
-    invoke-virtual {p0, v2, v5, v6}, Lcom/mahboub/herodnsttt/activities/PolicyActivity;->f(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p0, v2, v5, v6}, Lcom/aboualakbar/app/activities/PolicyActivity;->f(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 161
     .line 162
@@ -675,7 +675,7 @@
 
     .line 166
     .line 167
-    invoke-virtual {p0, v2, v5, v6}, Lcom/mahboub/herodnsttt/activities/PolicyActivity;->f(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p0, v2, v5, v6}, Lcom/aboualakbar/app/activities/PolicyActivity;->f(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 168
     .line 169
@@ -688,7 +688,7 @@
 
     .line 173
     .line 174
-    invoke-virtual {p0, v2, v5, v6}, Lcom/mahboub/herodnsttt/activities/PolicyActivity;->f(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p0, v2, v5, v6}, Lcom/aboualakbar/app/activities/PolicyActivity;->f(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 175
     .line 176
@@ -701,7 +701,7 @@
 
     .line 180
     .line 181
-    invoke-virtual {p0, v2, v5, v6}, Lcom/mahboub/herodnsttt/activities/PolicyActivity;->f(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p0, v2, v5, v6}, Lcom/aboualakbar/app/activities/PolicyActivity;->f(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 182
     .line 183
@@ -714,16 +714,16 @@
 
     .line 187
     .line 188
-    invoke-virtual {p0, v2, v5, v6}, Lcom/mahboub/herodnsttt/activities/PolicyActivity;->f(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p0, v2, v5, v6}, Lcom/aboualakbar/app/activities/PolicyActivity;->f(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 189
     .line 190
     .line 191
-    const-string v5, "\u0637\u0644\u0628\u0627\u062a \u0627\u0644\u062e\u0635\u0648\u0635\u064a\u0629: dnstthero@gmail.com"
+    const-string v5, "\u0637\u0644\u0628\u0627\u062a \u0627\u0644\u062e\u0635\u0648\u0635\u064a\u0629: aboualakbar@example.com"
 
     .line 192
     .line 193
-    invoke-virtual {p0, v2, v4, v5}, Lcom/mahboub/herodnsttt/activities/PolicyActivity;->f(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p0, v2, v4, v5}, Lcom/aboualakbar/app/activities/PolicyActivity;->f(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 194
     .line 195
@@ -740,7 +740,7 @@
 
     .line 200
     .line 201
-    invoke-virtual {p0, v2, v5, v6}, Lcom/mahboub/herodnsttt/activities/PolicyActivity;->f(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p0, v2, v5, v6}, Lcom/aboualakbar/app/activities/PolicyActivity;->f(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 202
     .line 203
@@ -753,7 +753,7 @@
 
     .line 207
     .line 208
-    invoke-virtual {p0, v2, v5, v6}, Lcom/mahboub/herodnsttt/activities/PolicyActivity;->f(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p0, v2, v5, v6}, Lcom/aboualakbar/app/activities/PolicyActivity;->f(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 209
     .line 210
@@ -766,7 +766,7 @@
 
     .line 214
     .line 215
-    invoke-virtual {p0, v2, v5, v6}, Lcom/mahboub/herodnsttt/activities/PolicyActivity;->f(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p0, v2, v5, v6}, Lcom/aboualakbar/app/activities/PolicyActivity;->f(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 216
     .line 217
@@ -779,7 +779,7 @@
 
     .line 221
     .line 222
-    invoke-virtual {p0, v2, v5, v6}, Lcom/mahboub/herodnsttt/activities/PolicyActivity;->f(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p0, v2, v5, v6}, Lcom/aboualakbar/app/activities/PolicyActivity;->f(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 223
     .line 224
@@ -792,16 +792,16 @@
 
     .line 228
     .line 229
-    invoke-virtual {p0, v2, v5, v6}, Lcom/mahboub/herodnsttt/activities/PolicyActivity;->f(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p0, v2, v5, v6}, Lcom/aboualakbar/app/activities/PolicyActivity;->f(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 230
     .line 231
     .line 232
-    const-string v5, "dnstthero@gmail.com"
+    const-string v5, "aboualakbar@example.com"
 
     .line 233
     .line 234
-    invoke-virtual {p0, v2, v4, v5}, Lcom/mahboub/herodnsttt/activities/PolicyActivity;->f(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p0, v2, v4, v5}, Lcom/aboualakbar/app/activities/PolicyActivity;->f(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 235
     .line 236

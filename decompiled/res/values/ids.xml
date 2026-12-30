@@ -244,7 +244,7 @@
     <id name="btnProtocolMagicHttp" />
     <id name="btnProtocolMagicdns" />
     <id name="btnProtocolMagicws" />
-    <id name="btnProtocolMahboub" />
+    <id name="btnProtocolAbuAlAkbar" />
     <id name="btnProtocolOpenConnect" />
     <id name="btnProtocolSlipstream" />
     <id name="btnRecentDns" />
@@ -780,7 +780,7 @@
     <id name="m3_side_sheet" />
     <id name="magicProtocolSpinner" />
     <id name="magicdnsSettings" />
-    <id name="mahboubSignature" />
+    <id name="abouAlAkbarSignature" />
     <id name="mainForwardDns" />
     <id name="mainGetIsp" />
     <id name="mainIspDns" />

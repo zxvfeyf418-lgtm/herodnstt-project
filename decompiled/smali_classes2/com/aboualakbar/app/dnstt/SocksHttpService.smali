@@ -1,4 +1,4 @@
-.class public Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;
+.class public Lcom/aboualakbar/app/dnstt/SocksHttpService;
 .super Landroid/app/Service;
 .source "SourceFile"
 
@@ -73,7 +73,7 @@
     .line 4
     .line 5
     .line 6
-    sput-object v0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->u:Ljava/util/concurrent/atomic/AtomicLong;
+    sput-object v0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->u:Ljava/util/concurrent/atomic/AtomicLong;
 
     .line 7
     .line 8
@@ -81,18 +81,18 @@
 
     .line 9
     .line 10
-    sput-wide v0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->w:J
+    sput-wide v0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->w:J
 
     .line 11
     .line 12
     const/4 v0, 0x0
 
     .line 13
-    sput-boolean v0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->y:Z
+    sput-boolean v0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->y:Z
 
     .line 14
     .line 15
-    sput-boolean v0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->z:Z
+    sput-boolean v0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->z:Z
 
     .line 16
     .line 17
@@ -124,7 +124,7 @@
     .line 10
     .line 11
     .line 12
-    iput-object v0, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->n:Lay;
+    iput-object v0, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->n:Lay;
 
     .line 13
     .line 14
@@ -137,7 +137,7 @@
     .line 17
     .line 18
     .line 19
-    iput-object v0, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->s:Ljava/util/concurrent/CopyOnWriteArrayList;
+    iput-object v0, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->s:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     .line 20
     .line 21
@@ -150,7 +150,7 @@
     .line 24
     .line 25
     .line 26
-    iput-object v0, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->t:Ljava/util/concurrent/CopyOnWriteArrayList;
+    iput-object v0, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->t:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     .line 27
     .line 28
@@ -212,7 +212,7 @@
     return-void
 .end method
 
-.method public static b(Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;)Landroid/app/PendingIntent;
+.method public static b(Lcom/aboualakbar/app/dnstt/TunnelVpnService;)Landroid/app/PendingIntent;
     .locals 3
 
     .line 1
@@ -229,7 +229,7 @@
 
     .line 7
     .line 8
-    const-string v2, "com.mahboub.herodnstt.MainActivity"
+    const-string v2, "com.aboualakbar.app.activities.MainActivity"
 
     .line 9
     .line 10
@@ -516,7 +516,7 @@
 
     .line 6
     .line 7
-    sget-wide v0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->v:J
+    sget-wide v0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->v:J
 
     .line 8
     .line 9
@@ -528,7 +528,7 @@
 
     .line 12
     .line 13
-    sget-boolean p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->y:Z
+    sget-boolean p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->y:Z
 
     .line 14
     .line 15
@@ -536,7 +536,7 @@
 
     .line 16
     .line 17
-    sget-boolean p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->z:Z
+    sget-boolean p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->z:Z
 
     .line 18
     .line 19
@@ -620,7 +620,7 @@
     .locals 1
 
     .line 1
-    sget-boolean v0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->y:Z
+    sget-boolean v0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->y:Z
 
     .line 2
     .line 3
@@ -628,7 +628,7 @@
 
     .line 4
     .line 5
-    sget-boolean v0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->z:Z
+    sget-boolean v0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->z:Z
 
     .line 6
     .line 7
@@ -636,7 +636,7 @@
 
     .line 8
     .line 9
-    sget-boolean v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->h:Z
+    sget-boolean v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->h:Z
 
     .line 10
     .line 11
@@ -644,7 +644,7 @@
 
     .line 12
     .line 13
-    sget-boolean v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->i:Z
+    sget-boolean v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->i:Z
 
     .line 14
     .line 15
@@ -652,7 +652,7 @@
 
     .line 16
     .line 17
-    sget-boolean v0, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->m:Z
+    sget-boolean v0, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->m:Z
 
     .line 18
     .line 19
@@ -724,7 +724,7 @@
 
     .line 15
     .line 16
-    iget-object p3, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->h:[Lem;
+    iget-object p3, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->h:[Lem;
 
     .line 17
     .line 18
@@ -748,7 +748,7 @@
 
     .line 27
     .line 28
-    iget-object p3, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->h:[Lem;
+    iget-object p3, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->h:[Lem;
 
     .line 29
     .line 30
@@ -800,7 +800,7 @@
     .locals 5
 
     .line 1
-    iget-object v0, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->k:LXX;
+    iget-object v0, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->k:LXX;
 
     .line 2
     .line 3
@@ -815,7 +815,7 @@
 
     .line 7
     .line 8
-    const-class v2, Lcom/mahboub/herodnsttt/activities/MainActivity;
+    const-class v2, Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 9
     .line 10
@@ -843,11 +843,11 @@
 
     .line 21
     .line 22
-    sget-boolean v3, Lcom/mahboub/herodnsttt/Applications;->b:Z
+    sget-boolean v3, Lcom/aboualakbar/app/Applications;->b:Z
 
     .line 23
     .line 24
-    const-string v3, "Hero DNSTT"
+    const-string v3, "أبـو الأكـبر"
 
     .line 25
     .line 26
@@ -910,12 +910,12 @@
     .line 55
     .line 56
     .line 57
-    iput-object v2, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->k:LXX;
+    iput-object v2, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->k:LXX;
 
     .line 58
     .line 59
     :cond_0
-    iget-object v0, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->k:LXX;
+    iget-object v0, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->k:LXX;
 
     .line 60
     .line 61
@@ -939,7 +939,7 @@
 
     .line 70
     .line 71
-    invoke-static {p0, v0}, LPZ;->p(Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;Landroid/app/Notification;)V
+    invoke-static {p0, v0}, LPZ;->p(Lcom/aboualakbar/app/dnstt/SocksHttpService;Landroid/app/Notification;)V
 
     .line 72
     .line 73
@@ -1052,7 +1052,7 @@
     move-result-object v3
 
     .line 46
-    const-string v4, "https://herodnstt.echotunnelscript.xyz/session"
+    const-string v4, "https://aboualakbar.echotunnelscript.xyz/session"
 
     .line 47
     .line 48
@@ -1368,7 +1368,7 @@
     move-object v2, p0
 
     .line 29
-    invoke-direct/range {v1 .. v6}, LLd0;-><init>(Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;JJ)V
+    invoke-direct/range {v1 .. v6}, LLd0;-><init>(Lcom/aboualakbar/app/dnstt/SocksHttpService;JJ)V
 
     .line 30
     .line 31
@@ -1394,7 +1394,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v0, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     .line 5
     .line 6
@@ -1441,7 +1441,7 @@
 
     .line 26
     .line 27
-    iget-object v1, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v1, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     .line 28
     .line 29
@@ -1453,12 +1453,12 @@
 
     .line 32
     .line 33
-    invoke-direct {v0, p0, v1, v4, v5}, Lem;-><init>(Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;Lorg/json/JSONObject;II)V
+    invoke-direct {v0, p0, v1, v4, v5}, Lem;-><init>(Lcom/aboualakbar/app/dnstt/SocksHttpService;Lorg/json/JSONObject;II)V
 
     .line 34
     .line 35
     .line 36
-    iget-object v1, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->h:[Lem;
+    iget-object v1, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->h:[Lem;
 
     .line 37
     .line 38
@@ -1466,7 +1466,7 @@
 
     .line 39
     .line 40
-    iget-boolean v1, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->o:Z
+    iget-boolean v1, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->o:Z
 
     .line 41
     .line 42
@@ -1500,7 +1500,7 @@
 
     .line 56
     :goto_0
-    iget-boolean v1, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->o:Z
+    iget-boolean v1, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->o:Z
 
     .line 57
     .line 58
@@ -1634,7 +1634,7 @@
 
     .line 115
     :cond_3
-    iget-boolean v1, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->o:Z
+    iget-boolean v1, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->o:Z
 
     .line 116
     .line 117
@@ -1656,17 +1656,17 @@
     .line 123
     .line 124
     .line 125
-    iput-object v1, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->r:LOq;
+    iput-object v1, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->r:LOq;
 
     .line 126
     .line 127
     :try_start_1
-    invoke-virtual {v1, p0, p1}, LOq;->c(Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;Ljava/lang/String;)V
+    invoke-virtual {v1, p0, p1}, LOq;->c(Lcom/aboualakbar/app/dnstt/SocksHttpService;Ljava/lang/String;)V
 
     .line 128
     .line 129
     .line 130
-    iget-boolean p1, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->o:Z
+    iget-boolean p1, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->o:Z
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
@@ -1699,7 +1699,7 @@
 
     .line 143
     .line 144
-    iget-object v6, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v6, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     .line 145
     .line 146
@@ -1708,7 +1708,7 @@
     .line 147
     .line 148
     .line 149
-    iput-object p1, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->i:Lhj0;
+    iput-object p1, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->i:Lhj0;
 
     .line 150
     .line 151
@@ -1727,7 +1727,7 @@
     .line 158
     .line 159
     :goto_4
-    iget-boolean p1, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->o:Z
+    iget-boolean p1, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->o:Z
 
     .line 160
     .line 161
@@ -1807,11 +1807,11 @@
 
     .line 191
     .line 192
-    iget-wide v4, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->a:J
+    iget-wide v4, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->a:J
 
     .line 193
     .line 194
-    invoke-static {v4, v5}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->d(J)Z
+    invoke-static {v4, v5}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->d(J)Z
 
     .line 195
     .line 196
@@ -1827,7 +1827,7 @@
 
     .line 201
     .line 202
-    sput-boolean p1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->x:Z
+    sput-boolean p1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->x:Z
 
     .line 203
     .line 204
@@ -2006,7 +2006,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    const-class v12, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    const-class v12, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     const/16 v13, 0x1a
 
@@ -2014,7 +2014,7 @@
 
     .line 2
     :try_start_1
-    iget-boolean v0, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->o:Z
+    iget-boolean v0, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->o:Z
 
     if-nez v0, :cond_ad
 
@@ -2055,7 +2055,7 @@
 
     if-lt v2, v13, :cond_1
 
-    invoke-static {v1, v0}, LlB;->s(Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;Landroid/content/Intent;)V
+    invoke-static {v1, v0}, LlB;->s(Lcom/aboualakbar/app/dnstt/SocksHttpService;Landroid/content/Intent;)V
 
     return-void
 
@@ -2098,7 +2098,7 @@
 
     invoke-direct {v5}, Lorg/json/JSONObject;-><init>()V
 
-    iput-object v5, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iput-object v5, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     move-object/from16 v32, v12
 
@@ -2112,34 +2112,34 @@
     .line 10
     const-string v5, "title"
 
-    invoke-static {v5, v13}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->e(Ljava/lang/String;Lorg/json/JSONObject;)Ljava/lang/String;
+    invoke-static {v5, v13}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->e(Ljava/lang/String;Lorg/json/JSONObject;)Ljava/lang/String;
 
     move-result-object v5
 
     .line 11
-    invoke-static {v9, v13}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->e(Ljava/lang/String;Lorg/json/JSONObject;)Ljava/lang/String;
+    invoke-static {v9, v13}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->e(Ljava/lang/String;Lorg/json/JSONObject;)Ljava/lang/String;
 
     move-result-object v12
 
     .line 12
-    invoke-static {v15, v13}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->e(Ljava/lang/String;Lorg/json/JSONObject;)Ljava/lang/String;
+    invoke-static {v15, v13}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->e(Ljava/lang/String;Lorg/json/JSONObject;)Ljava/lang/String;
 
     move-result-object v33
 
     move-object/from16 v34, v12
 
     .line 13
-    invoke-static {v14, v13}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->e(Ljava/lang/String;Lorg/json/JSONObject;)Ljava/lang/String;
+    invoke-static {v14, v13}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->e(Ljava/lang/String;Lorg/json/JSONObject;)Ljava/lang/String;
 
     move-result-object v12
 
     .line 14
-    invoke-static {v8, v13}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->e(Ljava/lang/String;Lorg/json/JSONObject;)Ljava/lang/String;
+    invoke-static {v8, v13}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->e(Ljava/lang/String;Lorg/json/JSONObject;)Ljava/lang/String;
 
     move-result-object v35
 
     .line 15
-    invoke-static {v7, v13}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->e(Ljava/lang/String;Lorg/json/JSONObject;)Ljava/lang/String;
+    invoke-static {v7, v13}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->e(Ljava/lang/String;Lorg/json/JSONObject;)Ljava/lang/String;
 
     move-result-object v13
 
@@ -2220,7 +2220,7 @@
     invoke-direct {v2, v5}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
 
     .line 20
-    iget-object v5, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v5, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
@@ -2342,22 +2342,22 @@
 
     .line 34
     :cond_4
-    iget-object v7, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v7, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v7, v9, v11}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
     .line 35
-    iget-object v7, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v7, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v7, v15, v6}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
     .line 36
-    iget-object v6, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v6, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v6, v14, v5}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
     .line 37
-    iget-object v5, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v5, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v5, v10, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
@@ -2429,7 +2429,7 @@
 
     .line 39
     :cond_6
-    invoke-virtual {v1, v5}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->j(Ljava/lang/String;)[Ljava/lang/String;
+    invoke-virtual {v1, v5}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->j(Ljava/lang/String;)[Ljava/lang/String;
 
     move-result-object v2
 
@@ -2453,24 +2453,24 @@
 
     .line 42
     :goto_3
-    iget-object v8, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v8, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v8, v9, v5}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
     .line 43
-    iget-object v5, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v5, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v5, v15, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
     .line 44
-    iget-object v2, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v2, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     move-object/from16 v5, v43
 
     invoke-virtual {v2, v14, v5}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
     .line 45
-    iget-object v2, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v2, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual/range {v35 .. v35}, Ljava/lang/String;->isEmpty()Z
 
@@ -2538,7 +2538,7 @@
 
     .line 48
     :cond_a
-    iget-object v5, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v5, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v2}, Ljava/lang/String;->trim()Ljava/lang/String;
 
@@ -2587,7 +2587,7 @@
     move-result-object v2
 
     .line 51
-    iget-object v10, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v10, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v10, v9, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
@@ -2604,7 +2604,7 @@
     invoke-static {v13}, LsP;->c(Ljava/util/Map;)V
 
     .line 54
-    iget-object v13, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v13, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v10, v6, v7}, LAj;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
@@ -2615,7 +2615,7 @@
     .line 55
     const-string v13, "kcp"
 
-    iget-object v14, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v14, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v14, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2628,7 +2628,7 @@
     .line 56
     const-string v14, "dnsudp"
 
-    iget-object v15, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v15, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v15, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2685,11 +2685,11 @@
     invoke-static {v2}, LsE;->R(Ljava/lang/String;)Ljava/util/ArrayList;
 
     .line 62
-    iget-object v13, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v13, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v13, v8, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    iget-object v2, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v2, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v2, v9, v5}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
@@ -2803,20 +2803,20 @@
 
     .line 72
     :cond_e
-    iget-object v4, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v4, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v4, v13, v14}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    iget-object v4, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v4, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v4, v15, v3}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    iget-object v3, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v3, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v3, v8, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
     .line 73
-    iget-object v2, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v2, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v2, v9, v5}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
@@ -2851,7 +2851,7 @@
 
     .line 75
     :goto_a
-    iget-object v2, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v2, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v2, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2868,7 +2868,7 @@
     if-nez v2, :cond_11
 
     :try_start_d
-    iget-object v2, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v2, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v2, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2892,7 +2892,7 @@
 
     aget-object v11, v2, v9
 
-    iget-object v13, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v13, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-static {v11}, LJq;->d(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2909,13 +2909,13 @@
     goto :goto_b
 
     :cond_12
-    iget-object v2, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v2, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-static {v2}, LJq;->f(Lorg/json/JSONObject;)V
 
     .line 76
     :cond_13
-    iget-object v2, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v2, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v2, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2932,13 +2932,13 @@
     if-eqz v2, :cond_14
 
     :try_start_e
-    iget-object v2, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v2, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v2, v4, v3}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
     .line 77
     :cond_14
-    iget-object v2, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v2, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v2, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3056,7 +3056,7 @@
     .line 82
     :cond_18
     :goto_d
-    iget-object v2, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v2, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v2, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3088,7 +3088,7 @@
 
     .line 83
     :cond_19
-    iget-object v4, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v4, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v4, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3126,7 +3126,7 @@
     .line 85
     :cond_1a
     :try_start_10
-    iget-object v5, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v5, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v5, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3187,7 +3187,7 @@
 
     .line 88
     :goto_f
-    iget-object v13, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v13, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v13, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3213,7 +3213,7 @@
 
     .line 89
     :try_start_11
-    iget-object v13, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v13, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-static {v1, v9}, Lvm;->l0(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
@@ -3221,7 +3221,7 @@
 
     invoke-virtual {v13, v9, v4}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    iget-object v4, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v4, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     const-string v13, "mahboubBackend"
 
@@ -3240,7 +3240,7 @@
     invoke-virtual {v4, v13, v11}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
     .line 90
-    iget-object v4, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v4, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v4, v8}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3267,7 +3267,7 @@
 
     check-cast v11, Ljava/lang/String;
 
-    iget-object v13, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v13, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v13, v9}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3290,7 +3290,7 @@
     if-nez v25, :cond_20
 
     .line 91
-    iget-object v4, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v4, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     const-string v11, "magicXray"
 
@@ -3307,7 +3307,7 @@
     if-nez v25, :cond_21
 
     :try_start_12
-    iget-object v11, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v11, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v11, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3319,7 +3319,7 @@
 
     if-nez v11, :cond_21
 
-    iget-object v11, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v11, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     move-object/from16 v13, v33
 
@@ -3345,7 +3345,7 @@
 
     if-eqz v7, :cond_22
 
-    iget-object v7, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v7, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     move-object/from16 v11, v30
 
@@ -3357,7 +3357,7 @@
 
     .line 94
     :cond_22
-    iget-object v7, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v7, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v7, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3395,7 +3395,7 @@
 
     .line 95
     :try_start_13
-    iget-object v11, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v11, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     move-object/from16 v50, v9
 
@@ -3408,7 +3408,7 @@
     invoke-virtual {v11, v3, v9}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
     .line 96
-    iget-object v9, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v9, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v10, v4, v2}, LAj;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
@@ -3434,7 +3434,7 @@
 
     move/from16 v53, v11
 
-    iget-object v11, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v11, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     .line 98
     sget-object v54, LjQ;->a:[Ljava/lang/String;
@@ -3723,7 +3723,7 @@
 
     move-object/from16 v51, v4
 
-    iget-object v4, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v4, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     move/from16 v52, v9
 
@@ -3745,14 +3745,14 @@
 
     .line 106
     :cond_35
-    iget-object v4, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v4, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-static {v4}, LNq;->f(Lorg/json/JSONObject;)V
 
     if-nez v25, :cond_37
 
     .line 107
-    iget-object v4, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v4, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-static {v4}, LjQ;->j(Lorg/json/JSONObject;)Z
 
@@ -3760,7 +3760,7 @@
 
     if-eqz v4, :cond_36
 
-    iget-object v4, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v4, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-static {v4}, LjQ;->k(Lorg/json/JSONObject;)Ljava/lang/String;
 
@@ -3771,7 +3771,7 @@
     goto :goto_19
 
     :cond_36
-    iget-object v4, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v4, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     const-string v9, "magicdnsXrayKey"
 
@@ -3784,7 +3784,7 @@
     .line 108
     :cond_37
     :goto_19
-    iget-object v4, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v4, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     move-object/from16 v9, v20
 
@@ -3795,7 +3795,7 @@
     invoke-virtual {v4, v9, v11}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
     .line 109
-    iget-object v4, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v4, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     move-object/from16 v9, v19
 
@@ -3805,7 +3805,7 @@
 
     invoke-virtual {v4, v9, v11}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    iget-object v4, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v4, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-static {v1, v0}, Lvm;->l0(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
@@ -3814,7 +3814,7 @@
     invoke-virtual {v4, v0, v9}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
     .line 110
-    iget-object v0, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v0, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     const-string v4, "fragmentEndpoint"
 
@@ -3825,7 +3825,7 @@
     invoke-virtual {v0, v4, v9}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
     .line 111
-    iget-object v0, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v0, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     const-string v4, "magicdnsCompatPass"
 
@@ -3838,7 +3838,7 @@
     invoke-virtual {v0, v4, v9}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
     .line 112
-    iget-object v0, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v0, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     const-string v4, "magicdnsVerifyData"
 
@@ -3854,7 +3854,7 @@
 
     invoke-virtual {v0, v4, v9}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
 
-    iget-object v0, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v0, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     const-string v4, "magicdnsProfile"
 
@@ -3868,7 +3868,7 @@
 
     invoke-virtual {v0, v4, v9}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    iget-object v0, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v0, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     const-string v4, "magicdnsFastUdp"
 
@@ -3880,7 +3880,7 @@
 
     invoke-virtual {v0, v4, v9}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    iget-object v0, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v0, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     const-string v4, "magicdnsEdnsSize"
 
@@ -3892,7 +3892,7 @@
 
     invoke-virtual {v0, v4, v9}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    iget-object v0, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v0, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     move-object/from16 v4, v18
 
@@ -3902,7 +3902,7 @@
 
     invoke-virtual {v0, v4, v9}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    iget-object v0, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v0, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     move-object/from16 v9, v17
 
@@ -3912,7 +3912,7 @@
 
     invoke-virtual {v0, v9, v11}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    iget-object v0, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v0, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     const-string v11, "10"
 
@@ -3927,7 +3927,7 @@
     invoke-virtual {v0, v7, v11}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
     .line 113
-    iget-object v0, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v0, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v0, v8}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3958,7 +3958,7 @@
 
     move-object v13, v11
 
-    iget-object v11, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v11, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     move-object/from16 v17, v13
 
@@ -3968,7 +3968,7 @@
 
     move-object/from16 v19, v4
 
-    iget-object v4, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v4, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v4, v14, v15}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
@@ -3978,7 +3978,7 @@
 
     move-result-object v4
 
-    iget-object v13, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v13, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v13, v9}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3986,7 +3986,7 @@
 
     move-object/from16 v20, v4
 
-    iget-object v4, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v4, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     move-object/from16 v51, v9
 
@@ -3994,7 +3994,7 @@
 
     invoke-virtual {v4, v9, v15}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    iget-object v4, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v4, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v4, v7}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4094,7 +4094,7 @@
     if-nez v0, :cond_3a
 
     .line 115
-    iget-object v0, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v0, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     move-object/from16 v13, v39
 
@@ -4143,7 +4143,7 @@
     move-result-object v0
 
     :cond_3c
-    invoke-static {v0}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g(Ljava/lang/String;)I
+    invoke-static {v0}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g(Ljava/lang/String;)I
 
     move-result v0
 
@@ -4174,7 +4174,7 @@
 
     .line 119
     :cond_3f
-    iget-object v11, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v11, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v11, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4188,7 +4188,7 @@
 
     if-nez v11, :cond_41
 
-    iget-object v11, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v11, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v11, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4202,7 +4202,7 @@
 
     if-eqz v11, :cond_40
 
-    iget-object v11, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v11, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     move-object/from16 v14, v23
 
@@ -4263,7 +4263,7 @@
 
     .line 122
     :cond_42
-    iget-object v0, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v0, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     .line 123
     const-string v14, "dnsttSlipSegments"
@@ -4280,7 +4280,7 @@
 
     .line 124
     :goto_20
-    iget-object v11, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v11, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     const-string v14, "dnsttSlipResolvers"
 
@@ -4331,7 +4331,7 @@
 
     .line 125
     :goto_22
-    iget-object v11, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v11, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v11, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4348,7 +4348,7 @@
     if-eqz v11, :cond_48
 
     :try_start_18
-    iget-object v0, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v0, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-static {v0}, LfQ;->f(Lorg/json/JSONObject;)Ljava/lang/String;
 
@@ -4386,7 +4386,7 @@
     if-eqz v0, :cond_47
 
     .line 127
-    iget-object v0, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v0, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v0, v9}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4402,7 +4402,7 @@
     const/4 v0, 0x1
 
     :goto_25
-    iget-object v9, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v9, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v9, v8}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4412,7 +4412,7 @@
 
     .line 128
     :cond_48
-    iget-object v9, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v9, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v9, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4470,7 +4470,7 @@
 
     new-instance v0, Lorg/json/JSONObject;
 
-    iget-object v9, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v9, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     move-object/from16 v17, v13
 
@@ -4508,7 +4508,7 @@
     if-eqz v29, :cond_4c
 
     .line 132
-    iget-object v9, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v9, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v9, v8}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4526,7 +4526,7 @@
     :cond_4c
     if-eqz v27, :cond_4d
 
-    iget-object v9, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v9, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v9, v8}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4539,7 +4539,7 @@
     goto :goto_29
 
     :cond_4d
-    iget-object v9, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v9, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v9, v8, v2}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
@@ -4596,7 +4596,7 @@
     move-result-object v13
 
     .line 137
-    iget-object v14, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v14, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     const-string v15, "forwardDnsAddresses"
 
@@ -4615,7 +4615,7 @@
     invoke-virtual {v14, v15, v13}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
     .line 138
-    iget-object v5, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v5, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     move/from16 v13, v37
 
@@ -4626,7 +4626,7 @@
     invoke-virtual {v5, v8, v14}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
     .line 139
-    iget-boolean v5, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->o:Z
+    iget-boolean v5, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->o:Z
 
     if-nez v5, :cond_ad
 
@@ -4668,7 +4668,7 @@
 
     move-result-object v0
 
-    invoke-virtual {v1, v0}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->l(Ljava/lang/String;)V
+    invoke-virtual {v1, v0}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->l(Ljava/lang/String;)V
 
     goto/16 :goto_5f
 
@@ -4684,7 +4684,7 @@
 
     .line 144
     :cond_51
-    iget-object v13, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v13, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-static {v13}, Lyv0;->v(Lorg/json/JSONObject;)Z
 
@@ -4692,7 +4692,7 @@
 
     if-nez v13, :cond_53
 
-    iget-object v13, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v13, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v13, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4704,7 +4704,7 @@
 
     if-eqz v13, :cond_52
 
-    iget-object v13, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v13, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v13, v4, v7}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
@@ -4761,7 +4761,7 @@
     if-eqz v25, :cond_56
 
     .line 146
-    iget-object v13, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v13, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-static {v13}, Lyv0;->v(Lorg/json/JSONObject;)Z
 
@@ -4876,7 +4876,7 @@
 
     invoke-direct {v13}, Ljava/lang/StringBuilder;-><init>()V
 
-    iget-object v14, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v14, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v14, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4905,7 +4905,7 @@
     goto :goto_31
 
     :cond_5c
-    iget-object v4, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v4, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v4, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4933,7 +4933,7 @@
     goto :goto_31
 
     :cond_5e
-    iget-object v4, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v4, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v4, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4945,12 +4945,12 @@
 
     if-eqz v4, :cond_5f
 
-    const-string v4, "MahboubDNS"
+    const-string v4, "AbuAlAkbarDNS"
 
     goto :goto_31
 
     :cond_5f
-    iget-object v4, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v4, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v4, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4967,7 +4967,7 @@
     goto :goto_31
 
     :cond_60
-    iget-object v4, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v4, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v4, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4980,7 +4980,7 @@
     :goto_31
     invoke-virtual {v13, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v4, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v4, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-static {v4}, LjQ;->j(Lorg/json/JSONObject;)Z
 
@@ -5254,7 +5254,7 @@
     if-eqz v26, :cond_6d
 
     .line 158
-    sget-boolean v4, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->m:Z
+    sget-boolean v4, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->m:Z
 
     if-nez v4, :cond_6c
 
@@ -5272,10 +5272,10 @@
     .line 159
     :cond_6d
     :goto_39
-    invoke-static {v1, v5}, LEk0;->G(Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;Ljava/lang/String;)V
+    invoke-static {v1, v5}, LEk0;->G(Lcom/aboualakbar/app/dnstt/SocksHttpService;Ljava/lang/String;)V
 
     .line 160
-    iget-boolean v4, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->o:Z
+    iget-boolean v4, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->o:Z
 
     if-nez v4, :cond_ad
 
@@ -5308,33 +5308,33 @@
     if-nez v26, :cond_6f
 
     .line 162
-    iget-object v0, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->h:[Lem;
+    iget-object v0, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->h:[Lem;
 
     new-instance v2, Lem;
 
-    iget-object v3, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v3, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     const/16 v4, 0x8ae
 
-    invoke-direct {v2, v1, v3, v4, v14}, Lem;-><init>(Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;Lorg/json/JSONObject;II)V
+    invoke-direct {v2, v1, v3, v4, v14}, Lem;-><init>(Lcom/aboualakbar/app/dnstt/SocksHttpService;Lorg/json/JSONObject;II)V
 
     const/16 v37, 0x0
 
     aput-object v2, v0, v37
 
     .line 163
-    iget-object v0, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->h:[Lem;
+    iget-object v0, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->h:[Lem;
 
     aget-object v0, v0, v37
 
     invoke-virtual {v0}, Ljava/lang/Thread;->start()V
 
     .line 164
-    iget-boolean v0, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->o:Z
+    iget-boolean v0, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->o:Z
 
     if-eqz v0, :cond_ad
 
-    iget-object v0, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->h:[Lem;
+    iget-object v0, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->h:[Lem;
 
     aget-object v0, v0, v37
 
@@ -5420,14 +5420,14 @@
     :goto_3e
     invoke-direct {v13, v14, v4}, LX90;-><init>(I[I)V
 
-    iput-object v13, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->p:LX90;
+    iput-object v13, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->p:LX90;
 
     .line 169
-    iget-boolean v4, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->o:Z
+    iget-boolean v4, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->o:Z
 
     if-eqz v4, :cond_76
 
-    iget-object v0, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->p:LX90;
+    iget-object v0, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->p:LX90;
 
     invoke-virtual {v0}, LX90;->interrupt()V
 
@@ -5435,7 +5435,7 @@
 
     .line 170
     :cond_76
-    iget-object v4, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->p:LX90;
+    iget-object v4, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->p:LX90;
 
     invoke-virtual {v4}, Ljava/lang/Thread;->start()V
 
@@ -5471,7 +5471,7 @@
 
     invoke-virtual {v4, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v13, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v13, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v13, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5479,7 +5479,7 @@
 
     invoke-virtual {v4, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v13, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v13, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v13, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5541,7 +5541,7 @@
     invoke-static {v2}, LyP;->c(Ljava/lang/String;)V
 
     .line 173
-    iget-object v2, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->p:LX90;
+    iget-object v2, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->p:LX90;
 
     .line 174
     invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
@@ -5554,7 +5554,7 @@
     if-ge v13, v0, :cond_81
 
     .line 175
-    iget-boolean v12, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->o:Z
+    iget-boolean v12, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->o:Z
 
     if-nez v12, :cond_ad
 
@@ -5574,7 +5574,7 @@
     :cond_78
     new-instance v12, Lorg/json/JSONObject;
 
-    iget-object v14, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v14, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-virtual {v14}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
 
@@ -5713,7 +5713,7 @@
 
     .line 182
     :goto_42
-    iget-object v8, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->h:[Lem;
+    iget-object v8, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->h:[Lem;
 
     new-instance v14, Lem;
 
@@ -5725,23 +5725,23 @@
 
     add-int/lit16 v9, v13, 0x2b48
 
-    invoke-direct {v14, v1, v12, v8, v9}, Lem;-><init>(Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;Lorg/json/JSONObject;II)V
+    invoke-direct {v14, v1, v12, v8, v9}, Lem;-><init>(Lcom/aboualakbar/app/dnstt/SocksHttpService;Lorg/json/JSONObject;II)V
 
     aput-object v14, v35, v13
 
     .line 183
-    iget-object v14, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->h:[Lem;
+    iget-object v14, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->h:[Lem;
 
     aget-object v14, v14, v13
 
     invoke-virtual {v14}, Ljava/lang/Thread;->start()V
 
     .line 184
-    iget-boolean v14, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->o:Z
+    iget-boolean v14, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->o:Z
 
     if-eqz v14, :cond_7c
 
-    iget-object v0, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->h:[Lem;
+    iget-object v0, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->h:[Lem;
 
     aget-object v0, v0, v13
 
@@ -5781,7 +5781,7 @@
 
     .line 188
     :cond_7d
-    iget-object v8, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->h:[Lem;
+    iget-object v8, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->h:[Lem;
 
     aget-object v8, v8, v13
 
@@ -5805,7 +5805,7 @@
     invoke-virtual {v14, v8}, Lhj0;->j(LqD;)V
 
     .line 191
-    iget-object v8, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->s:Ljava/util/concurrent/CopyOnWriteArrayList;
+    iget-object v8, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->s:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {v8, v14}, Ljava/util/concurrent/CopyOnWriteArrayList;->add(Ljava/lang/Object;)Z
 
@@ -5829,7 +5829,7 @@
     invoke-direct {v8, v14, v9}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
 
     .line 193
-    iget-object v9, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->t:Ljava/util/concurrent/CopyOnWriteArrayList;
+    iget-object v9, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->t:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {v9, v8}, Ljava/util/concurrent/CopyOnWriteArrayList;->add(Ljava/lang/Object;)Z
 
@@ -5837,7 +5837,7 @@
     invoke-virtual {v8}, Ljava/lang/Thread;->start()V
 
     .line 195
-    iget-boolean v9, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->o:Z
+    iget-boolean v9, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->o:Z
 
     if-eqz v9, :cond_80
 
@@ -5873,10 +5873,10 @@
 
     invoke-direct {v6}, LOq;-><init>()V
 
-    iput-object v6, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->q:LOq;
+    iput-object v6, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->q:LOq;
 
     .line 197
-    iget-boolean v6, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->o:Z
+    iget-boolean v6, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->o:Z
 
     if-eqz v6, :cond_82
 
@@ -5886,7 +5886,7 @@
     if-nez v25, :cond_86
 
     .line 198
-    iget-object v6, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v6, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     invoke-static {v6}, LjQ;->j(Lorg/json/JSONObject;)Z
 
@@ -5896,7 +5896,7 @@
 
     :cond_83
     :goto_43
-    iget-boolean v6, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->o:Z
+    iget-boolean v6, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->o:Z
 
     if-nez v6, :cond_86
 
@@ -5914,7 +5914,7 @@
     add-int/lit16 v6, v13, 0x8ae
 
     .line 199
-    iget-object v8, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->h:[Lem;
+    iget-object v8, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->h:[Lem;
 
     aget-object v8, v8, v13
 
@@ -5936,7 +5936,7 @@
 
     if-nez v6, :cond_83
 
-    invoke-virtual {v1, v0, v3, v4}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->f(IJ)V
+    invoke-virtual {v1, v0, v3, v4}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->f(IJ)V
 
     invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
@@ -5967,7 +5967,7 @@
 
     .line 203
     :cond_86
-    iget-boolean v6, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->o:Z
+    iget-boolean v6, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->o:Z
 
     if-eqz v6, :cond_87
 
@@ -5977,26 +5977,26 @@
     if-nez v25, :cond_88
 
     .line 204
-    iget-object v6, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->q:LOq;
+    iget-object v6, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->q:LOq;
 
-    iget-object v8, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v8, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
-    invoke-virtual {v6, v1, v8}, LOq;->d(Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;Lorg/json/JSONObject;)V
+    invoke-virtual {v6, v1, v8}, LOq;->d(Lcom/aboualakbar/app/dnstt/SocksHttpService;Lorg/json/JSONObject;)V
 
     goto :goto_45
 
     :cond_88
-    iget-object v6, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->q:LOq;
+    iget-object v6, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->q:LOq;
 
-    invoke-virtual {v6, v1}, LOq;->b(Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;)V
+    invoke-virtual {v6, v1}, LOq;->b(Lcom/aboualakbar/app/dnstt/SocksHttpService;)V
 
     .line 205
     :goto_45
-    iget-boolean v6, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->o:Z
+    iget-boolean v6, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->o:Z
 
     if-eqz v6, :cond_89
 
-    iget-object v0, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->q:LOq;
+    iget-object v0, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->q:LOq;
 
     const/4 v13, 0x1
 
@@ -6095,7 +6095,7 @@
 
     .line 211
     :goto_4a
-    iget-boolean v8, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->o:Z
+    iget-boolean v8, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->o:Z
 
     if-nez v8, :cond_ad
 
@@ -6114,7 +6114,7 @@
     if-nez v25, :cond_91
 
     .line 212
-    iget-object v8, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->q:LOq;
+    iget-object v8, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->q:LOq;
 
     .line 213
     iget-object v8, v8, LOq;->a:Ljava/lang/Process;
@@ -6155,22 +6155,22 @@
 
     invoke-direct {v8}, LOq;-><init>()V
 
-    iput-object v8, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->q:LOq;
+    iput-object v8, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->q:LOq;
 
-    iget-boolean v9, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->o:Z
+    iget-boolean v9, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->o:Z
 
     if-eqz v9, :cond_90
 
     goto/16 :goto_5f
 
     :cond_90
-    iget-object v9, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v9, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
-    invoke-virtual {v8, v1, v9}, LOq;->d(Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;Lorg/json/JSONObject;)V
+    invoke-virtual {v8, v1, v9}, LOq;->d(Lcom/aboualakbar/app/dnstt/SocksHttpService;Lorg/json/JSONObject;)V
 
     .line 217
     :cond_91
-    iget-object v8, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->q:LOq;
+    iget-object v8, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->q:LOq;
 
     .line 218
     iget-object v8, v8, LOq;->a:Ljava/lang/Process;
@@ -6209,7 +6209,7 @@
 
     .line 220
     :try_start_1d
-    iget-object v10, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->h:[Lem;
+    iget-object v10, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->h:[Lem;
 
     aget-object v10, v10, v8
 
@@ -6249,7 +6249,7 @@
     add-int/lit16 v9, v8, 0x8ae
 
     .line 224
-    iget-object v10, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->h:[Lem;
+    iget-object v10, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->h:[Lem;
 
     aget-object v10, v10, v8
 
@@ -6294,15 +6294,15 @@
 
     .line 228
     :goto_52
-    iget-wide v9, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->a:J
+    iget-wide v9, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->a:J
 
-    invoke-static {v9, v10}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->d(J)Z
+    invoke-static {v9, v10}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->d(J)Z
 
     move-result v9
 
     if-eqz v9, :cond_99
 
-    sput-boolean v8, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->x:Z
+    sput-boolean v8, Lcom/aboualakbar/app/dnstt/SocksHttpService;->x:Z
 
     :cond_99
     if-nez v7, :cond_a0
@@ -6333,7 +6333,7 @@
 
     if-lt v11, v14, :cond_9a
 
-    invoke-static {v1, v7}, LlB;->s(Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;Landroid/content/Intent;)V
+    invoke-static {v1, v7}, LlB;->s(Lcom/aboualakbar/app/dnstt/SocksHttpService;Landroid/content/Intent;)V
 
     move-object/from16 v16, v2
 
@@ -6372,14 +6372,14 @@
     .line 231
     new-instance v7, Landroid/content/Intent;
 
-    const-class v11, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;
+    const-class v11, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;
 
     invoke-direct {v7, v1, v11}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
 
     .line 232
     const-string v11, "connectionGeneration"
 
-    iget-wide v14, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->a:J
+    iget-wide v14, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->a:J
 
     invoke-virtual {v7, v11, v14, v15}, Landroid/content/Intent;->putExtra(Ljava/lang/String;J)Landroid/content/Intent;
 
@@ -6489,7 +6489,7 @@
     .line 237
     new-instance v2, Lhj0;
 
-    iget-object v7, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
+    iget-object v7, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->g:Lorg/json/JSONObject;
 
     const/16 v11, 0x438
 
@@ -6497,7 +6497,7 @@
 
     invoke-direct {v2, v1, v7, v15, v11}, Lhj0;-><init>(Landroid/content/Context;Lorg/json/JSONObject;II)V
 
-    iput-object v2, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->i:Lhj0;
+    iput-object v2, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->i:Lhj0;
 
     .line 238
     invoke-virtual {v2}, Lhj0;->m()V
@@ -6551,7 +6551,7 @@
 
     .line 240
     :cond_a1
-    invoke-virtual {v1, v0, v3, v4}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->f(IJ)V
+    invoke-virtual {v1, v0, v3, v4}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->f(IJ)V
 
     :cond_a2
     if-nez v7, :cond_a4
@@ -6737,7 +6737,7 @@
 
     .line 248
     :goto_5e
-    iget-boolean v2, v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->o:Z
+    iget-boolean v2, v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->o:Z
 
     if-eqz v2, :cond_ac
 
@@ -6787,7 +6787,7 @@
 
     const/4 v13, 0x1
 
-    invoke-direct {v2, v1, v13}, LKd0;-><init>(Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;I)V
+    invoke-direct {v2, v1, v13}, LKd0;-><init>(Lcom/aboualakbar/app/dnstt/SocksHttpService;I)V
 
     invoke-virtual {v0, v2}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -6817,7 +6817,7 @@
 
     .line 5
     :try_start_0
-    sget-boolean v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->z:Z
+    sget-boolean v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->z:Z
 
     .line 6
     .line 7
@@ -6825,7 +6825,7 @@
 
     .line 8
     .line 9
-    sget-boolean v1, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->m:Z
+    sget-boolean v1, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->m:Z
 
     .line 10
     .line 11
@@ -6833,7 +6833,7 @@
 
     .line 12
     .line 13
-    invoke-static {}, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->a()Z
+    invoke-static {}, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->a()Z
 
     .line 14
     .line 15
@@ -6849,7 +6849,7 @@
 
     .line 20
     :cond_0
-    sget-object v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->u:Ljava/util/concurrent/atomic/AtomicLong;
+    sget-object v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->u:Ljava/util/concurrent/atomic/AtomicLong;
 
     .line 21
     .line 22
@@ -6861,11 +6861,11 @@
     move-result-wide v1
 
     .line 26
-    iput-wide v1, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->a:J
+    iput-wide v1, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->a:J
 
     .line 27
     .line 28
-    sput-wide v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->v:J
+    sput-wide v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->v:J
 
     .line 29
     .line 30
@@ -6873,18 +6873,18 @@
 
     .line 31
     .line 32
-    sput-wide v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->w:J
+    sput-wide v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->w:J
 
     .line 33
     .line 34
-    sput-boolean v0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->x:Z
+    sput-boolean v0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->x:Z
 
     .line 35
     .line 36
     const/4 v1, 0x1
 
     .line 37
-    sput-boolean v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->y:Z
+    sput-boolean v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->y:Z
 
     .line 38
     .line 39
@@ -6900,7 +6900,7 @@
     move-result-object v2
 
     .line 45
-    iput-object v2, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->b:Ljava/lang/String;
+    iput-object v2, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->b:Ljava/lang/String;
 
     .line 46
     .line 47
@@ -6909,11 +6909,11 @@
     .line 48
     .line 49
     .line 50
-    iget-object v1, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->b:Ljava/lang/String;
+    iget-object v1, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->b:Ljava/lang/String;
 
     .line 51
     .line 52
-    iput-object v1, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->c:Ljava/lang/String;
+    iput-object v1, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->c:Ljava/lang/String;
 
     .line 53
     .line 54
@@ -6933,7 +6933,7 @@
 
     .line 61
     .line 62
-    iput-object v1, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->j:Landroid/app/NotificationManager;
+    iput-object v1, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->j:Landroid/app/NotificationManager;
 
     .line 63
     .line 64
@@ -6941,11 +6941,11 @@
 
     .line 65
     .line 66
-    iput-wide v1, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->e:J
+    iput-wide v1, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->e:J
 
     .line 67
     .line 68
-    iput-wide v1, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->f:J
+    iput-wide v1, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->f:J
 
     .line 69
     .line 70
@@ -6957,7 +6957,7 @@
 
     .line 73
     .line 74
-    iput-object v1, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->h:[Lem;
+    iput-object v1, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->h:[Lem;
 
     .line 75
     .line 76
@@ -6972,17 +6972,17 @@
     const/4 v3, 0x2
 
     .line 81
-    invoke-direct {v2, p0, v3}, LKd0;-><init>(Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;I)V
+    invoke-direct {v2, p0, v3}, LKd0;-><init>(Lcom/aboualakbar/app/dnstt/SocksHttpService;I)V
 
     .line 82
     .line 83
     .line 84
-    invoke-direct {v1, p0, v2}, LdX;-><init>(Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;LKd0;)V
+    invoke-direct {v1, p0, v2}, LdX;-><init>(Lcom/aboualakbar/app/dnstt/SocksHttpService;LKd0;)V
 
     .line 85
     .line 86
     .line 87
-    iput-object v1, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->m:LdX;
+    iput-object v1, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->m:LdX;
 
     .line 88
     .line 89
@@ -6991,21 +6991,21 @@
     .line 90
     .line 91
     .line 92
-    invoke-virtual {p0}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->h()V
+    invoke-virtual {p0}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->h()V
 
     .line 93
     .line 94
     .line 95
-    iget-object v1, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->n:Lay;
+    iget-object v1, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->n:Lay;
 
     .line 96
     .line 97
-    invoke-virtual {v1, p0}, Lay;->O(Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;)V
+    invoke-virtual {v1, p0}, Lay;->O(Lcom/aboualakbar/app/dnstt/SocksHttpService;)V
 
     .line 98
     .line 99
     .line 100
-    invoke-virtual {p0}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->k()V
+    invoke-virtual {p0}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->k()V
 
     .line 101
     .line 102
@@ -7021,7 +7021,7 @@
     const/4 v3, 0x3
 
     .line 108
-    invoke-direct {v2, p0, v3}, LKd0;-><init>(Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;I)V
+    invoke-direct {v2, p0, v3}, LKd0;-><init>(Lcom/aboualakbar/app/dnstt/SocksHttpService;I)V
 
     .line 109
     .line 110
@@ -7035,7 +7035,7 @@
     .line 114
     .line 115
     .line 116
-    iput-object v1, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->l:Ljava/lang/Thread;
+    iput-object v1, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->l:Ljava/lang/Thread;
 
     .line 117
     .line 118
@@ -7067,7 +7067,7 @@
 
     .line 128
     :goto_1
-    sput-boolean v0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->y:Z
+    sput-boolean v0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->y:Z
 
     .line 129
     .line 130
@@ -7105,7 +7105,7 @@
     .line 4
     .line 5
     .line 6
-    iget-wide v0, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->a:J
+    iget-wide v0, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->a:J
 
     .line 7
     .line 8
@@ -7133,22 +7133,22 @@
     const/4 v0, 0x1
 
     .line 19
-    iput-boolean v0, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->o:Z
+    iput-boolean v0, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->o:Z
 
     .line 20
     .line 21
-    sput-boolean v0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->z:Z
+    sput-boolean v0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->z:Z
 
     .line 22
     .line 23
     const/4 v1, 0x0
 
     .line 24
-    sput-boolean v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->y:Z
+    sput-boolean v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->y:Z
 
     .line 25
     .line 26
-    iget-object v1, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->n:Lay;
+    iget-object v1, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->n:Lay;
 
     .line 27
     .line 28
@@ -7272,7 +7272,7 @@
     monitor-exit v1
 
     .line 76
-    iget-object v1, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->m:LdX;
+    iget-object v1, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->m:LdX;
 
     .line 77
     .line 78
@@ -7286,7 +7286,7 @@
     .line 82
     .line 83
     :cond_3
-    iget-object v1, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->l:Ljava/lang/Thread;
+    iget-object v1, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->l:Ljava/lang/Thread;
 
     .line 84
     .line 85
@@ -7300,12 +7300,12 @@
     .line 89
     .line 90
     :cond_4
-    invoke-static {p0}, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->c(Landroid/content/Context;)V
+    invoke-static {p0}, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->c(Landroid/content/Context;)V
 
     .line 91
     .line 92
     .line 93
-    sget-object v1, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->o:Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;
+    sget-object v1, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->o:Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;
 
     .line 94
     .line 95
@@ -7313,7 +7313,7 @@
 
     .line 96
     .line 97
-    iget-object v2, v1, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->e:Landroid/os/Handler;
+    iget-object v2, v1, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->e:Landroid/os/Handler;
 
     .line 98
     .line 99
@@ -7324,7 +7324,7 @@
     const/4 v4, 0x6
 
     .line 102
-    invoke-direct {v3, v1, v4}, LuZ;-><init>(Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;I)V
+    invoke-direct {v3, v1, v4}, LuZ;-><init>(Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;I)V
 
     .line 103
     .line 104
@@ -7339,7 +7339,7 @@
 
     .line 109
     .line 110
-    const-class v2, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;
+    const-class v2, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;
 
     .line 111
     .line 112
@@ -7369,7 +7369,7 @@
     const/4 v2, 0x4
 
     .line 126
-    invoke-direct {v1, p0, v2}, LKd0;-><init>(Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;I)V
+    invoke-direct {v1, p0, v2}, LKd0;-><init>(Lcom/aboualakbar/app/dnstt/SocksHttpService;I)V
 
     .line 127
     .line 128
@@ -7414,7 +7414,7 @@
 
     .line 2
     .line 3
-    const-class p2, Lcom/mahboub/herodnsttt/activities/MainActivity;
+    const-class p2, Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 4
     .line 5
@@ -7455,11 +7455,11 @@
 
     .line 23
     .line 24
-    sget-boolean p3, Lcom/mahboub/herodnsttt/Applications;->b:Z
+    sget-boolean p3, Lcom/aboualakbar/app/Applications;->b:Z
 
     .line 25
     .line 26
-    const-string p3, "Hero DNSTT"
+    const-string p3, "أبـو الأكـبر"
 
     .line 27
     .line 28
@@ -7468,7 +7468,7 @@
     .line 29
     .line 30
     .line 31
-    iput-object p2, p0, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->k:LXX;
+    iput-object p2, p0, Lcom/aboualakbar/app/dnstt/SocksHttpService;->k:LXX;
 
     .line 32
     .line 33
@@ -7526,7 +7526,7 @@
 
     .line 60
     :try_start_0
-    invoke-virtual {p0}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->h()V
+    invoke-virtual {p0}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->h()V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

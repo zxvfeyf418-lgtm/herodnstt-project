@@ -130,14 +130,14 @@
 
     .line 47
     .line 48
-    check-cast p1, Lcom/mahboub/herodnsttt/activities/MainActivity;
+    check-cast p1, Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 49
     .line 50
     const/4 v0, 0x0
 
     .line 51
-    iput-object v0, p1, Lcom/mahboub/herodnsttt/activities/MainActivity;->C:Lw5;
+    iput-object v0, p1, Lcom/aboualakbar/app/activities/MainActivity;->C:Lw5;
 
     .line 52
     .line 53

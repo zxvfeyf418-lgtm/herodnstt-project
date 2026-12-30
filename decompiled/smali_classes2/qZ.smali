@@ -60,7 +60,7 @@
 
     .line 16
     .line 17
-    const-string p1, "Hero DNSTT OpenConnect"
+    const-string p1, "أبـو الأكـبر OpenConnect"
 
     .line 18
     .line 19

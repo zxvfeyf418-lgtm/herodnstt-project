@@ -239,7 +239,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic p(Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;Landroid/app/Notification;)V
+.method public static bridge synthetic p(Lcom/aboualakbar/app/dnstt/SocksHttpService;Landroid/app/Notification;)V
     .locals 2
 
     .line 1
@@ -252,7 +252,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic q(Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;Landroid/app/Notification;)V
+.method public static bridge synthetic q(Lcom/aboualakbar/app/dnstt/TunnelVpnService;Landroid/app/Notification;)V
     .locals 2
 
     .line 1
@@ -265,7 +265,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic r(Lcom/mahboub/herodnsttt/timer/TimerService;Landroid/app/Notification;)V
+.method public static bridge synthetic r(Lcom/aboualakbar/app/timer/TimerService;Landroid/app/Notification;)V
     .locals 2
 
     .line 1

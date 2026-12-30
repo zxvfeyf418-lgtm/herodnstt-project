@@ -322,15 +322,15 @@
 
     .line 118
     :pswitch_1
-    check-cast p3, Lcom/mahboub/herodnsttt/fragment/LogFragment;
+    check-cast p3, Lcom/aboualakbar/app/fragment/LogFragment;
 
     .line 119
     .line 120
-    sget-object p1, Lcom/mahboub/herodnsttt/fragment/LogFragment;->m:Ljava/lang/ref/WeakReference;
+    sget-object p1, Lcom/aboualakbar/app/fragment/LogFragment;->m:Ljava/lang/ref/WeakReference;
 
     .line 121
     .line 122
-    invoke-virtual {p3}, Lcom/mahboub/herodnsttt/fragment/LogFragment;->i()V
+    invoke-virtual {p3}, Lcom/aboualakbar/app/fragment/LogFragment;->i()V
 
     .line 123
     .line 124

@@ -7,7 +7,7 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+.field public final synthetic a:Lcom/aboualakbar/app/activities/MainActivity;
 
 .field public final synthetic b:Lcom/google/android/material/textfield/TextInputEditText;
 
@@ -23,13 +23,13 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Lw5;Landroid/widget/EditText;Lcom/google/android/material/textfield/TextInputEditText;Lcom/google/android/material/textfield/TextInputLayout;Lcom/mahboub/herodnsttt/activities/MainActivity;Ljava/lang/String;Z)V
+.method public synthetic constructor <init>(Lw5;Landroid/widget/EditText;Lcom/google/android/material/textfield/TextInputEditText;Lcom/google/android/material/textfield/TextInputLayout;Lcom/aboualakbar/app/activities/MainActivity;Ljava/lang/String;Z)V
     .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p5, p0, LMQ;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iput-object p5, p0, LMQ;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     iput-object p3, p0, LMQ;->b:Lcom/google/android/material/textfield/TextInputEditText;
 
@@ -52,7 +52,7 @@
     .locals 6
 
     .line 1
-    sget-boolean p1, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean p1, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 2
     .line 3
@@ -228,7 +228,7 @@
 
     .line 86
     .line 87
-    iget-object v3, p0, LMQ;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v3, p0, LMQ;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 88
     .line 89
@@ -236,7 +236,7 @@
 
     .line 90
     .line 91
-    invoke-direct {v1, v3, v2, v4, v0}, LNt;-><init>(Lcom/mahboub/herodnsttt/activities/MainActivity;ZLjava/lang/String;[C)V
+    invoke-direct {v1, v3, v2, v4, v0}, LNt;-><init>(Lcom/aboualakbar/app/activities/MainActivity;ZLjava/lang/String;[C)V
 
     .line 92
     .line 93

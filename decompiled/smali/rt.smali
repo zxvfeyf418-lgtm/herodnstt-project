@@ -87,7 +87,7 @@
 
     .line 28
     :pswitch_1
-    sget-object p1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->u:Ljava/util/concurrent/atomic/AtomicLong;
+    sget-object p1, Lcom/aboualakbar/app/dnstt/SocksHttpService;->u:Ljava/util/concurrent/atomic/AtomicLong;
 
     .line 29
     .line 30

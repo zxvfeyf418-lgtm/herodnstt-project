@@ -9,19 +9,19 @@
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+.field public final synthetic b:Lcom/aboualakbar/app/activities/MainActivity;
 
 .field public final synthetic c:Landroid/widget/EditText;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/mahboub/herodnsttt/activities/MainActivity;Landroid/widget/EditText;I)V
+.method public synthetic constructor <init>(Lcom/aboualakbar/app/activities/MainActivity;Landroid/widget/EditText;I)V
     .locals 0
 
     .line 1
     iput p3, p0, LFQ;->a:I
 
-    iput-object p1, p0, LFQ;->b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iput-object p1, p0, LFQ;->b:Lcom/aboualakbar/app/activities/MainActivity;
 
     iput-object p2, p0, LFQ;->c:Landroid/widget/EditText;
 
@@ -47,7 +47,7 @@
 
     .line 5
     .line 6
-    iget-object v2, p0, LFQ;->b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v2, p0, LFQ;->b:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 7
     .line 8
@@ -56,7 +56,7 @@
     .line 9
     .line 10
     .line 11
-    sget-boolean p1, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean p1, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 12
     .line 13
@@ -168,11 +168,11 @@
 
     .line 68
     :pswitch_0
-    sget-boolean p1, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean p1, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 69
     .line 70
-    invoke-virtual {v2}, Lcom/mahboub/herodnsttt/activities/MainActivity;->t()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/aboualakbar/app/activities/MainActivity;->t()Ljava/lang/String;
 
     .line 71
     .line 72
@@ -202,11 +202,11 @@
 
     .line 84
     :pswitch_1
-    sget-boolean p1, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean p1, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 85
     .line 86
-    invoke-virtual {v2}, Lcom/mahboub/herodnsttt/activities/MainActivity;->t()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/aboualakbar/app/activities/MainActivity;->t()Ljava/lang/String;
 
     .line 87
     .line 88
@@ -236,7 +236,7 @@
 
     .line 100
     :pswitch_2
-    sget-boolean p1, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean p1, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 101
     .line 102

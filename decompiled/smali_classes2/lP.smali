@@ -9,19 +9,19 @@
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Lcom/mahboub/herodnsttt/fragment/LogFragment;
+.field public final synthetic b:Lcom/aboualakbar/app/fragment/LogFragment;
 
 .field public final synthetic c:Landroid/content/Context;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/mahboub/herodnsttt/fragment/LogFragment;Landroid/content/Context;I)V
+.method public synthetic constructor <init>(Lcom/aboualakbar/app/fragment/LogFragment;Landroid/content/Context;I)V
     .locals 0
 
     .line 1
     iput p3, p0, LlP;->a:I
 
-    iput-object p1, p0, LlP;->b:Lcom/mahboub/herodnsttt/fragment/LogFragment;
+    iput-object p1, p0, LlP;->b:Lcom/aboualakbar/app/fragment/LogFragment;
 
     iput-object p2, p0, LlP;->c:Landroid/content/Context;
 
@@ -44,7 +44,7 @@
 
     .line 4
     .line 5
-    iget-object v1, p0, LlP;->b:Lcom/mahboub/herodnsttt/fragment/LogFragment;
+    iget-object v1, p0, LlP;->b:Lcom/aboualakbar/app/fragment/LogFragment;
 
     .line 6
     .line 7
@@ -53,7 +53,7 @@
     .line 8
     .line 9
     .line 10
-    sget-object p1, Lcom/mahboub/herodnsttt/fragment/LogFragment;->m:Ljava/lang/ref/WeakReference;
+    sget-object p1, Lcom/aboualakbar/app/fragment/LogFragment;->m:Ljava/lang/ref/WeakReference;
 
     .line 11
     .line 12
@@ -132,7 +132,7 @@
 
     .line 50
     :pswitch_0
-    sget-object p1, Lcom/mahboub/herodnsttt/fragment/LogFragment;->m:Ljava/lang/ref/WeakReference;
+    sget-object p1, Lcom/aboualakbar/app/fragment/LogFragment;->m:Ljava/lang/ref/WeakReference;
 
     .line 51
     .line 52
@@ -161,11 +161,11 @@
 
     .line 64
     .line 65
-    const-string v2, "Hero DNSTT logs"
+    const-string v2, "أبـو الأكـبر logs"
 
     .line 66
     .line 67
-    invoke-virtual {v1}, Lcom/mahboub/herodnsttt/fragment/LogFragment;->h()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/aboualakbar/app/fragment/LogFragment;->h()Ljava/lang/String;
 
     .line 68
     .line 69

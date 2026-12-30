@@ -74,11 +74,11 @@
 
     .line 21
     .line 22
-    check-cast v2, Lcom/mahboub/herodnsttt/activities/MainActivity;
+    check-cast v2, Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 23
     .line 24
-    invoke-static {v2}, Lcom/mahboub/herodnsttt/activities/MainActivity;->g(Lcom/mahboub/herodnsttt/activities/MainActivity;)Z
+    invoke-static {v2}, Lcom/aboualakbar/app/activities/MainActivity;->g(Lcom/aboualakbar/app/activities/MainActivity;)Z
 
     .line 25
     .line 26

@@ -15,11 +15,11 @@
 
 .field public final synthetic d:Landroid/widget/EditText;
 
-.field public final synthetic e:Lcom/mahboub/herodnsttt/activities/MainActivity;
+.field public final synthetic e:Lcom/aboualakbar/app/activities/MainActivity;
 
 
 # direct methods
-.method public constructor <init>(Lcom/mahboub/herodnsttt/activities/MainActivity;Landroid/widget/EditText;Landroid/widget/EditText;Landroid/widget/EditText;Landroid/widget/EditText;)V
+.method public constructor <init>(Lcom/aboualakbar/app/activities/MainActivity;Landroid/widget/EditText;Landroid/widget/EditText;Landroid/widget/EditText;Landroid/widget/EditText;)V
     .locals 0
 
     .line 1
@@ -28,7 +28,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, LmR;->e:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iput-object p1, p0, LmR;->e:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 5
     .line 6
@@ -65,11 +65,11 @@
     move-result-object p1
 
     .line 5
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 6
     .line 7
-    iget-object v0, p0, LmR;->e:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v0, p0, LmR;->e:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 8
     .line 9

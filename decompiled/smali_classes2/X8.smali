@@ -70,15 +70,15 @@
 
     .line 19
     .line 20
-    check-cast v0, Lcom/mahboub/herodnsttt/Applications;
+    check-cast v0, Lcom/aboualakbar/app/Applications;
 
     .line 21
     .line 22
-    sget-boolean v1, Lcom/mahboub/herodnsttt/Applications;->b:Z
+    sget-boolean v1, Lcom/aboualakbar/app/Applications;->b:Z
 
     .line 23
     .line 24
-    const-string v1, "HeroDNSTT"
+    const-string v1, "AbouAlAkbar"
 
     .line 25
     .line 26
@@ -91,7 +91,7 @@
     .line 29
     .line 30
     .line 31
-    iget-object v0, v0, Lcom/mahboub/herodnsttt/Applications;->a:Ljava/lang/Thread$UncaughtExceptionHandler;
+    iget-object v0, v0, Lcom/aboualakbar/app/Applications;->a:Ljava/lang/Thread$UncaughtExceptionHandler;
 
     .line 32
     .line 33

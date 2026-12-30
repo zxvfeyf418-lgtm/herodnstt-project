@@ -13,7 +13,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/mahboub/herodnsttt/activities/MainActivity;)V
+.method public constructor <init>(Lcom/aboualakbar/app/activities/MainActivity;)V
     .locals 1
 
     .line 1

@@ -9,17 +9,17 @@
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;
+.field public final synthetic b:Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;I)V
+.method public synthetic constructor <init>(Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;I)V
     .locals 0
 
     .line 1
     iput p2, p0, LuZ;->a:I
 
-    iput-object p1, p0, LuZ;->b:Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;
+    iput-object p1, p0, LuZ;->b:Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -36,7 +36,7 @@
 
     .line 2
     .line 3
-    const-class v1, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;
+    const-class v1, Lcom/aboualakbar/app/dnstt/SocksHttpService;
 
     .line 4
     .line 5
@@ -45,15 +45,15 @@
     .line 6
     .line 7
     .line 8
-    iget-object v0, p0, LuZ;->b:Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;
+    iget-object v0, p0, LuZ;->b:Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;
 
     .line 9
     .line 10
-    sget-boolean v1, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->m:Z
+    sget-boolean v1, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->m:Z
 
     .line 11
     .line 12
-    invoke-virtual {v0}, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->e()V
+    invoke-virtual {v0}, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->e()V
 
     .line 13
     .line 14
@@ -62,14 +62,14 @@
 
     .line 16
     :pswitch_0
-    iget-object v0, p0, LuZ;->b:Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;
+    iget-object v0, p0, LuZ;->b:Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;
 
     .line 17
     .line 18
     const/4 v1, 0x1
 
     .line 19
-    iput-boolean v1, v0, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->i:Z
+    iput-boolean v1, v0, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->i:Z
 
     .line 20
     .line 21
@@ -83,7 +83,7 @@
     .line 25
     .line 26
     .line 27
-    invoke-virtual {v0}, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->d()V
+    invoke-virtual {v0}, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->d()V
 
     .line 28
     .line 29
@@ -92,11 +92,11 @@
 
     .line 31
     :pswitch_1
-    iget-object v0, p0, LuZ;->b:Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;
+    iget-object v0, p0, LuZ;->b:Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;
 
     .line 32
     .line 33
-    iget-boolean v1, v0, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->j:Z
+    iget-boolean v1, v0, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->j:Z
 
     .line 34
     .line 35
@@ -104,7 +104,7 @@
 
     .line 36
     .line 37
-    iget-boolean v1, v0, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->d:Z
+    iget-boolean v1, v0, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->d:Z
 
     .line 38
     .line 39
@@ -112,7 +112,7 @@
 
     .line 40
     .line 41
-    iget-object v1, v0, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->c:LyZ;
+    iget-object v1, v0, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->c:LyZ;
 
     .line 42
     .line 43
@@ -124,7 +124,7 @@
 
     .line 46
     :cond_0
-    iget-object v1, v0, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->b:LsZ;
+    iget-object v1, v0, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->b:LsZ;
 
     .line 47
     .line 48
@@ -137,7 +137,7 @@
 
     .line 51
     .line 52
-    iget-boolean v1, v0, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->f:Z
+    iget-boolean v1, v0, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->f:Z
 
     .line 53
     .line 54
@@ -145,7 +145,7 @@
 
     .line 55
     .line 56
-    invoke-virtual {v0}, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->b()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->b()Ljava/lang/String;
 
     .line 57
     .line 58
@@ -170,7 +170,7 @@
     .line 67
     .line 68
     .line 69
-    invoke-virtual {v0}, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->e()V
+    invoke-virtual {v0}, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->e()V
 
     .line 70
     .line 71
@@ -180,19 +180,19 @@
 
     .line 73
     :pswitch_2
-    iget-object v0, p0, LuZ;->b:Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;
+    iget-object v0, p0, LuZ;->b:Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;
 
     .line 74
     .line 75
-    sget-boolean v2, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->m:Z
+    sget-boolean v2, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->m:Z
 
     .line 76
     .line 77
-    iget-wide v2, v0, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->k:J
+    iget-wide v2, v0, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->k:J
 
     .line 78
     .line 79
-    invoke-static {v2, v3}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->d(J)Z
+    invoke-static {v2, v3}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->d(J)Z
 
     .line 80
     .line 81
@@ -223,11 +223,11 @@
 
     .line 94
     :pswitch_3
-    iget-object v0, p0, LuZ;->b:Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;
+    iget-object v0, p0, LuZ;->b:Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;
 
     .line 95
     .line 96
-    iget-boolean v1, v0, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->f:Z
+    iget-boolean v1, v0, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->f:Z
 
     .line 97
     .line 98
@@ -235,11 +235,11 @@
 
     .line 99
     .line 100
-    iget-wide v1, v0, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->k:J
+    iget-wide v1, v0, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->k:J
 
     .line 101
     .line 102
-    invoke-static {v1, v2}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->d(J)Z
+    invoke-static {v1, v2}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->d(J)Z
 
     .line 103
     .line 104
@@ -259,7 +259,7 @@
 
     .line 110
     .line 111
-    invoke-virtual {v0, v1}, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->c(Ljava/lang/String;)V
+    invoke-virtual {v0, v1}, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->c(Ljava/lang/String;)V
 
     .line 112
     .line 113
@@ -289,15 +289,15 @@
 
     .line 126
     :pswitch_4
-    iget-object v0, p0, LuZ;->b:Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;
+    iget-object v0, p0, LuZ;->b:Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;
 
     .line 127
     .line 128
-    iget-wide v2, v0, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->k:J
+    iget-wide v2, v0, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->k:J
 
     .line 129
     .line 130
-    invoke-static {v2, v3}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->d(J)Z
+    invoke-static {v2, v3}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->d(J)Z
 
     .line 131
     .line 132
@@ -324,7 +324,7 @@
     .line 143
     .line 144
     :cond_5
-    invoke-virtual {v0}, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->e()V
+    invoke-virtual {v0}, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->e()V
 
     .line 145
     .line 146
@@ -333,15 +333,15 @@
 
     .line 148
     :pswitch_5
-    iget-object v0, p0, LuZ;->b:Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;
+    iget-object v0, p0, LuZ;->b:Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;
 
     .line 149
     .line 150
-    sget-boolean v1, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->m:Z
+    sget-boolean v1, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->m:Z
 
     .line 151
     .line 152
-    iget-boolean v1, v0, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->f:Z
+    iget-boolean v1, v0, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->f:Z
 
     .line 153
     .line 154
@@ -349,11 +349,11 @@
 
     .line 155
     .line 156
-    iget-wide v1, v0, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->k:J
+    iget-wide v1, v0, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->k:J
 
     .line 157
     .line 158
-    invoke-static {v1, v2}, Lcom/mahboub/herodnsttt/dnstt/SocksHttpService;->d(J)Z
+    invoke-static {v1, v2}, Lcom/aboualakbar/app/dnstt/SocksHttpService;->d(J)Z
 
     .line 159
     .line 160
@@ -369,7 +369,7 @@
 
     .line 165
     .line 166
-    invoke-virtual {v0, v1}, Lcom/mahboub/herodnsttt/dnstt/OpenConnectVpnService;->c(Ljava/lang/String;)V
+    invoke-virtual {v0, v1}, Lcom/aboualakbar/app/dnstt/OpenConnectVpnService;->c(Ljava/lang/String;)V
 
     .line 167
     .line 168

@@ -1073,7 +1073,7 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    check-cast v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 4
     .line 5
@@ -1113,7 +1113,7 @@
     .line 21
     .line 22
     .line 23
-    invoke-virtual {v0}, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->b()V
+    invoke-virtual {v0}, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->b()V
 
     .line 24
     .line 25
@@ -1160,7 +1160,7 @@
     .line 45
     .line 46
     .line 47
-    invoke-virtual {v0}, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->b()V
+    invoke-virtual {v0}, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->b()V
 
     .line 48
     .line 49
@@ -1191,7 +1191,7 @@
     .line 61
     .line 62
     .line 63
-    invoke-virtual {v0}, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->b()V
+    invoke-virtual {v0}, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->b()V
 
     .line 64
     .line 65
@@ -1222,7 +1222,7 @@
     .line 77
     .line 78
     .line 79
-    invoke-virtual {v0}, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->b()V
+    invoke-virtual {v0}, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->b()V
 
     .line 80
     .line 81
@@ -1282,7 +1282,7 @@
     .line 106
     :catchall_0
     :try_start_2
-    invoke-virtual {v0}, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->b()V
+    invoke-virtual {v0}, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->b()V
 
     .line 107
     .line 108
@@ -1379,7 +1379,7 @@
     .line 153
     .line 154
     :catchall_1
-    invoke-virtual {v0}, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->b()V
+    invoke-virtual {v0}, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->b()V
 
     .line 155
     .line 156

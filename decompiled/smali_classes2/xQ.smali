@@ -9,7 +9,7 @@
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+.field public final synthetic b:Lcom/aboualakbar/app/activities/MainActivity;
 
 .field public final synthetic c:Z
 
@@ -23,13 +23,13 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/mahboub/herodnsttt/activities/MainActivity;ZLjava/lang/String;ZLjava/lang/String;LtR;I)V
+.method public synthetic constructor <init>(Lcom/aboualakbar/app/activities/MainActivity;ZLjava/lang/String;ZLjava/lang/String;LtR;I)V
     .locals 0
 
     .line 1
     iput p7, p0, LxQ;->a:I
 
-    iput-object p1, p0, LxQ;->b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iput-object p1, p0, LxQ;->b:Lcom/aboualakbar/app/activities/MainActivity;
 
     iput-boolean p2, p0, LxQ;->c:Z
 
@@ -87,7 +87,7 @@
 
     .line 17
     .line 18
-    iget-object v9, p0, LxQ;->b:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v9, p0, LxQ;->b:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 19
     .line 20
@@ -96,7 +96,7 @@
     .line 21
     .line 22
     .line 23
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 24
     .line 25
@@ -133,7 +133,7 @@
     .line 40
     .line 41
     .line 42
-    invoke-virtual {v9, v7, v6, v5, v4}, Lcom/mahboub/herodnsttt/activities/MainActivity;->X0(Ljava/lang/String;ZLjava/lang/String;LtR;)V
+    invoke-virtual {v9, v7, v6, v5, v4}, Lcom/aboualakbar/app/activities/MainActivity;->X0(Ljava/lang/String;ZLjava/lang/String;LtR;)V
 
     .line 43
     .line 44
@@ -142,7 +142,7 @@
 
     .line 46
     :pswitch_0
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 47
     .line 48
@@ -179,7 +179,7 @@
     .line 63
     .line 64
     .line 65
-    invoke-virtual {v9, v7, v6, v5, v4}, Lcom/mahboub/herodnsttt/activities/MainActivity;->Y0(Ljava/lang/String;ZLjava/lang/String;LtR;)V
+    invoke-virtual {v9, v7, v6, v5, v4}, Lcom/aboualakbar/app/activities/MainActivity;->Y0(Ljava/lang/String;ZLjava/lang/String;LtR;)V
 
     .line 66
     .line 67

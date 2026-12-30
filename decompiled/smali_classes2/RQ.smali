@@ -166,7 +166,7 @@
 
     .line 43
     .line 44
-    iget-object v0, v5, LB00;->a:Lcom/mahboub/herodnsttt/activities/MainActivity;
+    iget-object v0, v5, LB00;->a:Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 45
     .line 46
@@ -239,7 +239,7 @@
 
     .line 77
     :pswitch_3
-    check-cast v3, Lcom/mahboub/herodnsttt/activities/MainActivity;
+    check-cast v3, Lcom/aboualakbar/app/activities/MainActivity;
 
     .line 78
     .line 79
@@ -247,7 +247,7 @@
 
     .line 80
     .line 81
-    sget-boolean v0, Lcom/mahboub/herodnsttt/activities/MainActivity;->W:Z
+    sget-boolean v0, Lcom/aboualakbar/app/activities/MainActivity;->W:Z
 
     .line 82
     .line 83
@@ -287,7 +287,7 @@
 
     .line 99
     .line 100
-    invoke-virtual {v3, v2, v0}, Lcom/mahboub/herodnsttt/activities/MainActivity;->j0(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v3, v2, v0}, Lcom/aboualakbar/app/activities/MainActivity;->j0(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 101
     .line 102
@@ -296,7 +296,7 @@
 
     .line 104
     :cond_1
-    invoke-virtual {v3, v2}, Lcom/mahboub/herodnsttt/activities/MainActivity;->s0(Ljava/lang/String;)V
+    invoke-virtual {v3, v2}, Lcom/aboualakbar/app/activities/MainActivity;->s0(Ljava/lang/String;)V
 
     .line 105
     .line 106

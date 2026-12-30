@@ -7,7 +7,7 @@
 
 
 # instance fields
-.field public final a:Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+.field public final a:Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
 .field public final b:Llj0;
 
@@ -47,7 +47,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;Llj0;Lkj0;)V
+.method public constructor <init>(Lcom/aboualakbar/app/dnstt/TunnelVpnService;Llj0;Lkj0;)V
     .locals 2
 
     .line 1
@@ -122,7 +122,7 @@
 
     .line 37
     .line 38
-    iput-object p1, p0, LJC;->a:Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    iput-object p1, p0, LJC;->a:Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 39
     .line 40
@@ -420,7 +420,7 @@
 
     .line 6
     .line 7
-    iget-object v4, v1, LJC;->a:Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    iget-object v4, v1, LJC;->a:Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 8
     .line 9
@@ -432,7 +432,7 @@
 
     .line 12
     .line 13
-    iget-object v2, v1, LJC;->a:Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    iget-object v2, v1, LJC;->a:Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 14
     .line 15
@@ -3452,7 +3452,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, LJC;->a:Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    iget-object v0, p0, LJC;->a:Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 6
     .line 7
@@ -3468,7 +3468,7 @@
 
     .line 12
     .line 13
-    iput-object p1, v0, Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;->a:Landroid/net/Network;
+    iput-object p1, v0, Lcom/aboualakbar/app/dnstt/TunnelVpnService;->a:Landroid/net/Network;
 
     .line 14
     .line 15
@@ -3482,7 +3482,7 @@
     .line 18
     .line 19
     :try_start_0
-    iget-object v0, p0, LJC;->a:Lcom/mahboub/herodnsttt/dnstt/TunnelVpnService;
+    iget-object v0, p0, LJC;->a:Lcom/aboualakbar/app/dnstt/TunnelVpnService;
 
     .line 20
     .line 21
